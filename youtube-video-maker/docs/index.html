@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YouTube Video Maker</title>
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--card:#f3f3f6;--ok:#0a7d33;--bad:#b3261e}
+@media(prefers-color-scheme:dark){:root{--bg:#121214;--fg:#eee;--card:#1e1e22;--ok:#4cd27a;--bad:#ff7b72}}
+body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--fg);max-width:720px;margin:0 auto;padding:20px}
+.card{background:var(--card);border-radius:12px;padding:14px;margin:10px 0}
+.ok{color:var(--ok)}.bad{color:var(--bad)}a{color:inherit}
+</style></head><body>
+<h1>🎬 YouTube Video Maker</h1><div id="app" class="card">Loading…</div>
+<script>
+fetch('status.json?'+Date.now()).then(r=>r.json()).then(s=>{
+ const runs=(s.runs||[]).slice(-10).reverse().map(r=>`<div class="card"><b class="${r.ok?'ok':'bad'}">${r.ok?'✅':'❌'} ${r.mode}</b> · ${r.time}<br>${r.msg||''}</div>`).join('');
+ const vids=(s.videos||[]).slice(-10).reverse().map(v=>`<div class="card"><a href="${v.url}">${v.title}</a><br><small>${v.date} · ${v.privacy}${v.views!=null?' · '+v.views+' views':''}</small></div>`).join('');
+ document.getElementById('app').outerHTML=`<div class="card">Last update: ${s.updated||'never'}<br>Videos made: ${(s.videos||[]).length}</div><h2>Videos</h2>${vids||'<p>None yet.</p>'}<h2>Recent runs</h2>${runs||'<p>None yet.</p>'}`;
+}).catch(()=>{document.getElementById('app').textContent='No status yet — run the workflow once.'});
+</script></body></html>
