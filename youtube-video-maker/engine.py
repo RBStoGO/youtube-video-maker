@@ -26,26 +26,38 @@ def notify(msg):
         try: requests.post(f"https://api.telegram.org/bot{t}/sendMessage", json={"chat_id": c, "text": msg}, timeout=30)
         except Exception as e: print("telegram failed", e)
 
+def _json(text):
+    text = text.strip()
+    if text.startswith("```"):
+        text = text.strip("`").split("\n", 1)[1].rsplit("```", 1)[0]
+    return json.loads(text)
+
 def llm(prompt):
+    """Tries several free models in order. Model names change often: override with env vars if needed."""
     errs = []
-    if os.getenv("GEMINI_API_KEY"):
-        try:
-            m = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
-            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
-                headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]},
-                json={"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseMimeType": "application/json"}}, timeout=120)
-            r.raise_for_status()
-            return json.loads(r.json()["candidates"][0]["content"]["parts"][0]["text"])
-        except Exception as e: errs.append(f"gemini: {e}")
-    if os.getenv("GROQ_API_KEY"):
-        try:
-            r = requests.post("https://api.groq.com/openai/v1/chat/completions",
-                headers={"Authorization": "Bearer " + os.environ["GROQ_API_KEY"]},
-                json={"model": os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile"), "response_format": {"type": "json_object"},
-                      "messages": [{"role": "user", "content": prompt}]}, timeout=120)
-            r.raise_for_status()
-            return json.loads(r.json()["choices"][0]["message"]["content"])
-        except Exception as e: errs.append(f"groq: {e}")
+    gkey = os.getenv("GEMINI_API_KEY")
+    if gkey:
+        models = [m for m in [os.getenv("GEMINI_MODEL"), "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-flash-latest", "gemini-2.5-flash"] if m]
+        for m in models:
+            try:
+                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
+                    headers={"x-goog-api-key": gkey},
+                    json={"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseMimeType": "application/json"}}, timeout=120)
+                if not r.ok: raise RuntimeError(f"{r.status_code} {r.text[:150]}")
+                return _json(r.json()["candidates"][0]["content"]["parts"][0]["text"])
+            except Exception as e: errs.append(f"gemini/{m}: {e}")
+    qkey = os.getenv("GROQ_API_KEY")
+    if qkey:
+        models = [m for m in [os.getenv("GROQ_MODEL"), "openai/gpt-oss-120b", "qwen/qwen3.6-27b", "openai/gpt-oss-20b"] if m]
+        for m in models:
+            try:
+                r = requests.post("https://api.groq.com/openai/v1/chat/completions",
+                    headers={"Authorization": "Bearer " + qkey},
+                    json={"model": m, "response_format": {"type": "json_object"},
+                          "messages": [{"role": "user", "content": prompt}]}, timeout=120)
+                if not r.ok: raise RuntimeError(f"{r.status_code} {r.text[:150]}")
+                return _json(r.json()["choices"][0]["message"]["content"])
+            except Exception as e: errs.append(f"groq/{m}: {e}")
     raise RuntimeError("No LLM worked: " + " | ".join(errs))
 
 def write_story(used):
