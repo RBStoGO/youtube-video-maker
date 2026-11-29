@@ -1,5 +1,5 @@
 """YouTube Video Maker engine: idea -> script -> images -> voice -> video -> upload -> text you."""
-import zoneinfo, os, sys, json, time, random, subprocess, textwrap, asyncio, pathlib, datetime, urllib.parse
+import os, sys, json, time, random, subprocess, textwrap, asyncio, pathlib, datetime, urllib.parse
 import requests, edge_tts
 import anim
 
@@ -28,25 +28,6 @@ def notify(msg):
     if t and c:
         try: requests.post(f"https://api.telegram.org/bot{t}/sendMessage", json={"chat_id": c, "text": msg}, timeout=30)
         except Exception as e: print("telegram failed", e)
-
-# ---- YouTube quota tracker. The API cannot report remaining quota, so we count what we spend (resets midnight Pacific) ----
-QUOTA = {"date": "", "used": 0}
-PER_VIDEO = 1800   # upload 1600 + search 100 + thumbnail 50 + comment 50 + small lookups
-
-def _pt(): return datetime.datetime.now(zoneinfo.ZoneInfo("America/Los_Angeles"))
-def quota_load(st):
-    today = _pt().strftime("%Y-%m-%d"); q = st.get("quota", {})
-    QUOTA.update(q if q.get("date") == today else {"date": today, "used": 0})
-def spend(n): QUOTA["used"] += n
-def quota_limit(): return int(os.getenv("QUOTA_LIMIT") or 0) or 10000   # 0 = default 10,000
-def quota_left(): return max(0, quota_limit() - QUOTA["used"])
-def quota_line():
-    lim = quota_limit(); left = quota_left(); pt = _pt()
-    nxt = (pt + datetime.timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
-    mins = int((nxt - pt).total_seconds() // 60)
-    local = nxt.astimezone(zoneinfo.ZoneInfo(os.getenv("TZ_NAME") or "America/New_York")).strftime("%-I:%M %p")
-    return (f"📈 YouTube quota today: about {QUOTA['used']:,} of {lim:,} used.\n"
-            f"You can post about {left // PER_VIDEO} more video(s) today. Resets in {mins // 60}h {mins % 60}m ({local} {os.getenv('TZ_LABEL') or 'ET'}).")
 
 def _json(text):
     text = text.strip()
@@ -115,7 +96,6 @@ Return JSON only: {{"title": "...", "description": "2-3 sentence premise without
 def own_stats(yt, st):
     ids = [v["id"] for v in st.get("videos", [])[-15:] if v.get("id")]
     if not ids: return
-    spend(1)
     for it in yt.videos().list(part="statistics", id=",".join(ids)).execute().get("items", []):
         for v in st["videos"]:
             if v.get("id") == it["id"]: v["views"] = int(it["statistics"].get("viewCount", 0))
@@ -154,10 +134,8 @@ def research(st):
         after = (datetime.datetime.utcnow() - datetime.timedelta(days=14)).strftime("%Y-%m-%dT00:00:00Z")
         res = yt.search().list(part="id", q=q, type="video", videoDuration="short", order="viewCount",
                                publishedAfter=after, maxResults=10, relevanceLanguage="en").execute()
-        spend(100)
         ids = [i["id"]["videoId"] for i in res.get("items", [])]
         if ids:
-            spend(1)
             vids = yt.videos().list(part="snippet,statistics", id=",".join(ids)).execute()["items"]
             vids.sort(key=lambda v: int(v["statistics"].get("viewCount", 0)), reverse=True)
             notes.append(f'Top recent Shorts for "{q}": ' + "; ".join(
@@ -257,26 +235,13 @@ def upload(path, story, thumb=None):
             "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
     req = yt.videos().insert(part="snippet,status", body=body, media_body=MediaFileUpload(str(path), resumable=True))
     resp = None
-    try:
-        while resp is None: _, resp = req.next_chunk()
-    except Exception as e:
-        body = str(getattr(e, "content", b"") or e)
-        if "uploadLimitExceeded" in body:
-            raise RuntimeError("YouTube's daily UPLOAD LIMIT for your channel was reached (separate from API quota). Try again in about 24 hours. "
-                               "Verifying your channel with a phone number at youtube.com/verify usually raises it.")
-        if "quotaExceeded" in body:
-            QUOTA["used"] = quota_limit()
-            raise RuntimeError("YouTube API QUOTA used up for today. It resets at midnight Pacific time. " + quota_line())
-        raise
-    spend(1600)
+    while resp is None: _, resp = req.next_chunk()
     vid = resp["id"]
     if thumb:  # needs a phone-verified channel; skipped quietly otherwise
-        spend(50)
         try: yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(thumb))).execute()
         except Exception as e: print("thumbnail skipped:", str(e)[:120])
     q = story.get("comment_question")
     if q:  # talk to the audience: start the conversation
-        spend(50)
         try: yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": vid, "topLevelComment": {"snippet": {"textOriginal": q[:300]}}}}).execute()
         except Exception as e: print("comment skipped:", str(e)[:120])
     return vid, privacy
@@ -308,7 +273,7 @@ def make(st):
 
 def checkup(st):
     from googleapiclient.discovery import build
-    yt = build("youtube", "v3", credentials=creds()); spend(2)
+    yt = build("youtube", "v3", credentials=creds())
     ids = [v["id"] for v in st["videos"][-10:] if v.get("id")]
     ch = yt.channels().list(part="statistics", mine=True).execute()["items"][0]["statistics"]
     lines = [f"Channel: {ch.get('subscriberCount','?')} subs, {ch.get('viewCount','?')} views"]
@@ -316,27 +281,21 @@ def checkup(st):
         for it in yt.videos().list(part="statistics", id=",".join(ids)).execute()["items"]:
             for v in st["videos"]:
                 if v.get("id") == it["id"]: v["views"] = int(it["statistics"].get("viewCount", 0)); lines.append(f"{v['title'][:40]}: {v['views']} views")
-    return "\n".join(lines) + "\n\n" + quota_line()
+    return "\n".join(lines)
 
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "make"
     st = jload(STATUS, {"runs": [], "videos": []}); now = datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")
-    quota_load(st)
     try:
-        if mode != "checkup" and os.getenv("YT_REFRESH_TOKEN") and os.getenv("QUOTA_LIMIT") != "0" and quota_left() < PER_VIDEO:
-            msg = "Skipped: not enough YouTube quota left today. " + quota_line()
-            notify("⏸ No video made. " + msg)
-            st["runs"].append({"mode": mode, "ok": False, "time": now, "msg": msg}); st["runs"] = st["runs"][-50:]
-            st["quota"] = dict(QUOTA); st["updated"] = now; STATUS.write_text(json.dumps(st, indent=1)); return
         if mode == "checkup": msg = checkup(st); notify("📊 Check-up\n" + msg)
         else:
             v = make(st); st["videos"].append(v); msg = f"{v['title']} ({v['privacy']})"
-            notify(f"✅ Video done: {v['title']}\n{v['url']}\nPrivacy: {v['privacy']}\n\n{quota_line()}")
+            notify(f"✅ Video done: {v['title']}\n{v['url']}\nPrivacy: {v['privacy']}")
         st["runs"].append({"mode": mode, "ok": True, "time": now, "msg": msg})
     except Exception as e:
         st["runs"].append({"mode": mode, "ok": False, "time": now, "msg": str(e)[:300]})
         notify(f"❌ {mode} failed: {str(e)[:300]}")
-    st["runs"] = st["runs"][-50:]; st["updated"] = now; st["quota"] = dict(QUOTA)
+    st["runs"] = st["runs"][-50:]; st["updated"] = now
     STATUS.write_text(json.dumps(st, indent=1))
 
 if __name__ == "__main__": main()
