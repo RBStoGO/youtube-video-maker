@@ -53,6 +53,12 @@
    "ok": true,
    "time": "2026-11-29 23:19 UTC",
    "msg": "Channel: 2 subs, 28 views\nWhat If Erasing Bad Memories Made a Mons: 5 views\nWhat If Your Shadow Lived 10 Seconds in : 3 views\nWhat If Your Phone Camera Erased Everyth: 9 views\nWhat If Your Mirror Showed Who Was Think: 2 views\n\n\ud83d\udcc8 YouTube quota today: about 104 of 10,000 used.\nYou can post about 5 more video(s) today. Resets in 8h 40m (3:00 AM ET)."
+  },
+  {
+   "mode": "make",
+   "ok": false,
+   "time": "2026-11-29 23:21 UTC",
+   "msg": "'str' object has no attribute 'get'"
   }
  ],
  "videos": [
@@ -62,7 +68,7 @@
    "privacy": "private",
    "date": "2026-11-29",
    "id": "s3noMHq8R9E",
-   "views": 5
+   "views": 4
   },
   {
    "title": "What If Your Shadow Lived 10 Seconds in the Future?",
@@ -89,9 +95,9 @@
    "views": 2
   }
  ],
- "updated": "2026-11-29 23:19 UTC",
+ "updated": "2026-11-29 23:21 UTC",
  "quota": {
   "date": "2026-11-29",
-  "used": 104
+  "used": 206
  }
 }
