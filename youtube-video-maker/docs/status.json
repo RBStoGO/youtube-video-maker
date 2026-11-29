@@ -29,6 +29,12 @@
    "ok": true,
    "time": "2026-11-29 05:36 UTC",
    "msg": "Channel: 2 subs, 0 views\nWhat If Erasing Bad Memories Made a Mons: 4 views\nWhat If Your Shadow Lived 10 Seconds in : 3 views\nWhat If Your Phone Camera Erased Everyth: 8 views\nWhat If Your Mirror Showed Who Was Think: 0 views"
+  },
+  {
+   "mode": "make",
+   "ok": false,
+   "time": "2026-11-29 15:34 UTC",
+   "msg": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
   }
  ],
  "videos": [
@@ -65,5 +71,5 @@
    "views": 0
   }
  ],
- "updated": "2026-11-29 05:36 UTC"
+ "updated": "2026-11-29 15:34 UTC"
 }
