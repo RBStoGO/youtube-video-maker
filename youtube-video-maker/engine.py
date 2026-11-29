@@ -95,12 +95,56 @@ def duration(p):
     return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)],
                                 capture_output=True, text=True, check=True).stdout.strip())
 
-def make_clip(img, aud, text, out):
+async def tts_words(text, path):
+    """Saves the narration audio and returns [(start, end, word)] timings from the voice engine."""
+    kw = {"rate": "+5%"}
+    try: com = edge_tts.Communicate(text, VOICE, boundary="WordBoundary", **kw)
+    except TypeError: com = edge_tts.Communicate(text, VOICE, **kw)
+    words = []
+    with open(path, "wb") as f:
+        async for ch in com.stream():
+            if ch["type"] == "audio": f.write(ch["data"])
+            elif ch["type"] == "WordBoundary":
+                words.append((ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7, ch["text"]))
+    return words
+
+def _t(t):
+    return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
+
+def make_ass(words, dur, path):
+    """Animated captions: 3 words on screen, the spoken word pops in gold."""
+    ass = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]\n"
+           "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, "
+           "StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
+           "Style: Cap,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,7,2,2,60,60,560,1\n\n"
+           "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
+    words = [(a, b, w.replace("{", "").replace("}", "").upper()) for a, b, w in words if w.strip()]
+    chunks, cur = [], []
+    for w in words:  # group up to 3 words, max ~15 characters so it always fits the screen
+        if cur and (len(cur) >= 3 or sum(len(x[2]) + 1 for x in cur) + len(w[2]) > 15):
+            chunks.append(cur); cur = []
+        cur.append(w)
+    if cur: chunks.append(cur)
+    for ci, chunk in enumerate(chunks):
+        for j, (st, en, _) in enumerate(chunk):
+            end = chunk[j + 1][0] if j + 1 < len(chunk) else max(en, st + 0.25)
+            if ci == len(chunks) - 1 and j == len(chunk) - 1: end = max(end, dur)
+            txt = " ".join(
+                ("{\\c&H00D7FF&\\fscx80\\fscy80\\t(0,120,\\fscx112\\fscy112)}" + w + "{\\r}") if k == j else w
+                for k, (_, _, w) in enumerate(chunk))
+            ass += f"Dialogue: 0,{_t(st)},{_t(end)},Cap,,0,0,0,,{txt}\n"
+    path.write_text(ass, encoding="utf-8")
+
+def make_clip(img, aud, words, text, out):
     d = duration(aud)
-    tf = out.with_suffix(".txt"); tf.write_text("\n".join(textwrap.wrap(text.split(".")[0] if len(text) > 90 else text, 24)))
+    if not words:  # fallback: spread the words evenly over the audio
+        ws = text.split(); tot = sum(len(w) + 2 for w in ws); t = 0.0; words = []
+        for w in ws:
+            span = d * (len(w) + 2) / tot; words.append((t, t + span, w)); t += span
+    ap = out.with_suffix(".ass"); make_ass(words, d, ap)
     frames = int((d + 0.4) * 30)
     vf = (f"scale=1188:2112,zoompan=z='min(zoom+0.0007,1.12)':d={frames}:s=1080x1920:fps=30,"
-          f"drawtext=fontfile={FONT}:textfile={tf}:fontcolor=white:fontsize=60:borderw=6:bordercolor=black:x=(w-text_w)/2:y=h*0.66:line_spacing=12")
+          f"ass={ap}:fontsdir=/usr/share/fonts/truetype/dejavu")
     run(["ffmpeg", "-y", "-i", str(img), "-i", str(aud), "-vf", vf, "-af", "apad", "-t", f"{d+0.4:.2f}",
          "-c:v", "libx264", "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-ar", "44100", str(out)])
 
@@ -130,8 +174,8 @@ def make():
     for i, sc in enumerate(scenes):
         img, aud, clip = OUT / f"s{i}.jpg", OUT / f"s{i}.mp3", OUT / f"s{i}.mp4"
         get_image(STYLE + f"{sc['image_prompt']}. Cast and setting (keep identical): {cast}", img)
-        asyncio.run(edge_tts.Communicate(sc["narration"], VOICE, rate="+5%").save(str(aud)))
-        make_clip(img, aud, sc["narration"], clip); clips.append(clip)
+        words = asyncio.run(tts_words(sc["narration"], aud))
+        make_clip(img, aud, words, sc["narration"], clip); clips.append(clip)
         time.sleep(16)  # stay under the image service's rate limit
     lst = OUT / "list.txt"; lst.write_text("".join(f"file '{c.resolve()}'\n" for c in clips))
     final = OUT / "final.mp4"
