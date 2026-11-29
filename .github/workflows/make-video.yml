@@ -17,7 +17,7 @@ defaults:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - name: install ffmpeg
@@ -40,6 +40,11 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           PRIVACY: ${{ vars.PRIVACY || 'private' }}
+          QUOTA_LIMIT: ${{ vars.QUOTA_LIMIT }}
+          IMAGE_DELAY: ${{ vars.IMAGE_DELAY }}
+          SCENES: ${{ vars.SCENES }}
+          TZ_NAME: ${{ vars.TZ_NAME }}
+          TZ_LABEL: ${{ vars.TZ_LABEL }}
       - name: save status
         if: always()
         run: |
