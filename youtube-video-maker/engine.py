@@ -1,5 +1,5 @@
 """YouTube Video Maker engine: idea -> script -> images -> voice -> video -> upload -> text you."""
-import zoneinfo, os, sys, json, time, random, subprocess, textwrap, asyncio, pathlib, datetime, urllib.parse
+import traceback, zoneinfo, os, sys, json, time, random, subprocess, textwrap, asyncio, pathlib, datetime, urllib.parse
 import requests, edge_tts
 import anim
 
@@ -171,6 +171,48 @@ def research(st):
         print("research failed (continuing without it):", e)
     return "\n".join(notes)[:3500]
 
+def clean_story(story):
+    """Free AIs sometimes return the wrong shape (a character as plain text, a prop as a string...). Repair it so the animation never crashes."""
+    if isinstance(story, list): story = next((x for x in story if isinstance(x, dict)), {})
+    story = dict(story) if isinstance(story, dict) else {}
+    def as_dict(x, key):
+        if isinstance(x, dict): d = dict(x)
+        elif isinstance(x, str) and x.strip(): d = {key: x.strip()}
+        else: return None
+        if d.get("id") is not None: d["id"] = str(d["id"])
+        return d
+    raw = story.get("characters")
+    if isinstance(raw, dict): raw = [dict(v, id=k) if isinstance(v, dict) else {"id": k} for k, v in raw.items()]
+    chars = []
+    for i, c in enumerate(raw if isinstance(raw, list) else []):
+        d = as_dict(c, "id")
+        if d:
+            d.setdefault("id", f"char{i + 1}")
+            d["glasses"] = str(d.get("glasses")).lower() in ("true", "1", "yes")
+            chars.append(d)
+    scenes = []
+    for sc in (story.get("scenes") if isinstance(story.get("scenes"), list) else [])[:20]:
+        sc = as_dict(sc, "narration")
+        if not sc or not str(sc.get("narration") or "").strip(): continue
+        sc["narration"] = str(sc["narration"]).strip()
+        sc["bg_prompt"] = str(sc.get("bg_prompt") or story.get("setting") or "a quiet room")
+        gp = sc.get("ground_prop")
+        if isinstance(gp, str) and gp.strip(): gp = {"type": gp.strip().lower(), "x": 0.5}
+        sc["ground_prop"] = gp if isinstance(gp, dict) else None
+        sc["chars"] = [d for d in (as_dict(c, "id") for c in (sc.get("chars") if isinstance(sc.get("chars"), list) else [])) if d and d.get("id")]
+        scenes.append(sc)
+    if not scenes: raise RuntimeError("The AI returned no usable scenes")
+    ids = {c["id"] for c in chars}
+    for sc in scenes:
+        for c in sc["chars"]:
+            if c["id"] not in ids: chars.append({"id": c["id"]}); ids.add(c["id"])
+    story["characters"], story["scenes"] = chars, scenes
+    story["title"] = str(story.get("title") or "What If?")
+    story["description"] = str(story.get("description") or "")
+    story["setting"] = str(story.get("setting") or "")
+    story["hashtags"] = [str(h) for h in story["hashtags"]] if isinstance(story.get("hashtags"), list) else ["#Shorts", "#WhatIf", "#Animation"]
+    return story
+
 def get_image(prompt, path, seed):
     """Pollinations: uses your free key if set (POLLINATIONS_API_KEY), else the throttled anonymous endpoint."""
     key = os.getenv("POLLINATIONS_API_KEY")
@@ -287,7 +329,7 @@ def upload(path, story, thumb=None):
 def make(st):
     used = jload(USED, [])
     insights = research(st)
-    story = write_story(used, insights)
+    story = clean_story(write_story(used, insights))
     chars = {c["id"]: c for c in story["characters"] if c.get("id")}
     seed = random.randint(1, 10**6)  # one seed per video keeps the painted look consistent
     state, clips = {}, []
@@ -337,8 +379,11 @@ def main():
             notify(f"✅ Video done: {v['title']}\n{v['url']}\nPrivacy: {v['privacy']}\n\n{quota_line()}")
         st["runs"].append({"mode": mode, "ok": True, "time": now, "msg": msg})
     except Exception as e:
-        st["runs"].append({"mode": mode, "ok": False, "time": now, "msg": str(e)[:300]})
-        notify(f"❌ {mode} failed: {str(e)[:300]}")
+        tb = traceback.extract_tb(e.__traceback__)[-1]
+        detail = f"{type(e).__name__}: {str(e)[:250]} (in {tb.name}, line {tb.lineno})"
+        print(traceback.format_exc())
+        st["runs"].append({"mode": mode, "ok": False, "time": now, "msg": detail})
+        notify(f"❌ {mode} failed: {detail}")
     st["runs"] = st["runs"][-50:]; st["updated"] = now; st["quota"] = dict(QUOTA)
     STATUS.write_text(json.dumps(st, indent=1))
 
