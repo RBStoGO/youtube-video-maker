@@ -70,15 +70,24 @@ Return JSON only: {{"title": "curiosity title under 70 chars", "description": "2
 "image_prompt": "one concrete visual moment for this scene: character poses, expressions, props, camera framing"}}]}}""")
 
 def get_image(prompt, path):
-    url = "https://image.pollinations.ai/prompt/" + urllib.parse.quote(prompt) + f"?width=1080&height=1920&nologo=true&seed={random.randint(1, 10**6)}"
-    for i in range(5):
-        try:
-            r = requests.get(url, timeout=180)
-            if r.ok and r.headers.get("content-type", "").startswith("image"):
-                path.write_bytes(r.content); return
-        except Exception as e: print("img retry", e)
-        time.sleep(10 * (i + 1))
-    raise RuntimeError("image generation failed")
+    """Pollinations: uses your free key if set (POLLINATIONS_API_KEY), else the throttled anonymous endpoint."""
+    key = os.getenv("POLLINATIONS_API_KEY")
+    q = urllib.parse.quote(prompt[:900])
+    seed = random.randint(1, 10**6)
+    urls = []
+    if key: urls.append(f"https://gen.pollinations.ai/image/{q}?model=flux&width=1080&height=1920&nologo=true&seed={seed}&key={key}")
+    urls.append(f"https://image.pollinations.ai/prompt/{q}?width=1080&height=1920&nologo=true&model=flux&seed={seed}")
+    last = ""
+    for i in range(4):
+        for u in urls:
+            try:
+                r = requests.get(u, timeout=180)
+                if r.ok and r.headers.get("content-type", "").startswith("image"):
+                    path.write_bytes(r.content); return
+                last = f"{r.status_code} {r.text[:120]}"
+            except Exception as e: last = str(e)[:120]
+        time.sleep(20 * (i + 1))
+    raise RuntimeError("image generation failed: " + last)
 
 def run(cmd): subprocess.run(cmd, check=True, capture_output=True)
 
@@ -123,6 +132,7 @@ def make():
         get_image(STYLE + f"{sc['image_prompt']}. Cast and setting (keep identical): {cast}", img)
         asyncio.run(edge_tts.Communicate(sc["narration"], VOICE, rate="+5%").save(str(aud)))
         make_clip(img, aud, sc["narration"], clip); clips.append(clip)
+        time.sleep(16)  # stay under the image service's rate limit
     lst = OUT / "list.txt"; lst.write_text("".join(f"file '{c.resolve()}'\n" for c in clips))
     final = OUT / "final.mp4"
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(final)])
