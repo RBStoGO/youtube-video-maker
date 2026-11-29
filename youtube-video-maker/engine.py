@@ -1,6 +1,7 @@
 """YouTube Video Maker engine: idea -> script -> images -> voice -> video -> upload -> text you."""
 import os, sys, json, time, random, subprocess, textwrap, asyncio, pathlib, datetime, urllib.parse
 import requests, edge_tts
+import anim
 
 ROOT = pathlib.Path(__file__).parent
 OUT = ROOT / "out"; OUT.mkdir(exist_ok=True)
@@ -9,12 +10,10 @@ USED = ROOT / "used.json"
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 VOICE = os.getenv("VOICE", "en-US-GuyNeural")
 
-# Visual style: fast-paced "Rick's Clips" look - simple 2D bean characters in rich painted worlds.
-STYLE = ("Vertical 9:16 frame. Minimalist 2D bean-shaped characters with simple black outlines, flat white or solid-colored bodies, "
-         "rubbery thin limbs, dot eyes, expressive eyebrows and a small mouth, told apart only by hats, hair silhouettes or props. "
-         "Set in a detailed, rich, atmospheric 2D painted illustrated background with strong lighting, depth, shadows and color grading; "
-         "the simple characters have soft contact shadows and rim lighting so they blend into the world. "
-         "Sharp, high quality, cinematic composition. No text, no captions, no watermark, no logos.")
+# Backgrounds are painted by AI; the characters are drawn and animated by anim.py.
+STYLE = ("Vertical 9:16. Detailed, rich, atmospheric 2D painted illustration of an EMPTY location: strong lighting, depth, shadows, "
+         "color grading. Eye-level camera, wide open flat floor area across the lower third of the frame. "
+         "No people, no characters, no creatures, no text, no watermark, no logos.")
 SCENES = int(os.getenv("SCENES", "12"))   # ~3 seconds each = fast cuts
 NICHE_QUERIES = ["what if animation story", "2D animated what if shorts", "animated storytime funny shorts",
                  "what if every animation", "stickman animation story"]
@@ -65,22 +64,33 @@ def llm(prompt):
     raise RuntimeError("No LLM worked: " + " | ".join(errs))
 
 def write_story(used, insights):
-    return llm(f"""You write viral YouTube Shorts "What if..." animated stories in the fast-paced style of channels like Rick's Clips
-(minimalist 2D characters in rich painted worlds, a narrator tells the story, cuts every ~3 seconds).
+    return llm(f"""You write viral YouTube Shorts "What if..." animated stories in the fast-paced style of channels like Rick's Clips:
+minimalist 2D bean characters acting out the story in rich painted worlds while a narrator tells it, with a cut every ~3 seconds.
+Characters are animated by a code engine from the vocabulary below. Backgrounds are painted EMPTY by an AI.
 CREATOR PLAYBOOK (follow it):
-1. HOOK: scene 1 narration is a gripping hook of 6-9 words that lands in the first 1-3 seconds, and scene 1 is the most striking, curiosity-triggering visual.
-2. FAST PACING: exactly {SCENES} scenes. Each scene is ONE quick beat of about 3 seconds. Change the camera every scene (close-up reaction, wide establishing shot, over-the-shoulder, low angle, high angle, quick reaction cutaway).
-3. Each scene's narration is 8-10 words: clear cause and effect, escalating stakes, a surprising twist, and a satisfying ending in the last scene.
+1. HOOK: scene 1 narration is a gripping hook of 6-9 words that lands in the first 1-3 seconds, with a striking visual.
+2. FAST PACING: exactly {SCENES} scenes, each ONE quick beat of about 3 seconds. Change the camera every scene.
+3. Each scene's narration is 8-10 words: clear cause and effect, escalating stakes, a surprising twist, a satisfying ending in the last scene.
 4. TALK TO THE AUDIENCE: the last scene leaves a dilemma or question that makes viewers comment.
 5. TITLE: curiosity-driven, under 60 characters, honest (no false claims).
 6. Fresh premise: strange everyday discovery, unexpected rule, unintended consequences, visual twist. Do NOT repeat these titles: {used[-30:]}
-7. STUDY WHAT WORKS: below is data on what is performing right now. Learn the PATTERNS (topic type, hook style, title wording, pacing) and make something ORIGINAL. Never copy a story, characters or lines.
+7. STUDY WHAT WORKS: learn the PATTERNS (topic type, hook style, title wording, pacing) from the data below but make something ORIGINAL. Never copy a story or lines.
 WHAT IS WORKING RIGHT NOW:
 {insights or "No data yet - rely on the playbook."}
+ANIMATION VOCABULARY (use only these words):
+- action: {anim.ACTIONS}  (walk/run move the character from x to x_to; shake = trembling with fear; shock = jumps back; fall = falls over; vanish = fades away; point = points right; cheer/jump = jumping)
+- emotion (face): {anim.EMOTIONS}
+- camera: {anim.CAMERAS}
+- hat: {anim.HATS}; props: {anim.PROPS} (a character can hold one cup/box/ball/phone; "ground_prop" places a box/ball/button/cup/phone on the floor)
+RULES: 1-3 characters, each with a different body colour (hex) and hat so they are easy to tell apart. x is horizontal position 0.15-0.85 (0 = left edge).
+Positions and sizes carry over between scenes automatically; use scale_to (1.0 = normal, 0.5 = half size, 1.4 = giant) to shrink or grow a character and it stays that size.
+bg_prompt describes ONLY the empty environment (no characters) with open floor space; keep one consistent location or move logically.
 Return JSON only: {{"title": "...", "description": "2-3 sentence premise without spoiling the ending, ask viewers to comment their answer and subscribe",
-"hashtags": ["#Shorts","#WhatIf","#Animation"], "comment_question": "one short question to pin as the first comment",
-"cast": "each character: hat/hair silhouette, body color, one unmistakable identifier; plus the main location, palette and lighting",
-"scenes": [{SCENES} objects, each {{"narration": "8-10 words", "image_prompt": "one concrete moment: camera angle, character pose and facial expression, props, background and lighting mood"}}]}}""")
+"hashtags": ["#Shorts","#WhatIf","#Animation"], "comment_question": "one short question as the first comment",
+"setting": "main location, colour palette and lighting",
+"characters": [{{"id": "leo", "color": "#ffffff", "accent": "#e63946", "hat": "cap", "glasses": false}}],
+"scenes": [{SCENES} objects like {{"narration": "8-10 words", "bg_prompt": "empty environment, lighting, mood", "camera": "push",
+"ground_prop": null, "chars": [{{"id": "leo", "x": 0.3, "x_to": 0.6, "scale_to": 1.0, "action": "walk", "emotion": "happy", "prop": null}}]}}]}}""")
 
 # ---------- research: learn from what works ----------
 def own_stats(yt, st):
@@ -182,7 +192,7 @@ def make_ass(words, dur, path):
     ass = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]\n"
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, "
            "StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
-           "Style: Cap,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,7,2,2,60,60,560,1\n\n"
+           "Style: Cap,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,7,2,2,60,60,1240,1\n\n"
            "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
     words = [(a, b, w.replace("{", "").replace("}", "").upper()) for a, b, w in words if w.strip()]
     chunks, cur = [], []
@@ -201,29 +211,14 @@ def make_ass(words, dur, path):
             ass += f"Dialogue: 0,{_t(st)},{_t(end)},Cap,,0,0,0,,{txt}\n"
     path.write_text(ass, encoding="utf-8")
 
-def motion(i, frames):
-    """Different camera move per cut: push-in, pull-out, pan, shaky push-in."""
-    cx, cy = "x='iw/2-(iw/zoom/2)'", "y='ih/2-(ih/zoom/2)'"
-    e = i % 4
-    if e == 0: return f"z='min(zoom+0.0013,1.22)':{cx}:{cy}"
-    if e == 1: return f"z='if(eq(on,0),1.22,max(zoom-0.0013,1.0))':{cx}:{cy}"
-    if e == 2: return f"z=1.16:x='(iw-iw/zoom)*on/{frames}':{cy}"
-    return "z='min(zoom+0.0010,1.16)':x='iw/2-(iw/zoom/2)+sin(on/2)*9':y='ih/2-(ih/zoom/2)+cos(on/2.3)*9'"
-
-def make_clip(img, aud, words, text, out, i=0):
+def make_clip(img, aud, words, text, out, i, scene):
     d = duration(aud)
     if not words:  # fallback: spread the words evenly over the audio
         ws = text.split(); tot = sum(len(w) + 2 for w in ws); t = 0.0; words = []
         for w in ws:
             span = d * (len(w) + 2) / tot; words.append((t, t + span, w)); t += span
-    ap = out.with_suffix(".ass"); make_ass(words, d, ap)
-    frames = int((d + 0.3) * 30)
-    vf = (f"scale=1620:2880,zoompan={motion(i, frames)}:d={frames}:s=1080x1920:fps=30,"
-          f"eq=contrast=1.06:saturation=1.18,unsharp=5:5:0.7,"
-          f"ass={ap}:fontsdir=/usr/share/fonts/truetype/dejavu")
-    run(["ffmpeg", "-y", "-i", str(img), "-i", str(aud), "-vf", vf, "-af", "apad", "-t", f"{d+0.3:.2f}",
-         "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-r", "30",
-         "-c:a", "aac", "-ar", "44100", str(out)])
+    ap = out.with_suffix(".ass"); make_ass(words, d + 0.3, ap)
+    anim.render_scene(img, scene, d, aud, str(ap), out, i)
 
 def creds():
     from google.oauth2.credentials import Credentials
@@ -255,19 +250,23 @@ def make(st):
     used = jload(USED, [])
     insights = research(st)
     story = write_story(used, insights)
-    cast = story["cast"]; scenes = story["scenes"]
-    seed = random.randint(1, 10**6)  # same seed for the whole video keeps the look consistent
-    clips = []
-    for i, sc in enumerate(scenes):
+    chars = {c["id"]: c for c in story["characters"] if c.get("id")}
+    seed = random.randint(1, 10**6)  # one seed per video keeps the painted look consistent
+    state, clips = {}, []
+    for i, sc in enumerate(story["scenes"]):
         img, aud, clip = OUT / f"s{i}.jpg", OUT / f"s{i}.mp3", OUT / f"s{i}.mp4"
-        get_image(f"{sc['image_prompt']}. Characters and setting (keep identical in every shot): {cast}. {STYLE}", img, seed)
+        get_image(f"{sc['bg_prompt']}. Setting: {story.get('setting', '')}. {STYLE}", img, seed)
         words = asyncio.run(tts_words(sc["narration"], aud))
-        make_clip(img, aud, words, sc["narration"], clip, i); clips.append(clip)
+        sc["items"] = anim.resolve(sc, chars, state)
+        make_clip(img, aud, words, sc["narration"], clip, i, sc); clips.append(clip)
         time.sleep(int(os.getenv("IMAGE_DELAY", "16")))  # stay under the image service's rate limit
     lst = OUT / "list.txt"; lst.write_text("".join(f"file '{c.resolve()}'\n" for c in clips))
     final = OUT / "final.mp4"
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(final)])
-    vid, privacy = upload(final, story, OUT / "s0.jpg") if os.getenv("YT_REFRESH_TOKEN") else (None, "not uploaded")
+    thumb = OUT / "thumb.jpg"
+    try: run(["ffmpeg", "-y", "-ss", "1.2", "-i", str(clips[0]), "-frames:v", "1", "-q:v", "2", str(thumb)])
+    except Exception: thumb = None
+    vid, privacy = upload(final, story, thumb) if os.getenv("YT_REFRESH_TOKEN") else (None, "not uploaded")
     used.append(story["title"]); USED.write_text(json.dumps(used))
     return {"title": story["title"], "url": f"https://youtube.com/shorts/{vid}" if vid else "", "privacy": privacy,
             "date": datetime.date.today().isoformat(), "id": vid}
