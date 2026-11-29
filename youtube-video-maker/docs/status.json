@@ -23,6 +23,12 @@
    "ok": true,
    "time": "2026-11-29 04:54 UTC",
    "msg": "What If Your Mirror Showed Who Was Thinking of You? (private)"
+  },
+  {
+   "mode": "checkup",
+   "ok": true,
+   "time": "2026-11-29 05:36 UTC",
+   "msg": "Channel: 2 subs, 0 views\nWhat If Erasing Bad Memories Made a Mons: 4 views\nWhat If Your Shadow Lived 10 Seconds in : 3 views\nWhat If Your Phone Camera Erased Everyth: 8 views\nWhat If Your Mirror Showed Who Was Think: 0 views"
   }
  ],
  "videos": [
@@ -31,29 +37,33 @@
    "url": "https://youtube.com/shorts/s3noMHq8R9E",
    "privacy": "private",
    "date": "2026-11-29",
-   "id": "s3noMHq8R9E"
+   "id": "s3noMHq8R9E",
+   "views": 4
   },
   {
    "title": "What If Your Shadow Lived 10 Seconds in the Future?",
    "url": "https://youtube.com/shorts/Jfkb2LhGEXo",
    "privacy": "private",
    "date": "2026-11-29",
-   "id": "Jfkb2LhGEXo"
+   "id": "Jfkb2LhGEXo",
+   "views": 3
   },
   {
    "title": "What If Your Phone Camera Erased Everything It Captured?",
    "url": "https://youtube.com/shorts/DzFHkiDwyHg",
    "privacy": "private",
    "date": "2026-11-29",
-   "id": "DzFHkiDwyHg"
+   "id": "DzFHkiDwyHg",
+   "views": 8
   },
   {
    "title": "What If Your Mirror Showed Who Was Thinking of You?",
    "url": "https://youtube.com/shorts/8i5xBrH2vTM",
    "privacy": "private",
    "date": "2026-11-29",
-   "id": "8i5xBrH2vTM"
+   "id": "8i5xBrH2vTM",
+   "views": 0
   }
  ],
- "updated": "2026-11-29 04:54 UTC"
+ "updated": "2026-11-29 05:36 UTC"
 }
