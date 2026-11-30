@@ -1,6 +1,7 @@
 requests
 edge-tts
 Pillow
+numpy
 google-api-python-client
 google-auth
 google-auth-oauthlib
