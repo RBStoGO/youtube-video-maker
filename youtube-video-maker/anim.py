@@ -213,6 +213,24 @@ def resolve(scene, chars, state):
     return items
 
 
+def detect_ground(bg):
+    """Finds the floor line in a painted background (the strongest horizontal brightness change in the lower part)."""
+    rows = bg.convert("L").resize((1, 192), Image.BOX).tobytes()
+    best, bi = 0.0, None
+    for i in range(int(0.58 * 192), int(0.88 * 192)):
+        g = abs(sum(rows[i + 1:i + 4]) / 3 - sum(rows[i - 3:i]) / 3)
+        if g > best: best, bi = g, i
+    if bi is None or best < 9: return GROUND
+    return max(0.66, min(0.86, bi / 192 + 0.06))   # feet a little below the edge = standing on the floor
+
+
+def tint_sprite(spr, color, k=0.10):
+    """Mixes a little of the scene's colour into the flat character so it sits in the world."""
+    a = spr.split()[3]
+    out = Image.blend(spr.convert("RGB"), Image.new("RGB", spr.size, color), k); out.putalpha(a)
+    return out
+
+
 def _shadow():
     im = Image.new("RGBA", (400, 100), (0, 0, 0, 0))
     ImageDraw.Draw(im).ellipse((40, 25, 360, 75), fill=(0, 0, 0, 120))
@@ -222,13 +240,16 @@ def _shadow():
 def render_scene(bg_path, scene, dur, aud, ass_path, out, idx=0):
     bg = Image.open(bg_path).convert("RGB").resize((CW, CH), Image.LANCZOS)
     items = scene.get("items", [])
+    ground = detect_ground(bg)
+    depth = 0.8 + 0.2 * (ground - 0.66) / 0.20   # farther back = a bit smaller
+    tint = bg.crop((0, int(ground * CH) - 40, CW, int(ground * CH) + 120)).resize((1, 1), Image.BOX).getpixel((0, 0))
     gp = scene.get("ground_prop") or {}
     if gp.get("type") in PROPS:
         gi = Image.new("RGBA", (int(260 * K), int(220 * K)), (0, 0, 0, 0)); draw_prop(Pen(gi), gp["type"], 130, 110, 1.4)
         gi = gi.resize((int(260 * R * 1.0 * 1.3), int(220 * R * 1.3)), Image.LANCZOS)
         try: gx = float(gp.get("x", 0.5))
         except Exception: gx = 0.5
-        bg.paste(gi, (int(gx * CW - gi.width / 2), int(GROUND * CH - gi.height * 0.55)), gi)
+        bg.paste(gi, (int(gx * CW - gi.width / 2), int(ground * CH - gi.height * 0.55)), gi)
     shadow = _shadow()
     n = int((dur + 0.3) * 30); T = n / 30
     cam = scene.get("camera") if scene.get("camera") in CAMERAS else "push"
@@ -244,14 +265,14 @@ def render_scene(bg_path, scene, dur, aud, ass_path, out, idx=0):
         for j, it in enumerate(items):
             p = pose(it["action"], t, T)
             e = ease(u)
-            s = it["s0"] + (it["s1"] - it["s0"]) * e
+            s = (it["s0"] + (it["s1"] - it["s0"]) * e) * depth
             X = (it["x0"] + (it["x1"] - it["x0"]) * e) * CW + p["dx"] * R * s
-            Y = GROUND * CH
+            Y = ground * CH
             blink = ((t + j * 1.3) % 3.2) < 0.12
             spr = draw_sprite(it["ch"], p, it["emo"], blink, it["prop"])
             f = R * s / K
             w2, h2 = max(2, int(SW * K * f * p["sx"])), max(2, int(SH * K * f * p["sy"]))
-            spr = spr.resize((w2, h2), Image.BILINEAR)
+            spr = tint_sprite(spr.resize((w2, h2), Image.BILINEAR), tint)
             fx2, fy2 = FX * R * s * p["sx"], FY * R * s * p["sy"]
             if p["alpha"] < 0.99:
                 a = spr.split()[3].point(lambda v, al=p["alpha"]: int(v * al)); spr.putalpha(a)
