@@ -101,6 +101,12 @@
    "ok": false,
    "time": "2026-11-30 12:31 UTC",
    "msg": "RuntimeError: image generation failed: 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now (in get_image, line 243)"
+  },
+  {
+   "mode": "make",
+   "ok": false,
+   "time": "2026-11-30 21:50 UTC",
+   "msg": "RuntimeError: image generation failed: 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now (in get_image, line 522)"
   }
  ],
  "videos": [
@@ -110,7 +116,9 @@
    "privacy": "private",
    "date": "2026-11-29",
    "id": "s3noMHq8R9E",
-   "views": 7
+   "views": 7,
+   "likes": 1,
+   "comments": 0
   },
   {
    "title": "What If Your Shadow Lived 10 Seconds in the Future?",
@@ -118,7 +126,9 @@
    "privacy": "private",
    "date": "2026-11-29",
    "id": "Jfkb2LhGEXo",
-   "views": 3
+   "views": 3,
+   "likes": 0,
+   "comments": 0
   },
   {
    "title": "What If Your Phone Camera Erased Everything It Captured?",
@@ -126,7 +136,9 @@
    "privacy": "private",
    "date": "2026-11-29",
    "id": "DzFHkiDwyHg",
-   "views": 9
+   "views": 9,
+   "likes": 2,
+   "comments": 0
   },
   {
    "title": "What If Your Mirror Showed Who Was Thinking of You?",
@@ -134,7 +146,9 @@
    "privacy": "private",
    "date": "2026-11-29",
    "id": "8i5xBrH2vTM",
-   "views": 2
+   "views": 2,
+   "likes": 0,
+   "comments": 0
   },
   {
    "title": "What If Every Step You Took Made You Smaller?",
@@ -142,7 +156,9 @@
    "privacy": "private",
    "date": "2026-11-29",
    "id": "X6z6k77BCeY",
-   "views": 3
+   "views": 3,
+   "likes": 0,
+   "comments": 0
   },
   {
    "title": "What If Holding Your Breath Paused Time?",
@@ -151,7 +167,9 @@
    "date": "2026-11-30",
    "id": "pPx4RbKYqf4",
    "voice": "en-US-AndrewNeural",
-   "views": 1
+   "views": 1,
+   "likes": 0,
+   "comments": 0
   },
   {
    "title": "What If a Red Button Stole Other People's Time?",
@@ -160,7 +178,9 @@
    "date": "2026-11-30",
    "id": "vLfXKVw0cWw",
    "voice": "en-AU-WilliamNeural",
-   "views": 1
+   "views": 1,
+   "likes": 0,
+   "comments": 0
   },
   {
    "title": "What If Every Lie Made You Float?",
@@ -169,7 +189,9 @@
    "date": "2026-11-30",
    "id": "V-_rlM4djjE",
    "voice": "en-US-EricNeural",
-   "views": 1
+   "views": 1,
+   "likes": 0,
+   "comments": 0
   },
   {
    "title": "What If Every Hiccup Rewound Time by Five Seconds?",
@@ -178,13 +200,66 @@
    "date": "2026-11-30",
    "id": "2340bkCWG3E",
    "voice": "en-US-BrianNeural",
-   "views": 1
+   "views": 2,
+   "likes": 0,
+   "comments": 0
   }
  ],
- "updated": "2026-11-30 12:31 UTC",
+ "updated": "2026-11-30 21:50 UTC",
  "quota": {
   "date": "2026-11-30",
-  "used": 204
+  "used": 306
  },
- "last_voice": "en-US-BrianNeural"
+ "last_voice": "en-US-BrianNeural",
+ "learn": {
+  "market": [
+   {
+    "t": "JJ Was Kicked Out of His Village\u2026 #minecraft",
+    "v": 15630525,
+    "q": "in this village animation"
+   },
+   {
+    "t": "Growing Giant Bottle Gourds From Seed to Harvest \ud83c\udf31\ud83e\udd52 Satisfying Village Farming #",
+    "v": 13535241,
+    "q": "in this village animation"
+   },
+   {
+    "t": "A Flood Destroyed Their Home \ud83c\udf0a\ud83c\udfe1 | Building an Amazing Floating Bamboo House \u2764 #s",
+    "v": 11233789,
+    "q": "in this village animation"
+   },
+   {
+    "t": "Di Desa Ini, Angka di Tanganmu Berkurang Setiap Kali Makan Sayur \ud83d\ude33",
+    "v": 10101059,
+    "q": "in this village animation"
+   },
+   {
+    "t": "He Built a Refrigerator Out of Clay for His Wife! #villagelife #yt #ghibli #shor",
+    "v": 9984265,
+    "q": "in this village animation"
+   },
+   {
+    "t": "\ud83e\udd58 Traditional Village Cooking: Hot Buttered Paratha",
+    "v": 9148086,
+    "q": "in this village animation"
+   },
+   {
+    "t": "\ud83c\udf27\ufe0fcozy rainyday 90's villagelife#ghibli#villagelife#asmr#diml#shorts#shortsfeed#",
+    "v": 7467035,
+    "q": "in this village animation"
+   },
+   {
+    "t": "\ud83c\udf33\ud83c\udf48 Growing a Guava Orchard & Selling Fresh Fruits! \u2764\ufe0f Village Life ASMR #Ghibli ",
+    "v": 7132311,
+    "q": "in this village animation"
+   }
+  ],
+  "rules": [
+   "Focus on themes involving erasing or deletion, as 'Erased' titles performed best with top scores. (weak evidence)",
+   "Incorporate phone or technology concepts, which achieved the highest views (9) and score (49). (weak evidence)",
+   "Use monster or consequence-driven horror themes over mild body/time transformations to drive likes. (weak evidence)",
+   "Avoid concepts based on steps, shadows, or mirrors, which resulted in low views (2-3) and zero likes. (weak evidence)"
+  ],
+  "rules_ts": "2026-11-30T21:54:00.519304"
+ }
 }
