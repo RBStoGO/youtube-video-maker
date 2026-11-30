@@ -8,7 +8,17 @@ OUT = ROOT / "out"; OUT.mkdir(exist_ok=True)
 STATUS = ROOT / "docs" / "status.json"
 USED = ROOT / "used.json"
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-VOICE = os.getenv("VOICE", "en-US-GuyNeural")
+# A different narrator each video (set the VOICE variable to lock one voice).
+VOICES = ["en-US-AndrewNeural", "en-US-BrianNeural", "en-US-ChristopherNeural", "en-US-EricNeural", "en-US-GuyNeural",
+          "en-US-RogerNeural", "en-US-SteffanNeural", "en-GB-RyanNeural", "en-AU-WilliamNeural",
+          "en-US-AriaNeural", "en-US-JennyNeural", "en-US-MichelleNeural", "en-GB-SoniaNeural"]
+FALLBACK_VOICE = "en-US-GuyNeural"
+
+def pick_voice(st):
+    v = os.getenv("VOICE")
+    if v: return v
+    last = st.get("last_voice")
+    return random.choice([x for x in VOICES if x != last] or VOICES)
 
 # Backgrounds are painted by AI; the characters are drawn and animated by anim.py.
 STYLE = ("Vertical 9:16. Detailed, rich, atmospheric 2D painted illustration of an EMPTY location: strong lighting, depth, shadows, "
@@ -218,7 +228,7 @@ def get_image(prompt, path, seed):
     key = os.getenv("POLLINATIONS_API_KEY")
     q = urllib.parse.quote(prompt[:1400])
     urls = []
-    if key: urls.append(f"https://gen.pollinations.ai/image/{q}?model=flux&width=1080&height=1920&nologo=true&seed={seed}&key={key}")
+    if key: urls.append(f"https://gen.pollinations.ai/image/{q}?model=flux&width=1080&height=1920&nologo=true&seed={seed}&negative_prompt=people%2Ccharacters%2Ctext%2Cwatermark&key={key}")
     urls.append(f"https://image.pollinations.ai/prompt/{q}?width=1080&height=1920&nologo=true&model=flux&seed={seed}")
     last = ""
     for i in range(4):
@@ -238,18 +248,25 @@ def duration(p):
     return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)],
                                 capture_output=True, text=True, check=True).stdout.strip())
 
-async def tts_words(text, path):
-    """Saves the narration audio and returns [(start, end, word)] timings from the voice engine."""
-    kw = {"rate": "+5%"}
-    try: com = edge_tts.Communicate(text, VOICE, boundary="WordBoundary", **kw)
-    except TypeError: com = edge_tts.Communicate(text, VOICE, **kw)
+async def _speak(text, path, voice, rate):
+    kw = {"rate": rate}
+    try: com = edge_tts.Communicate(text, voice, boundary="WordBoundary", **kw)
+    except TypeError: com = edge_tts.Communicate(text, voice, **kw)
     words = []
     with open(path, "wb") as f:
         async for ch in com.stream():
             if ch["type"] == "audio": f.write(ch["data"])
             elif ch["type"] == "WordBoundary":
                 words.append((ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7, ch["text"]))
+    if os.path.getsize(path) < 500: raise RuntimeError("no audio received")
     return words
+
+async def tts_words(text, path, voice=FALLBACK_VOICE, rate="+5%"):
+    """Saves the narration and returns [(start, end, word)] timings. Falls back to a safe voice if the chosen one fails."""
+    try: return await _speak(text, path, voice, rate)
+    except Exception as e:
+        print(f"voice {voice} failed ({e}); using {FALLBACK_VOICE}")
+        return await _speak(text, path, FALLBACK_VOICE, rate)
 
 def _t(t):
     return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
@@ -259,19 +276,21 @@ def make_ass(words, dur, path):
     ass = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]\n"
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, "
            "StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
-           "Style: Cap,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,7,2,2,60,60,1240,1\n\n"
+           "Style: Cap,DejaVu Sans,80,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,1,0,0,0,100,100,0,0,1,9,3,2,60,60,1240,1\n\n"
            "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
     words = [(a, b, w.replace("{", "").replace("}", "").upper()) for a, b, w in words if w.strip()]
     chunks, cur = [], []
     for w in words:  # group up to 3 words, max ~15 characters so it always fits the screen
-        if cur and (len(cur) >= 3 or sum(len(x[2]) + 1 for x in cur) + len(w[2]) > 15):
+        if cur and (len(cur) >= 3 or sum(len(x[2]) + 1 for x in cur) + len(w[2]) > 14):
             chunks.append(cur); cur = []
         cur.append(w)
     if cur: chunks.append(cur)
+    flat = [w for ch in chunks for w in ch]
     for ci, chunk in enumerate(chunks):
         for j, (st, en, _) in enumerate(chunk):
-            end = chunk[j + 1][0] if j + 1 < len(chunk) else max(en, st + 0.25)
-            if ci == len(chunks) - 1 and j == len(chunk) - 1: end = max(end, dur)
+            nxt = next((flat[k + 1][0] for k, w in enumerate(flat) if w is chunk[j] and k + 1 < len(flat)), None)
+            end = nxt if nxt is not None else max(en, st + 0.25, dur)   # stay on screen until the next word: no flicker
+            if end - st < 0.12: end = st + 0.12
             txt = " ".join(
                 ("{\\c&H00D7FF&\\fscx80\\fscy80\\t(0,120,\\fscx112\\fscy112)}" + w + "{\\r}") if k == j else w
                 for k, (_, _, w) in enumerate(chunk))
@@ -332,11 +351,13 @@ def make(st):
     story = clean_story(write_story(used, insights))
     chars = {c["id"]: c for c in story["characters"] if c.get("id")}
     seed = random.randint(1, 10**6)  # one seed per video keeps the painted look consistent
+    voice = pick_voice(st); n_sc = len(story["scenes"])
     state, clips = {}, []
     for i, sc in enumerate(story["scenes"]):
         img, aud, clip = OUT / f"s{i}.jpg", OUT / f"s{i}.mp3", OUT / f"s{i}.mp4"
         get_image(f"{sc['bg_prompt']}. Setting: {story.get('setting', '')}. {STYLE}", img, seed)
-        words = asyncio.run(tts_words(sc["narration"], aud))
+        rate = "+12%" if i == 0 else ("-4%" if i == n_sc - 1 else "+5%")   # punchy hook, slower final line
+        words = asyncio.run(tts_words(sc["narration"], aud, voice, rate))
         sc["items"] = anim.resolve(sc, chars, state)
         make_clip(img, aud, words, sc["narration"], clip, i, sc); clips.append(clip)
         time.sleep(env_int("IMAGE_DELAY", 16))  # stay under the image service's rate limit
@@ -349,7 +370,7 @@ def make(st):
     vid, privacy = upload(final, story, thumb) if os.getenv("YT_REFRESH_TOKEN") else (None, "not uploaded")
     used.append(story["title"]); USED.write_text(json.dumps(used))
     return {"title": story["title"], "url": f"https://youtube.com/shorts/{vid}" if vid else "", "privacy": privacy,
-            "date": datetime.date.today().isoformat(), "id": vid}
+            "date": datetime.date.today().isoformat(), "id": vid, "voice": voice}
 
 def checkup(st):
     from googleapiclient.discovery import build
@@ -375,8 +396,8 @@ def main():
             st["quota"] = dict(QUOTA); st["updated"] = now; STATUS.write_text(json.dumps(st, indent=1)); return
         if mode == "checkup": msg = checkup(st); notify("📊 Check-up\n" + msg)
         else:
-            v = make(st); st["videos"].append(v); msg = f"{v['title']} ({v['privacy']})"
-            notify(f"✅ Video done: {v['title']}\n{v['url']}\nPrivacy: {v['privacy']}\n\n{quota_line()}")
+            v = make(st); st["videos"].append(v); st["last_voice"] = v.get("voice"); msg = f"{v['title']} ({v['privacy']})"
+            notify(f"✅ Video done: {v['title']}\n{v['url']}\nPrivacy: {v['privacy']}\n🎙 Voice: {v.get('voice', '?').replace('Neural', '')}\n\n{quota_line()}")
         st["runs"].append({"mode": mode, "ok": True, "time": now, "msg": msg})
     except Exception as e:
         tb = traceback.extract_tb(e.__traceback__)[-1]
