@@ -180,7 +180,7 @@ RULES:
 5. HERO OBJECT appears (shot hero, or ground_prop type "hero", or a held prop "hero") in at least 3 scenes including scene 1.
 6. READABLE WORDS: include "signs" (exact texts from the plan) in at least 2 scenes, with x far from the characters.
 7. Vary actions (at least 5 different) and emotions so the story is acted out, not just described. Positions and sizes carry over between scenes; use scale_to (1.0 normal, 0.5 half size, 1.4 giant) to shrink or grow a character.
-8. bg_prompt describes ONLY the EMPTY environment for that scene (a different part or angle of the same location), with open floor space and no writing on signs.
+8. BACKGROUNDS: use at most 4 DIFFERENT bg_prompt texts in the whole script and repeat the exact same text for scenes in the same place (the camera makes each scene look different). bg_prompt describes ONLY the EMPTY environment, with open floor space and no writing on signs.
 9. TITLE: curiosity-driven, under 60 characters, honest, hook first, main keyword included (not always "What if"). DESCRIPTION: 2-3 sentences, the FIRST under 100 characters stating the premise as a hook with search keywords, no spoilers. thumb_text: 2-4 ALL-CAPS words that spark curiosity (not a copy of the title).
 LEARNED NOTES: {notes or "none yet"}
 {VOCAB}
@@ -502,24 +502,40 @@ def best_thumb_scene(scenes):
         if sc_score > best: best, bi = sc_score, i
     return bi
 
+_LAST_FREE_IMG = [0.0]
+IMG_STATS = {"ok": 0, "fallback": 0, "failed": 0, "errors": []}
+
 def get_image(prompt, path, seed, size=(1080, 1920)):
-    """Pollinations: uses your free key if set (POLLINATIONS_API_KEY), else the throttled anonymous endpoint."""
-    key = os.getenv("POLLINATIONS_API_KEY")
-    q = urllib.parse.quote(prompt[:1400])
-    urls = []
-    if key: urls.append(f"https://gen.pollinations.ai/image/{q}?model=flux&width={size[0]}&height={size[1]}&nologo=true&seed={seed}&negative_prompt=people%2Ccharacters%2Ctext%2Cwatermark&key={key}")
-    urls.append(f"https://image.pollinations.ai/prompt/{q}?width={size[0]}&height={size[1]}&nologo=true&model=flux&seed={seed}")
-    last = ""
-    for i in range(4):
-        for u in urls:
+    """Pollinations. With your key there is no per-IP limit. The free endpoint allows ONE image at a time, at least 45 s apart per IP, so we wait for our slot,
+    honour Retry-After, and report every failure (not just the last one)."""
+    key = os.getenv("POLLINATIONS_API_KEY"); gap = env_int("IMAGE_GAP", 46)
+    q = urllib.parse.quote(prompt[:1400]); urls = []
+    if key: urls.append(("key", f"https://gen.pollinations.ai/image/{q}?model=flux&width={size[0]}&height={size[1]}&nologo=true&seed={seed}&negative_prompt=people%2Ccharacters%2Ctext%2Cwatermark&key={key}"))
+    urls.append(("free", f"https://image.pollinations.ai/prompt/{q}?width={size[0]}&height={size[1]}&nologo=true&model=flux&seed={seed}"))
+    errs = []
+    tries = 1 if IMG_STATS["failed"] else 3     # after one complete failure the service is probably down: don't keep waiting
+    for attempt in range(tries):
+        retry = 0
+        for label, u in urls:
+            if label == "free":
+                wait = gap - (time.time() - _LAST_FREE_IMG[0])
+                if wait > 0: time.sleep(wait)
+                _LAST_FREE_IMG[0] = time.time()
             try:
                 r = requests.get(u, timeout=180)
                 if r.ok and r.headers.get("content-type", "").startswith("image"):
-                    path.write_bytes(r.content); return
-                last = f"{r.status_code} {r.text[:120]}"
-            except Exception as e: last = str(e)[:120]
-        time.sleep(20 * (i + 1))
-    raise RuntimeError("image generation failed: " + last)
+                    path.write_bytes(r.content); IMG_STATS["ok"] += 1; return
+                errs.append(f"{label} {r.status_code}"); retry = max(retry, int(r.headers.get("Retry-After", 0) or 0))
+            except Exception as e: errs.append(f"{label} {str(e)[:60]}")
+        if attempt < tries - 1: time.sleep(min(120, retry or 30 * (attempt + 1)))
+    IMG_STATS["errors"] = errs[-4:]; IMG_STATS["failed"] += 1
+    raise RuntimeError("image generation failed: " + ", ".join(errs[-4:]))
+
+def scene_background(prompt, path, seed):
+    """Never lets a busy image service kill a video: if the AI picture fails, a drawn backdrop is used instead."""
+    try: get_image(prompt, path, seed)
+    except Exception as e:
+        print("background fallback:", e); IMG_STATS["fallback"] += 1; anim.make_fallback_bg(path, seed)
 
 def run(cmd): subprocess.run(cmd, check=True, capture_output=True)
 
@@ -688,22 +704,25 @@ def make(st):
     chars = {c["id"]: c for c in story["characters"] if c.get("id")}
     seed = random.randint(1, 10**6)  # one seed per video keeps the painted look consistent
     voice = pick_voice(st); n_sc = len(story["scenes"]); hero = make_hero(story, seed)
-    state, clips, durs = {}, [], []
+    state, clips, durs, bgs, bg_paths = {}, [], [], {}, []
     for i, sc in enumerate(story["scenes"]):
-        img, aud, clip = OUT / f"s{i}.jpg", OUT / f"s{i}.mp3", OUT / f"s{i}.mp4"
-        get_image(f"{sc['bg_prompt']}. Setting: {story.get('setting', '')}. {STYLE}", img, seed)
+        aud, clip = OUT / f"s{i}.mp3", OUT / f"s{i}.mp4"; key_ = " ".join(sc["bg_prompt"].lower().split())
+        if key_ in bgs: img = bgs[key_]
+        elif len(bgs) >= env_int("MAX_BACKGROUNDS", 4): img = list(bgs.values())[i % len(bgs)]     # reuse a place we already painted
+        else:
+            img = OUT / f"bg{len(bgs)}.jpg"; scene_background(f"{sc['bg_prompt']}. Setting: {story.get('setting', '')}. {STYLE}", img, seed); bgs[key_] = img
+        bg_paths.append(img)
         rate = "+12%" if i == 0 else ("-4%" if i == n_sc - 1 else "+5%")   # punchy hook, slower final line
         words = asyncio.run(tts_words(sc["narration"], aud, voice, rate))
         sc["items"] = anim.resolve(sc, chars, state)
         make_clip(img, aud, words, sc["narration"], clip, i, sc, hero); clips.append(clip); durs.append(duration(clip))
-        time.sleep(env_int("IMAGE_DELAY", 16))  # stay under the image service's rate limit
     lst = OUT / "list.txt"; lst.write_text("".join(f"file '{c.resolve()}'\n" for c in clips))
     joined = OUT / "joined.mp4"; run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(joined)])
     final = add_sound(joined, OUT / "final.mp4", story["style"].get("mood", "other"), sound_events(story, durs), seed)
     thumb = OUT / "thumb.jpg"
     try:
         k = best_thumb_scene(story["scenes"])
-        anim.render_thumb(OUT / f"s{k}.jpg", story["scenes"][k].get("items", []), story["thumb_text"], thumb, hero)
+        anim.render_thumb(bg_paths[k], story["scenes"][k].get("items", []), story["thumb_text"], thumb, hero)
     except Exception as e:
         print("designed thumbnail failed, using a plain frame:", e)
         try: run(["ffmpeg", "-y", "-ss", "1.2", "-i", str(clips[0]), "-frames:v", "1", "-q:v", "2", str(thumb)])
@@ -713,7 +732,7 @@ def make(st):
     return {"title": story["title"], "url": f"https://youtube.com/shorts/{vid}" if vid else "", "privacy": privacy,
             "date": datetime.date.today().isoformat(), "ts": datetime.datetime.utcnow().isoformat(), "id": vid, "voice": voice,
             "style": story["style"], "hook": story["scenes"][0]["narration"][:100], "scenes": n_sc, "thumb": story["thumb_text"],
-            "experiment": experiment, "desc1": story["description"][:120], "hero": (story.get("hero_object") or "")[:60], "issues": len(issues)}
+            "bg_fallbacks": IMG_STATS["fallback"], "img_errors": ", ".join(IMG_STATS["errors"])[:120], "experiment": experiment, "desc1": story["description"][:120], "hero": (story.get("hero_object") or "")[:60], "issues": len(issues)}
 
 def checkup(st):
     from googleapiclient.discovery import build
@@ -746,7 +765,7 @@ def main():
             msg = insights_text(st); notify(msg + "\n\n" + quota_line())
         else:
             v = make(st); st["videos"].append(v); st["last_voice"] = v.get("voice"); msg = f"{v['title']} ({v['privacy']})"
-            notify(f"✅ Video done: {v['title']}\n{v['url']}\nPrivacy: {v['privacy']}\n🖼 Thumbnail: {v.get('thumb')}\n📝 {v.get('desc1')}\n🎭 Format: {v['style'].get('format')} | Hero: {v.get('hero') or 'none'}\n🎙 Voice: {v.get('voice', '?').replace('Neural', '')}\n🧠 {'Experiment' if v.get('experiment') else 'Playing to strengths'}: {v['style']['category']} / {v['style']['hook']} / {v['style']['ending']} / {v['style']['mood']}\n\n{quota_line()}")
+            notify(f"✅ Video done: {v['title']}\n{v['url']}\nPrivacy: {v['privacy']}\n🖼 Thumbnail: {v.get('thumb')}\n📝 {v.get('desc1')}\n🎭 Format: {v['style'].get('format')} | Hero: {v.get('hero') or 'none'}\n🎙 Voice: {v.get('voice', '?').replace('Neural', '')}\n{'⚠️ Image service was busy: ' + str(v['bg_fallbacks']) + ' background(s) were drawn locally. (' + str(v.get('img_errors')) + ')' + chr(10) if v.get('bg_fallbacks') else ''}🧠 {'Experiment' if v.get('experiment') else 'Playing to strengths'}: {v['style']['category']} / {v['style']['hook']} / {v['style']['ending']} / {v['style']['mood']}\n\n{quota_line()}")
         st["runs"].append({"mode": mode, "ok": True, "time": now, "msg": msg})
     except Exception as e:
         tb = traceback.extract_tb(e.__traceback__)[-1]
