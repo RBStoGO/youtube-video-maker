@@ -632,3 +632,46 @@ def render_thumb(bg_path, items, text, out, hero=None):
     img.save(out, quality=q)
     import os
     while os.path.getsize(out) > 1_900_000 and q > 50: q -= 10; img.save(out, quality=q)
+
+
+SCHEMES = [  # sky top, sky bottom, far hills, near buildings, floor
+    ((255, 170, 110), (255, 215, 160), (190, 130, 140), (178, 98, 84), (150, 118, 86)),     # warm dusk town
+    ((90, 160, 225), (190, 225, 245), (120, 170, 160), (214, 190, 140), (126, 150, 98)),    # sunny village
+    ((48, 40, 92), (120, 84, 150), (70, 60, 120), (86, 78, 140), (66, 62, 84)),             # purple night
+    ((120, 190, 200), (220, 240, 225), (140, 190, 170), (232, 180, 120), (164, 140, 110)),  # mint morning
+    ((250, 130, 100), (255, 200, 120), (180, 90, 110), (120, 80, 100), (120, 90, 80))]      # sunset city
+
+
+def _mix(c1, c2, t): return tuple(int(c1[i] + (c2[i] - c1[i]) * t) for i in range(3))
+
+
+def make_fallback_bg(path, seed=0, w=W, h=H):
+    """A drawn 2D/3D-ish backdrop (sky, hills, boxy buildings with side faces, floor). Used when the AI image service is busy, so a video never fails."""
+    rnd = random.Random(seed); sky_t, sky_b, hill, bld, floor = rnd.choice(SCHEMES); gy = int(h * 0.74)
+    img = Image.new("RGB", (w, h)); d = ImageDraw.Draw(img)
+    for y in range(gy): d.line([(0, y), (w, y)], fill=_mix(sky_t, sky_b, y / gy))
+    sx, sy, sr = rnd.randint(150, w - 150), rnd.randint(150, 420), rnd.randint(70, 120)
+    glow = Image.new("RGBA", (w, h), (0, 0, 0, 0)); ImageDraw.Draw(glow).ellipse((sx - sr * 2, sy - sr * 2, sx + sr * 2, sy + sr * 2), fill=(255, 245, 200, 70))
+    img.paste(glow.filter(ImageFilter.GaussianBlur(40)), (0, 0), glow.filter(ImageFilter.GaussianBlur(40))); d = ImageDraw.Draw(img)
+    d.ellipse((sx - sr, sy - sr, sx + sr, sy + sr), fill=(255, 244, 205))
+    ph = [rnd.uniform(0, 6.28) for _ in range(3)]                                              # far hills
+    d.polygon([(0, gy)] + [(x, gy - 230 - 70 * math.sin(x / 190 + ph[0]) - 40 * math.sin(x / 90 + ph[1])) for x in range(0, w + 20, 20)] + [(w, gy)], fill=hill)
+    for layer, (k, top_min, top_max) in enumerate(((0.80, 420, 640), (1.0, 300, 780))):           # two rows of buildings, far then near
+        x = -40
+        while x < w:
+            bw, bh = rnd.randint(150, 250), rnd.randint(top_min, top_max); col = _mix(bld, (40, 30, 50), 0.35 * (1 - k) + rnd.uniform(0, 0.12)); top = gy - bh
+            side = _mix(col, (0, 0, 0), 0.28); roof = _mix(col, (255, 255, 255), 0.22); dx = 38
+            d.polygon([(x + bw, top), (x + bw + dx, top - 26), (x + bw + dx, gy - 26), (x + bw, gy)], fill=side)    # 3D side face
+            d.polygon([(x, top), (x + dx, top - 26), (x + bw + dx, top - 26), (x + bw, top)], fill=roof)                # roof slab
+            d.rectangle((x, top, x + bw, gy), fill=col)
+            for wx in range(x + 24, x + bw - 40, 56):
+                for wy in range(top + 40, gy - 150, 78): d.rectangle((wx, wy, wx + 30, wy + 42), fill=(250, 226, 150) if rnd.random() < 0.55 else _mix(col, (0, 0, 0), 0.35))
+            d.rectangle((x + bw // 2 - 24, gy - 90, x + bw // 2 + 24, gy), fill=_mix(col, (0, 0, 0), 0.5))
+            x += bw + rnd.randint(4, 40)
+        if layer == 0: img = img.filter(ImageFilter.GaussianBlur(1.6)); d = ImageDraw.Draw(img)   # depth: soften the far row
+    for y in range(gy, h): d.line([(0, y), (w, y)], fill=_mix(floor, _mix(floor, (0, 0, 0), 0.35), (y - gy) / (h - gy)))   # floor with a clear edge
+    d.rectangle((0, gy, w, gy + 10), fill=_mix(floor, (0, 0, 0), 0.5))
+    for i in range(-8, 9): d.line([(w / 2 + i * 60, gy + 12), (w / 2 + i * 260, h)], fill=_mix(floor, (0, 0, 0), 0.2), width=3)
+    for y in (gy + 90, gy + 230, gy + 450): d.line([(0, y), (w, y)], fill=_mix(floor, (0, 0, 0), 0.15), width=3)
+    vig = Image.radial_gradient("L").resize((w, h)).point(lambda v: int(v * 0.35)); img = Image.composite(Image.new("RGB", (w, h), (0, 0, 0)), img, vig)
+    img.save(path, quality=92)
