@@ -125,6 +125,12 @@
    "ok": true,
    "time": "2026-12-01 04:20 UTC",
    "msg": "This Vintage Phone Erases Everything It Snaps (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-01 11:36 UTC",
+   "msg": "This Photo Booth Erases Everything Inside It (private)"
   }
  ],
  "videos": [
@@ -301,17 +307,85 @@
    "experiment": false,
    "desc1": "A vintage phone erases whatever its camera captures into nothingness. When a massive landmark vanishes into a blank void",
    "hero": "A massive, hyper-realistic retro-futuristic smartphone with ",
+   "issues": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "This Photo Booth Erases Everything Inside It",
+   "url": "https://youtube.com/shorts/UfuKV4y9NMM",
+   "privacy": "private",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T11:48:21.983881",
+   "id": "UfuKV4y9NMM",
+   "voice": "en-US-RogerNeural",
+   "style": {
+    "category": "technology",
+    "hook": "shocking event",
+    "ending": "twist",
+    "mood": "creepy",
+    "format": "in this town"
+   },
+   "hook": "Milo stepped inside the glowing vintage photo booth today.",
+   "scenes": 12,
+   "thumb": "WHERE DID IT GO?!",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": false,
+   "desc1": "In this town, a creepy vintage photo booth erases anything it captures from existence.",
+   "hero": "A bulky, vintage brass-plated photo booth with glowing neon ",
    "issues": 0
   }
  ],
- "updated": "2026-12-01 04:20 UTC",
+ "updated": "2026-12-01 11:36 UTC",
  "quota": {
-  "date": "2026-11-30",
-  "used": 5712
+  "date": "2026-12-01",
+  "used": 1802
  },
- "last_voice": "en-US-BrianNeural",
+ "last_voice": "en-US-RogerNeural",
  "learn": {
   "market": [
+   {
+    "t": "tiktok ahh style \ud83e\udd40 | #bloxxeranim #roblox #animation #animationmeme #tweenslop #",
+    "v": 752052,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "Every Family Has a Monster to Protect Them\ud83d\udc40\ud83e\uddcc",
+    "v": 676654,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "Homework Nahi Kiya Toh Height Kam \ud83d\ude31 Principal Ki Ulti Padi | Roblox Story in Hin",
+    "v": 329052,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "In This Town... Roblox story #roblox #animation #robloxstory",
+    "v": 135396,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "Ranking The Best JJK Edits | Pt.140\ud83d\udd25",
+    "v": 105139,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "Make Viral ROBLOX STORY Videos & Get 100K SUBS in Just 9 Days \ud83d\udd25",
+    "v": 94297,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "When Bacon Saved Weak Dogs But...? \ud83e\udd7a #roblox #stealanegg",
+    "v": 78560,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "Pink Roblox OR New Roblox: Choose Your Side!\ud83e\udd2f\ud83c\udf80 #roblox",
+    "v": 57056,
+    "q": "roblox style story animation"
+   },
    {
     "t": "JJ Was Kicked Out of His Village\u2026 #minecraft",
     "v": 15646746,
@@ -391,46 +465,6 @@
     "t": "Pink Roblox OR New Roblox: Choose Your Side!\ud83e\udd2f\ud83c\udf80 #roblox",
     "v": 54716,
     "q": "roblox style story animation"
-   },
-   {
-    "t": "JJ Was Kicked Out of His Village\u2026 #minecraft",
-    "v": 15642514,
-    "q": "in this village animation"
-   },
-   {
-    "t": "Growing Giant Bottle Gourds From Seed to Harvest \ud83c\udf31\ud83e\udd52 Satisfying Village Farming #",
-    "v": 13555823,
-    "q": "in this village animation"
-   },
-   {
-    "t": "Di Desa Ini, Angka di Tanganmu Berkurang Setiap Kali Makan Sayur \ud83d\ude33",
-    "v": 10112914,
-    "q": "in this village animation"
-   },
-   {
-    "t": "He Built a Refrigerator Out of Clay for His Wife! #villagelife #yt #ghibli #shor",
-    "v": 10005334,
-    "q": "in this village animation"
-   },
-   {
-    "t": "\ud83e\udd58 Traditional Village Cooking: Hot Buttered Paratha",
-    "v": 9153409,
-    "q": "in this village animation"
-   },
-   {
-    "t": "\ud83c\udf27\ufe0fcozy rainyday 90's villagelife#ghibli#villagelife#asmr#diml#shorts#shortsfeed#",
-    "v": 7504875,
-    "q": "in this village animation"
-   },
-   {
-    "t": "\ud83c\udf33\ud83c\udf48 Growing a Guava Orchard & Selling Fresh Fruits! \u2764\ufe0f Village Life ASMR #Ghibli ",
-    "v": 7154533,
-    "q": "in this village animation"
-   },
-   {
-    "t": "90s ki Aam Ke Bagh Ki Dopahar \ud83e\udd6d Kaka Ki Seeti \ud83d\ude2d Ghibli styles #shorts #viralshor",
-    "v": 7082742,
-    "q": "in this village animation"
    }
   ],
   "rules": [
