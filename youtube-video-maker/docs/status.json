@@ -119,6 +119,12 @@
    "ok": true,
    "time": "2026-12-01 02:54 UTC",
    "msg": "What If Your Phone Camera Erased Real Matter? (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-01 04:20 UTC",
+   "msg": "This Vintage Phone Erases Everything It Snaps (private)"
   }
  ],
  "videos": [
@@ -267,17 +273,85 @@
    "experiment": false,
    "desc1": "What if a phone app could erase real physical junk with a single tap? Leo uses his camera to clear his cluttered room, b",
    "hero": "A glossy obsidian smartphone with a cracked tempered glass s",
+   "issues": 0,
+   "views": 1,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "This Vintage Phone Erases Everything It Snaps",
+   "url": "https://youtube.com/shorts/Ed2oyyIQwVQ",
+   "privacy": "private",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T04:26:17.649151",
+   "id": "Ed2oyyIQwVQ",
+   "voice": "en-US-BrianNeural",
+   "style": {
+    "category": "technology",
+    "hook": "shocking event",
+    "ending": "cliffhanger",
+    "mood": "chaotic",
+    "format": "day in the life"
+   },
+   "hook": "This vintage smartphone erases anything it captures into nothingness.",
+   "scenes": 12,
+   "thumb": "STOP THE CLICK",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": false,
+   "desc1": "A vintage phone erases whatever its camera captures into nothingness. When a massive landmark vanishes into a blank void",
+   "hero": "A massive, hyper-realistic retro-futuristic smartphone with ",
    "issues": 0
   }
  ],
- "updated": "2026-12-01 02:54 UTC",
+ "updated": "2026-12-01 04:20 UTC",
  "quota": {
   "date": "2026-11-30",
-  "used": 3910
+  "used": 5712
  },
- "last_voice": "en-US-SteffanNeural",
+ "last_voice": "en-US-BrianNeural",
  "learn": {
   "market": [
+   {
+    "t": "JJ Was Kicked Out of His Village\u2026 #minecraft",
+    "v": 15646746,
+    "q": "in this village animation"
+   },
+   {
+    "t": "Growing Giant Bottle Gourds From Seed to Harvest \ud83c\udf31\ud83e\udd52 Satisfying Village Farming #",
+    "v": 13571575,
+    "q": "in this village animation"
+   },
+   {
+    "t": "Di Desa Ini, Angka di Tanganmu Berkurang Setiap Kali Makan Sayur \ud83d\ude33",
+    "v": 10118752,
+    "q": "in this village animation"
+   },
+   {
+    "t": "He Built a Refrigerator Out of Clay for His Wife! #villagelife #yt #ghibli #shor",
+    "v": 10027046,
+    "q": "in this village animation"
+   },
+   {
+    "t": "\ud83e\udd58 Traditional Village Cooking: Hot Buttered Paratha",
+    "v": 9157483,
+    "q": "in this village animation"
+   },
+   {
+    "t": "\ud83c\udf27\ufe0fcozy rainyday 90's villagelife#ghibli#villagelife#asmr#diml#shorts#shortsfeed#",
+    "v": 7520029,
+    "q": "in this village animation"
+   },
+   {
+    "t": "\ud83c\udf33\ud83c\udf48 Growing a Guava Orchard & Selling Fresh Fruits! \u2764\ufe0f Village Life ASMR #Ghibli ",
+    "v": 7169408,
+    "q": "in this village animation"
+   },
+   {
+    "t": "90s ki Aam Ke Bagh Ki Dopahar \ud83e\udd6d Kaka Ki Seeti \ud83d\ude2d Ghibli styles #shorts #viralshor",
+    "v": 7082814,
+    "q": "in this village animation"
+   },
    {
     "t": "tiktok ahh style \ud83e\udd40 | #bloxxeranim #roblox #animation #animationmeme #tweenslop #",
     "v": 749522,
@@ -357,46 +431,6 @@
     "t": "90s ki Aam Ke Bagh Ki Dopahar \ud83e\udd6d Kaka Ki Seeti \ud83d\ude2d Ghibli styles #shorts #viralshor",
     "v": 7082742,
     "q": "in this village animation"
-   },
-   {
-    "t": "JJ Was Kicked Out of His Village\u2026 #minecraft",
-    "v": 15630525,
-    "q": "in this village animation"
-   },
-   {
-    "t": "Growing Giant Bottle Gourds From Seed to Harvest \ud83c\udf31\ud83e\udd52 Satisfying Village Farming #",
-    "v": 13535241,
-    "q": "in this village animation"
-   },
-   {
-    "t": "A Flood Destroyed Their Home \ud83c\udf0a\ud83c\udfe1 | Building an Amazing Floating Bamboo House \u2764 #s",
-    "v": 11233789,
-    "q": "in this village animation"
-   },
-   {
-    "t": "Di Desa Ini, Angka di Tanganmu Berkurang Setiap Kali Makan Sayur \ud83d\ude33",
-    "v": 10101059,
-    "q": "in this village animation"
-   },
-   {
-    "t": "He Built a Refrigerator Out of Clay for His Wife! #villagelife #yt #ghibli #shor",
-    "v": 9984265,
-    "q": "in this village animation"
-   },
-   {
-    "t": "\ud83e\udd58 Traditional Village Cooking: Hot Buttered Paratha",
-    "v": 9148086,
-    "q": "in this village animation"
-   },
-   {
-    "t": "\ud83c\udf27\ufe0fcozy rainyday 90's villagelife#ghibli#villagelife#asmr#diml#shorts#shortsfeed#",
-    "v": 7467035,
-    "q": "in this village animation"
-   },
-   {
-    "t": "\ud83c\udf33\ud83c\udf48 Growing a Guava Orchard & Selling Fresh Fruits! \u2764\ufe0f Village Life ASMR #Ghibli ",
-    "v": 7132311,
-    "q": "in this village animation"
    }
   ],
   "rules": [
@@ -410,7 +444,9 @@
    "Here is a breakdown of the video:\n\n* **Hook:** JJ wakes up to find angry villagers immediately banishing him from the village.  \n* **Pacing:** Fast-paced, averaging 1\u20132 seconds per cut with animated split-screen reactions.  \n* **Visual Style:** Minecraft world animation paired with animated webcam reaction boxes on top.  \n* **Story Structure:** Conflict (banishment) \u2192 Investigation (checking security footage) \u2192 Call to Action (pleading for likes/subs).  \n* **Twist:** An evil clone framed JJ by stealing emeralds, burning a car, and destroying crops while lying to everyone.  \n* **Viewer Retentio",
    "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** A flying parrot drops a large bottle gourd directly into a woman\u2019s basket.\n* **Pacing:** Fast-paced (averaging 1\u20132 seconds per cut), creating a swift, satisfying montage of the cultivation process.\n* **Visual Style:** Vibrant, warm 2D digital animation featuring traditional Indian rural aesthetics.\n* **Story Structure:** Linear arc: unexpected gift \u2192 seed extraction & germination \u2192 planting & trellis building \u2192 harvest \u2192 selling at the market.\n* **Ending:** The couple returns home successful and fondly acknowledges the parrot resting on a b",
    "**Hook:** Bold text reading \"NORMAL ANIMATION VS:\" over a Roblox avatar instantly sets up a comedic comparison.\n\n**Pacing:** Extremely fast, averaging ~1.5 seconds per cut.\n\n**Visual Style:** Saturated Roblox 3D character design enhanced with vibrant purple glow outlines and neon lighting.\n\n**Story Structure:** Classic setup-versus-payoff structure comparing conventional motion to chaotic editing.\n\n**Twist/Ending:** A chaotic shift to \"TWEENSLOP\"\u2014an explosive, erratic montage featuring screen shakes, meme icons like Baldi, and hyperactive motion.\n\n**Viewer Retention:** The stark contrast betwe",
-   "Here is a breakdown of the video:\n\n* **First-3-Seconds Hook:** Establishes an intriguing world-building premise: every family has a monster that protects them.\n* **Pacing:** Fast-paced cuts every 1\u20132 seconds to maintain constant visual engagement.\n* **Visual Style:** Blocky, Roblox-inspired 3D animation paired with cinematic lighting and a storybook aesthetic.\n* **Story Structure:** Premise $\\rightarrow$ Rising tension (monster acts aggressively) $\\rightarrow$ Climax (nightmare wolf emerges) $\\rightarrow$ Resolution.\n* **Twist/Ending:** The monster wasn\u2019t scaring the boy\u2014it was waking him to f"
+   "Here is a breakdown of the video:\n\n* **First-3-Seconds Hook:** Establishes an intriguing world-building premise: every family has a monster that protects them.\n* **Pacing:** Fast-paced cuts every 1\u20132 seconds to maintain constant visual engagement.\n* **Visual Style:** Blocky, Roblox-inspired 3D animation paired with cinematic lighting and a storybook aesthetic.\n* **Story Structure:** Premise $\\rightarrow$ Rising tension (monster acts aggressively) $\\rightarrow$ Climax (nightmare wolf emerges) $\\rightarrow$ Resolution.\n* **Twist/Ending:** The monster wasn\u2019t scaring the boy\u2014it was waking him to f",
+   "Here is a concise breakdown of the short video:\n\n* **First-3-Seconds Hook:** Drops viewers immediately into high drama as the protagonist wakes up and is abruptly banished by an angry village mob.\n* **Pacing:** Rapid fast cuts averaging **1\u20132 seconds** per scene to maintain high energy.\n* **Visual Style:** Split-screen format pairing animated gamer facecam reactions on top with bright, 3D Minecraft storytelling below.\n* **Story Structure:** Exile $\\rightarrow$ Investigation (laptop footage) $\\rightarrow$ Emotional Call-to-Action.\n* **Twist/Ending:** Security footage reveals an evil imposter fr",
+   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** A parrot flies through the sky carrying a bottle gourd and drops it into a woman's basket.\n* **Pacing:** Fast-paced with smooth cuts averaging 1\u20132 seconds per shot to maintain momentum.\n* **Visual Style:** Warm, vibrant 2D animated illustrations depicting lush rural Indian scenery.\n* **Story Structure:** Linear farming lifecycle\u2014seed extraction, planting, trellis building, growth, harvesting, and selling at market.\n* **Ending:** The couple returns home after selling their harvest, gratefully sharing grain with the parrot that started their "
   ]
  }
 }
