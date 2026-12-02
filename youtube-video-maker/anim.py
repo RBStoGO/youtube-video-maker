@@ -11,13 +11,13 @@ SW, SH, FX, FY = 460, 640, 230, 620   # sprite canvas (design units) and feet an
 INK = (22, 22, 28, 255)
 FONT_B = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 
-ACTIONS = ["idle", "walk", "run", "jump", "cheer", "shake", "point", "wave", "fall", "spin", "vanish", "shock"]
+ACTIONS = ["idle", "walk", "run", "jump", "cheer", "shake", "point", "wave", "fall", "spin", "vanish", "shock", "use"]
 EMOTIONS = ["neutral", "happy", "sad", "angry", "shocked", "scared", "smug", "confused"]
 HATS = ["none", "cap", "tophat", "beanie", "crown", "headband"]
-CAMERAS = ["push", "pull", "pan_left", "pan_right", "shake", "orbit", "closeup", "dutch", "static"]
+CAMERAS = ["push", "pull", "pan_left", "pan_right", "shake", "orbit", "closeup", "dutch", "static", "crane", "behind"]
 SHOTS = ["normal", "turnaround", "hero"]
-PROPS = ["cup", "box", "ball", "phone", "button", "hero"]
-SIGN_TYPES = ["sign", "newspaper_stand", "poster", "billboard"]
+PROPS = ["cup", "box", "ball", "phone", "button", "hero", "key", "book", "bottle", "flashlight", "scroll", "umbrella", "balloon", "torch", "bomb"]
+SIGN_TYPES = ["sign", "newspaper_stand", "poster", "billboard", "screen"]
 COLORS = {"white": "#ffffff", "red": "#e63946", "blue": "#3a86ff", "green": "#2fbf71", "yellow": "#ffd43b", "orange": "#ff922b",
           "purple": "#9b5de5", "pink": "#ff8fab", "black": "#2b2b2b", "gray": "#adb5bd", "brown": "#a47148", "teal": "#2ec4b6"}
 DEFAULT_EMO = {"shake": "scared", "cheer": "happy", "shock": "shocked", "fall": "shocked", "vanish": "scared", "wave": "happy"}
@@ -131,6 +131,26 @@ def draw_prop(pen, kind, x, y, s=1.0):
     elif kind == "button":
         pen.rrect(x - 42 * s, y - 4 * s, x + 42 * s, y + 38 * s, 8 * s, (150, 150, 160, 255), INK, 6 * s)
         pen.ell(x, y - 8 * s, 34 * s, 16 * s, (225, 40, 40, 255), INK, 6 * s)
+    elif kind == "key":
+        pen.ell(x - 14 * s, y - 20 * s, 18 * s, 18 * s, (255, 205, 60, 255), INK, 6 * s); pen.ell(x - 14 * s, y - 20 * s, 7 * s, 7 * s, (60, 50, 20, 255))
+        pen.line([(x - 8 * s, y - 8 * s), (x + 20 * s, y + 30 * s)], 9 * s, (255, 205, 60, 255)); pen.line([(x + 6 * s, y + 12 * s), (x + 20 * s, y + 6 * s)], 7 * s, (255, 205, 60, 255))
+    elif kind == "book":
+        pen.rrect(x - 30 * s, y - 38 * s, x + 30 * s, y + 38 * s, 4 * s, (70, 110, 200, 255), INK, 6 * s); pen.rrect(x - 22 * s, y - 28 * s, x + 22 * s, y - 6 * s, 2 * s, (250, 244, 220, 255)); pen.line([(x - 26 * s, y - 38 * s), (x - 26 * s, y + 38 * s)], 6 * s, (40, 70, 150, 255))
+    elif kind == "bottle":
+        pen.rrect(x - 17 * s, y - 8 * s, x + 17 * s, y + 42 * s, 8 * s, (90, 190, 120, 255), INK, 6 * s); pen.rrect(x - 8 * s, y - 40 * s, x + 8 * s, y - 6 * s, 4 * s, (90, 190, 120, 255), INK, 6 * s); pen.rrect(x - 9 * s, y - 48 * s, x + 9 * s, y - 38 * s, 3 * s, (230, 90, 70, 255), INK, 5 * s)
+    elif kind == "flashlight":
+        pen.rrect(x - 12 * s, y - 6 * s, x + 12 * s, y + 46 * s, 5 * s, (70, 70, 80, 255), INK, 6 * s); pen.poly([(x - 12 * s, y - 6 * s), (x + 12 * s, y - 6 * s), (x + 24 * s, y - 28 * s), (x - 24 * s, y - 28 * s)], (230, 210, 90, 255), w=6 * s)
+    elif kind == "scroll":
+        pen.rrect(x - 36 * s, y - 20 * s, x + 36 * s, y + 20 * s, 3 * s, (244, 232, 196, 255), INK, 6 * s); pen.ell(x - 36 * s, y, 8 * s, 22 * s, (200, 170, 110, 255), INK, 5 * s); pen.ell(x + 36 * s, y, 8 * s, 22 * s, (200, 170, 110, 255), INK, 5 * s)
+        for k in (-8, 0, 8): pen.line([(x - 24 * s, y + k * s), (x + 24 * s, y + k * s)], 3 * s, (120, 90, 60, 255))
+    elif kind == "umbrella":
+        pen.pie((x - 50 * s, y - 60 * s, x + 50 * s, y + 40 * s), 180, 360, (225, 70, 80, 255), INK, 6 * s); pen.line([(x, y - 10 * s), (x, y + 50 * s)], 6 * s)
+    elif kind == "balloon":
+        pen.line([(x, y + 18 * s), (x - 6 * s, y + 60 * s)], 3 * s, (90, 90, 90, 255)); pen.ell(x, y - 14 * s, 26 * s, 32 * s, (235, 80, 120, 255), INK, 6 * s)
+    elif kind == "torch":
+        pen.line([(x, y - 10 * s), (x, y + 48 * s)], 11 * s, (140, 98, 56, 255)); pen.poly([(x - 14 * s, y - 8 * s), (x + 14 * s, y - 8 * s), (x + 6 * s, y - 46 * s), (x - 4 * s, y - 30 * s), (x - 10 * s, y - 40 * s)], (255, 160, 40, 255), w=5 * s)
+    elif kind == "bomb":
+        pen.ell(x, y + 6 * s, 30 * s, 30 * s, (40, 40, 48, 255), INK, 6 * s); pen.line([(x + 14 * s, y - 20 * s), (x + 28 * s, y - 38 * s)], 6 * s, (150, 110, 60, 255)); pen.ell(x + 30 * s, y - 42 * s, 7 * s, 7 * s, (255, 200, 60, 255))
 
 
 def arm_pts(sx, sy, side, a, b, ul=66, fl=60):
@@ -211,9 +231,9 @@ def draw_sprite(ch, p, emo, blink, prop=None, view="front", K=3.0, hero=None):
         if side == 1: hand = h
     if prop and hand:
         if prop == "hero" and hero is not None:
-            hi = hero["img"]; th = int(125 * K); tw = max(2, int(hi.width * th / hi.height))
-            hs = hi.resize((tw, th), Image.LANCZOS); img.paste(hs, (int(hand[0] * K - tw / 2), int(hand[1] * K - th * 0.82)), hs)
-        elif prop != "hero": draw_prop(pen, prop, hand[0] + 4, hand[1] - 18, 0.8)
+            hi = hero["img"]; th = int(150 * K); tw = max(2, int(hi.width * th / hi.height))
+            hs = hi.resize((tw, th), Image.LANCZOS); img.paste(hs, (int(hand[0] * K - tw / 2), int(hand[1] * K - th * 0.78)), hs)
+        elif prop != "hero": draw_prop(pen, prop, hand[0] + 6, hand[1] - 26, 1.15)
     return img
 
 
@@ -231,6 +251,7 @@ def pose(action, t, T):
     elif action == "shake":
         p["dx"] = math.sin(t * 55) * 7; p["aL"] = p["aR"] = 62; p["bL"] = p["bR"] = 105
         p["fl"] = (6 * math.sin(t * 40), 0); p["fr"] = (-6 * math.sin(t * 40), 0)
+    elif action == "use": p["aR"] = 100 + 8 * math.sin(4 * t); p["bR"] = 25; p["aL"] = 14; p["dy"] = -4 * abs(math.sin(2.2 * t))
     elif action == "point": p["aR"] = 92; p["bR"] = 0; p["aL"] = 10; p["dy"] = -3 * abs(math.sin(t * 3))
     elif action == "wave": p["aR"] = 150; p["bR"] = 38 * math.sin(2 * math.pi * 2.2 * t); p["dy"] = -3 * abs(math.sin(t * 4))
     elif action == "fall":
@@ -243,6 +264,12 @@ def pose(action, t, T):
         p["dx"] = math.sin(t * 45) * 3 if t >= 0.3 else 0.0
     else:
         p["dy"] = -5 * abs(math.sin(math.pi * 0.9 * t)); p["aL"] = 12 + 4 * math.sin(t * 4); p["aR"] = 12 - 4 * math.sin(t * 4)
+    return p
+
+
+def hold(p, action, prop):
+    """An object in the hand is lifted to chest height so it is always visible (and it keeps its grip while walking)."""
+    if prop and action in ("idle", "walk", "run", "wave", "point", "shake"): p["aR"], p["bR"] = (48 if action != "run" else 60), 100
     return p
 
 
@@ -264,7 +291,7 @@ def resolve(scene, chars, state):
         except Exception: s1 = st["s"]
         x0, x1 = max(0.1, min(0.9, x0)), max(0.1, min(0.9, x1)); s1 = max(0.12, min(1.6, s1))
         prop = c.get("prop") if c.get("prop") in PROPS else None
-        items.append(dict(ch=chars[cid], action=action, emo=emo, x0=x0, x1=x1, s0=st["s"], s1=s1, prop=prop))
+        items.append(dict(ch=chars[cid], action=action, emo=emo, x0=x0, x1=x1, s0=st["s"], s1=s1, prop=prop, face=c.get("face")))
         state[cid] = {"x": x1, "s": s1}
     return items
 
@@ -605,7 +632,7 @@ def render_thumb(bg_path, items, text, out, hero=None):
         gl = gl.filter(ImageFilter.GaussianBlur(hh * 0.12)); img.paste(gl, (hx - hw_ // 2, int(TH * 0.55 - hh)), gl); img.paste(hs, (hx, int(TH * 0.9 - hh)), hs)
         if hero.get('tip'): draw_spark(img, hx + hero['tip'][0] * hw_, TH * 0.9 - hh + hero['tip'][1] * hh, 20, random.Random(3))
     cast = items[:1] if hero is not None else items[:2]; u = (1.0 if hero is not None else (1.15 if len(cast) == 1 else 1.0))
-    xs = [0.83] if hero is not None else ([0.71] if len(cast) == 1 else [0.57, 0.85])
+    xs = [0.80] if hero is not None else ([0.71] if len(cast) == 1 else [0.57, 0.85])
     for n, it in enumerate(cast):
         emo = it["emo"] if it["emo"] not in ("neutral", "smug", "confused") else "shocked"
         p = pose("shock", 0.15, 3.0) if n == 0 else pose(it["action"], 0.35, 3.0); K = 3.0
