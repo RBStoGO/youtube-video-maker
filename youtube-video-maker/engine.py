@@ -1,7 +1,7 @@
 """YouTube Video Maker engine: idea -> script -> images -> voice -> video -> upload -> text you."""
 import traceback, zoneinfo, os, sys, json, time, random, subprocess, textwrap, asyncio, pathlib, datetime, urllib.parse
 import requests, edge_tts
-import anim, sound, re
+import anim, sound, re, stage3d
 
 ROOT = pathlib.Path(__file__).parent
 OUT = ROOT / "out"; OUT.mkdir(exist_ok=True)
@@ -107,11 +107,12 @@ def llm(prompt):
     raise RuntimeError("No LLM worked: " + " | ".join(errs))
 
 VOCAB = f"""ANIMATION VOCABULARY (use only these words):
-- action: {anim.ACTIONS} (walk/run move a character from x to x_to; shake = trembling; shock = jumps back; fall = falls over; vanish = fades away; point = points right; cheer/jump = jumping)
+- action: {anim.ACTIONS} (walk/run move a character from x to x_to; use = arm raised showing/using the held object; shake = trembling; shock = jumps back; fall = falls over; vanish = fades away; point = points right; cheer/jump = jumping)
 - emotion: {anim.EMOTIONS}; hat: {anim.HATS}
-- camera: {anim.CAMERAS} (orbit = camera circles the main character, who turns to show front, side and back; closeup = push into a face; dutch = tilted for tension)
+- camera: {anim.CAMERAS} (orbit = the camera really circles the characters, who turn to show front, side and back; behind = over-the-shoulder looking at the other character; crane = rises up; closeup = push into a face; dutch = tilted for tension)
 - shot: {anim.SHOTS} (hero = big slowly turning close-up of the story's hero object; turnaround = three sides of the main character side by side on one panel)
-- props: {anim.PROPS} (a character may hold one; "ground_prop" {{"type": "hero" or box/ball/button/cup/phone, "x": 0.5}} stands on the floor)
+- props: {anim.PROPS} (a character holds ONE in the hand: chars[].prop; "ground_prop" {{"type": "hero" or box/ball/button/cup/phone, "x": 0.5}} stands on the floor)
+- the whole video happens inside ONE consistent 3D set (the plan's location and palette); the camera moves through it, so do NOT describe backgrounds
 - signs: up to 2 per scene, {{"type": {anim.SIGN_TYPES}, "text": "exact readable words", "x": 0.15-0.85}} (drawn by code so the words are always spelled right)"""
 
 def _chars(raw):
@@ -152,7 +153,9 @@ STUDY WHAT WORKS (learn patterns, never copy a story):
 Do NOT repeat these titles: {used[-30:]}
 Return JSON only: {{"format": "{fmt}", "premise": "one sentence", "story_rule": "what causes what, what never changes",
 "hero_object": "detailed visual description of the hero object for an image generator", "hero_kind": "dynamite or other",
-"setting": "location, colour palette, lighting", "mood": "one of {MOODS}", "category": "one of {CATS}", "hook_type": "one of {HOOKS}", "ending_type": "one of {ENDS}",
+"location": "one of {stage3d.LOCATIONS}: room = apartment/bathroom/kitchen/classroom, control_room = lab/space station/tech, street = city, village = fantasy/old town, nature = desert/forest/field",
+"palette": "one of {list(stage3d.PALETTES)}", "held_object": "the small object the main character holds and uses (one of {anim.PROPS}), or hero",
+"setting": "describe the place in a few words", "mood": "one of {MOODS}", "category": "one of {CATS}", "hook_type": "one of {HOOKS}", "ending_type": "one of {ENDS}",
 "characters": [{{"id": "leo", "color": "#ffffff", "accent": "#e63946", "hat": "cap", "glasses": false}}],
 "signs": [{{"type": "one of {anim.SIGN_TYPES}", "text": "exact words"}}],
 "beats": ["hook 0-3s: ...", "setup 3-10s: ...", "escalation: ...", "twist: ...", "ending: ..."], "ending_question": "short either/or question"}}""")
@@ -164,6 +167,9 @@ def clean_plan(plan, fmt):
     for k, opts in (("category", CATS), ("hook_type", HOOKS), ("ending_type", ENDS), ("mood", MOODS)):
         plan[k] = str(plan.get(k)).lower() if str(plan.get(k)).lower() in opts else "other"
     for k in ("premise", "story_rule", "hero_object", "hero_kind", "setting", "ending_question"): plan[k] = str(plan.get(k) or "")
+    plan["location"] = str(plan.get("location")).lower() if str(plan.get("location")).lower() in stage3d.LOCATIONS else random.choice(stage3d.LOCATIONS)
+    plan["palette"] = str(plan.get("palette")).lower() if str(plan.get("palette")).lower() in stage3d.PALETTES else random.choice(list(stage3d.PALETTES))
+    plan["held_object"] = str(plan.get("held_object")).lower() if str(plan.get("held_object")).lower() in anim.PROPS else ("hero" if plan.get("hero_object") else "box")
     plan["beats"] = [str(b) for b in plan["beats"]] if isinstance(plan.get("beats"), list) else []
     return plan
 
@@ -178,9 +184,10 @@ RULES:
 3. CAMERA: never the same camera twice in a row, at least 4 different cameras overall, exactly one "orbit" scene near the middle, use "closeup" and "dutch" for reactions and tension. Do NOT just pan and zoom: use shots too.
 4. SHOTS: one "turnaround" shot (three sides of the main character on one panel) when we meet the main character (scene 2 or 3), and a second "hero" shot near the climax. Other scenes use "normal".
 5. HERO OBJECT appears (shot hero, or ground_prop type "hero", or a held prop "hero") in at least 3 scenes including scene 1.
-6. READABLE WORDS: include "signs" (exact texts from the plan) in at least 2 scenes, with x far from the characters.
+6. READABLE WORDS live in the set (screens, posters, newspaper stands, signs from the plan); frame them with the camera so viewers can read them.
+6b. OBJECTS IN HANDS: whenever a character uses, holds, touches, presses or shows an object, put it in their hand (chars[].prop, action "use" or "idle"); never leave a used object lying around. Use the plan's held_object in at least 3 scenes.
 7. Vary actions (at least 5 different) and emotions so the story is acted out, not just described. Positions and sizes carry over between scenes; use scale_to (1.0 normal, 0.5 half size, 1.4 giant) to shrink or grow a character.
-8. BACKGROUNDS: use at most 4 DIFFERENT bg_prompt texts in the whole script and repeat the exact same text for scenes in the same place (the camera makes each scene look different). bg_prompt describes ONLY the EMPTY environment, with open floor space and no writing on signs.
+8. bg_prompt can be left as an empty string: the 3D set is already built from the plan.
 9. TITLE: curiosity-driven, under 60 characters, honest, hook first, main keyword included (not always "What if"). DESCRIPTION: 2-3 sentences, the FIRST under 100 characters stating the premise as a hook with search keywords, no spoilers. thumb_text: 2-4 ALL-CAPS words that spark curiosity (not a copy of the title).
 LEARNED NOTES: {notes or "none yet"}
 {VOCAB}
@@ -192,7 +199,7 @@ Return JSON only: {{"title": "...", "description": "...", "thumb_text": "WHO DID
 def merge_plan(story, plan):
     ids = {c["id"] for c in plan["characters"]}
     story["characters"] = plan["characters"] + [c for c in story.get("characters", []) if c.get("id") not in ids]
-    for k in ("hero_object", "hero_kind", "setting", "story_rule"): story[k] = plan.get(k, "")
+    for k in ("hero_object", "hero_kind", "setting", "story_rule", "location", "palette", "held_object"): story[k] = plan.get(k, "")
     story["style"] = {"category": plan["category"], "hook": plan["hook_type"], "ending": plan["ending_type"], "mood": plan["mood"], "format": plan["format"]}
     if not story.get("comment_question"): story["comment_question"] = plan.get("ending_question", "")[:200]
     story["plan_signs"] = plan.get("signs", [])
@@ -201,7 +208,7 @@ def merge_plan(story, plan):
 def autofix(story):
     """Deterministic guardrails so the script always meets the rules even when a free AI ignores them."""
     sc = story["scenes"][:SCENES + 3]; story["scenes"] = sc; n = len(sc); hero = bool(story.get("hero_object"))
-    cycle = ["push", "shake", "pan_right", "closeup", "pull", "pan_left", "dutch"]
+    cycle = ["push", "shake", "pan_right", "closeup", "pull", "pan_left", "dutch", "crane", "behind"]
     for i in range(1, n):
         if sc[i]["camera"] == sc[i - 1]["camera"]:
             sc[i]["camera"] = next(c for c in cycle if c != sc[i - 1]["camera"] and (i + 1 >= n or c != sc[i + 1]["camera"]))
@@ -225,6 +232,18 @@ def autofix(story):
             if i < n and not has_hero(sc[i]) and not sc[i].get("ground_prop") and sc[i]["shot"] == "normal":
                 xs = [c.get("x", 0.5) for c in sc[i]["chars"] if isinstance(c.get("x"), (int, float))]
                 sc[i]["ground_prop"] = {"type": "hero", "x": max((0.2, 0.5, 0.8), key=lambda c: min([abs(c - v) for v in xs] + [1]))}
+    if n > 2 and not any(any(c.get("action") in ("shock", "shake", "fall", "vanish", "jump", "run", "cheer") or c.get("emotion") in ("shocked", "scared", "angry") for c in x["chars"]) for x in sc[1:3]):
+        k = next((i for i in (2, 1) if sc[i]["chars"]), None)       # guarantee something dramatic happens in the first 10 seconds
+        if k is not None: sc[k]["chars"][0]["action"] = "shock"; sc[k]["chars"][0]["emotion"] = "shocked"
+    held = story.get("held_object") or ("hero" if hero else "box")                    # objects the characters use are IN their hands
+    for i in (2, 4, 6, 3, 5, 7):
+        if sum(1 for x in sc if any(c.get("prop") for c in x["chars"])) >= 3: break
+        if i < n and sc[i]["chars"] and sc[i]["shot"] != "turnaround" and not sc[i]["chars"][0].get("prop"):
+            sc[i]["chars"][0]["prop"] = held
+            if sc[i]["chars"][0].get("action") in (None, "idle"): sc[i]["chars"][0]["action"] = "use"
+    if len(story.get("plan_signs") or []) < 2:
+        words = [w for w in re.findall(r"[A-Za-z']+", story.get("title", "")) if len(w) > 2][:3] or ["NEWS"]
+        story["plan_signs"] = (story.get("plan_signs") or []) + [{"type": "newspaper_stand", "text": " ".join(words).upper()}, {"type": "sign", "text": (words[0] + " ONLY").upper()}]
     if sum(1 for x in sc if x["signs"]) < 2 and story.get("plan_signs"):
         for i, sg in zip((1, n // 2 + 1, 4), story["plan_signs"] * 2):
             if i < n and not sc[i]["signs"] and sum(1 for x in sc if x["signs"]) < 2: sc[i]["signs"] = [{"type": sg.get("type") if sg.get("type") in anim.SIGN_TYPES else "sign", "text": str(sg["text"])[:60], "x": 0.5}]
@@ -245,7 +264,7 @@ def validate_story(story):
     if story.get("hero_object"):
         hs = [i for i, x in enumerate(sc) if x["shot"] == "hero" or (x.get("ground_prop") or {}).get("type") == "hero" or any(c.get("prop") == "hero" for c in x["chars"])]
         if 0 not in hs or len(hs) < 3: issues.append("the hero object must be big in scene 1 and appear in at least 3 scenes")
-    if sum(1 for x in sc if x["signs"]) < 2: issues.append("show readable sign/newspaper/poster text in at least 2 scenes")
+    if sum(1 for x in sc if any(c.get("prop") for c in x["chars"])) < 2: issues.append("a character must visibly hold the object they use (chars[].prop) in at least 2 scenes")
     if len({c.get("action") for x in sc for c in x["chars"]}) < 4: issues.append("vary the character actions more (use at least 4 different actions)")
     return issues
 
@@ -592,12 +611,17 @@ def make_ass(words, dur, path):
             ass += f"Dialogue: 0,{_t(st)},{_t(end)},Cap,,0,0,0,,{txt}\n"
     path.write_text(ass, encoding="utf-8")
 
-def make_clip(img, aud, words, text, out, i, scene, hero=None):
+def make_clip(img, aud, words, text, out, i, scene, hero=None, stage=None):
     d = duration(aud)
     if not words:  # fallback: spread the words evenly over the audio
         ws = text.split(); tot = sum(len(w) + 2 for w in ws); t = 0.0; words = []
         for w in ws:
             span = d * (len(w) + 2) / tot; words.append((t, t + span, w)); t += span
+    if stage is not None:
+        try: return stage3d.render_scene3d(stage, scene, d, aud, words, out, i, hero)
+        except Exception as e:
+            print("3D render failed, using the painted backdrop instead:", repr(e)[:200])
+            if img is None: img = OUT / "fallback_bg.jpg"; anim.make_fallback_bg(img, i)
     anim.render_scene(img, scene, d, aud, words, out, i, hero)
 
 def make_hero(story, seed):
@@ -705,17 +729,29 @@ def make(st):
     seed = random.randint(1, 10**6)  # one seed per video keeps the painted look consistent
     voice = pick_voice(st); n_sc = len(story["scenes"]); hero = make_hero(story, seed)
     state, clips, durs, bgs, bg_paths = {}, [], [], {}, []
+    use3d = (os.getenv("STAGE_MODE") or "3d").lower() != "2d"
+    stage = None
+    if use3d:                                                                 # ONE consistent 3D set for the whole video; the camera moves through it
+        try:
+            stage = stage3d.Stage(story.get("location", "room"), story.get("palette", "day"), seed)
+            sg = list(story.get("plan_signs") or []) + [x for sc in story["scenes"] for x in sc.get("signs", [])]
+            stage.add_texts(list({str(x.get("text")).upper(): x for x in sg if isinstance(x, dict)}.values()))
+            backdrop = OUT / "backdrop.jpg"; stage3d.render_backdrop(stage, backdrop)
+        except Exception as e: print("3D stage failed, using painted backgrounds:", repr(e)[:200]); stage = None
     for i, sc in enumerate(story["scenes"]):
-        aud, clip = OUT / f"s{i}.mp3", OUT / f"s{i}.mp4"; key_ = " ".join(sc["bg_prompt"].lower().split())
-        if key_ in bgs: img = bgs[key_]
-        elif len(bgs) >= env_int("MAX_BACKGROUNDS", 4): img = list(bgs.values())[i % len(bgs)]     # reuse a place we already painted
+        aud, clip = OUT / f"s{i}.mp3", OUT / f"s{i}.mp4"; img = None
+        if stage is not None: img = backdrop
         else:
-            img = OUT / f"bg{len(bgs)}.jpg"; scene_background(f"{sc['bg_prompt']}. Setting: {story.get('setting', '')}. {STYLE}", img, seed); bgs[key_] = img
+            key_ = " ".join((sc.get("bg_prompt") or story.get("setting") or "a town").lower().split())
+            if key_ in bgs: img = bgs[key_]
+            elif len(bgs) >= env_int("MAX_BACKGROUNDS", 4): img = list(bgs.values())[i % len(bgs)]
+            else:
+                img = OUT / f"bg{len(bgs)}.jpg"; scene_background(f"{sc.get('bg_prompt') or story.get('setting', '')}. Setting: {story.get('setting', '')}. {STYLE}", img, seed); bgs[key_] = img
         bg_paths.append(img)
         rate = "+12%" if i == 0 else ("-4%" if i == n_sc - 1 else "+5%")   # punchy hook, slower final line
         words = asyncio.run(tts_words(sc["narration"], aud, voice, rate))
         sc["items"] = anim.resolve(sc, chars, state)
-        make_clip(img, aud, words, sc["narration"], clip, i, sc, hero); clips.append(clip); durs.append(duration(clip))
+        make_clip(img, aud, words, sc["narration"], clip, i, sc, hero, stage); clips.append(clip); durs.append(duration(clip))
     lst = OUT / "list.txt"; lst.write_text("".join(f"file '{c.resolve()}'\n" for c in clips))
     joined = OUT / "joined.mp4"; run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(joined)])
     final = add_sound(joined, OUT / "final.mp4", story["style"].get("mood", "other"), sound_events(story, durs), seed)
