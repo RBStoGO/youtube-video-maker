@@ -137,6 +137,12 @@
    "ok": true,
    "time": "2026-12-02 02:08 UTC",
    "msg": "What If a Photo Could Erase You Forever? (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-02 12:03 UTC",
+   "msg": "What If Your Camera Erased Everything It Captured? (private)"
   }
  ],
  "videos": [
@@ -370,16 +376,81 @@
    "desc1": "In this village, a camera shrine holds the power to erase anything forever. When a forbidden snapshot releases a terrify",
    "hero": "An ornate antique camera made of carved dark mahogany with a",
    "issues": 0
+  },
+  {
+   "title": "What If Your Camera Erased Everything It Captured?",
+   "url": "https://youtube.com/shorts/hFSFcbr1mKQ",
+   "privacy": "private",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T12:10:19.077433",
+   "id": "hFSFcbr1mKQ",
+   "voice": "en-US-GuyNeural",
+   "style": {
+    "category": "technology",
+    "hook": "shocking event",
+    "ending": "twist",
+    "mood": "creepy",
+    "format": "in this world"
+   },
+   "hook": "Milo snaps a photo of the houseplant!",
+   "scenes": 12,
+   "thumb": "EVERYTHING IS GONE",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": false,
+   "desc1": "What if taking a photo made objects vanish completely? Watch what happens when a vintage camera erases a room.",
+   "hero": "An ornate, heavy brass 1920s box camera with a massive glass",
+   "issues": 0
   }
  ],
- "updated": "2026-12-02 02:08 UTC",
+ "updated": "2026-12-02 12:03 UTC",
  "quota": {
-  "date": "2026-12-01",
-  "used": 3604
+  "date": "2026-12-02",
+  "used": 1802
  },
- "last_voice": "en-US-AndrewNeural",
+ "last_voice": "en-US-GuyNeural",
  "learn": {
   "market": [
+   {
+    "t": "How Early Humans Gave Birth | Life in the Stone Age",
+    "v": 1448987,
+    "q": "stickman animation story"
+   },
+   {
+    "t": "The Passenger Who Never Boarded \u2708\ufe0f #shorts",
+    "v": 885788,
+    "q": "stickman animation story"
+   },
+   {
+    "t": "Spanish is easy! (4k animation meme) \ud83e\udd23 #funny #animation #shorts",
+    "v": 677402,
+    "q": "stickman animation story"
+   },
+   {
+    "t": "\u0d38\u0d3f\u0d38\u0d3f\u0d1f\u0d3f\u0d35\u0d3f\u0d2f\u0d3f\u0d7d \u0d15\u0d23\u0d4d\u0d1f\u0d24\u0d4d \u0d0e\u0d28\u0d4d\u0d31\u0d46 \u0d2e\u0d15\u0d28\u0d46\u2026 \u0d2a\u0d15\u0d4d\u0d37\u0d47 \u0d05\u0d35\u0d7b \u0d35\u0d40\u0d1f\u0d4d\u0d1f\u0d3f\u0d7d \u0d09\u0d31\u0d19\u0d4d\u0d19\u0d41\u0d15\u0d2f\u0d3e\u0d2f\u0d3f\u0d30\u0d41\u0d28\u0d4d\u0d28\u0d41 \ud83d\ude28    #malayal",
+    "v": 572889,
+    "q": "stickman animation story"
+   },
+   {
+    "t": "2-qism Buvi #2danimation #aianimation #animation #stickman",
+    "v": 208359,
+    "q": "stickman animation story"
+   },
+   {
+    "t": "\u0c08 \u0c0a\u0c30\u0c3f\u0c32\u0c4b \u0c05\u0c2c\u0c26\u0c4d\u0c27\u0c02 \u0c1a\u0c46\u0c2a\u0c4d\u0c2a\u0c32\u0c47\u0c30\u0c41! \ud83d\ude02 | Truth Village | Telugu Stickman Story",
+    "v": 193977,
+    "q": "stickman animation story"
+   },
+   {
+    "t": "This Stickman Just Found Out He's in a $0 Cartoon #shorts",
+    "v": 193618,
+    "q": "stickman animation story"
+   },
+   {
+    "t": "The Exam With One Question",
+    "v": 182609,
+    "q": "stickman animation story"
+   },
    {
     "t": "How to make \"In this Town/World\" Videos [No AI]",
     "v": 1763909,
@@ -459,46 +530,6 @@
     "t": "Pink Roblox OR New Roblox: Choose Your Side!\ud83e\udd2f\ud83c\udf80 #roblox",
     "v": 57056,
     "q": "roblox style story animation"
-   },
-   {
-    "t": "JJ Was Kicked Out of His Village\u2026 #minecraft",
-    "v": 15646746,
-    "q": "in this village animation"
-   },
-   {
-    "t": "Growing Giant Bottle Gourds From Seed to Harvest \ud83c\udf31\ud83e\udd52 Satisfying Village Farming #",
-    "v": 13571575,
-    "q": "in this village animation"
-   },
-   {
-    "t": "Di Desa Ini, Angka di Tanganmu Berkurang Setiap Kali Makan Sayur \ud83d\ude33",
-    "v": 10118752,
-    "q": "in this village animation"
-   },
-   {
-    "t": "He Built a Refrigerator Out of Clay for His Wife! #villagelife #yt #ghibli #shor",
-    "v": 10027046,
-    "q": "in this village animation"
-   },
-   {
-    "t": "\ud83e\udd58 Traditional Village Cooking: Hot Buttered Paratha",
-    "v": 9157483,
-    "q": "in this village animation"
-   },
-   {
-    "t": "\ud83c\udf27\ufe0fcozy rainyday 90's villagelife#ghibli#villagelife#asmr#diml#shorts#shortsfeed#",
-    "v": 7520029,
-    "q": "in this village animation"
-   },
-   {
-    "t": "\ud83c\udf33\ud83c\udf48 Growing a Guava Orchard & Selling Fresh Fruits! \u2764\ufe0f Village Life ASMR #Ghibli ",
-    "v": 7169408,
-    "q": "in this village animation"
-   },
-   {
-    "t": "90s ki Aam Ke Bagh Ki Dopahar \ud83e\udd6d Kaka Ki Seeti \ud83d\ude2d Ghibli styles #shorts #viralshor",
-    "v": 7082814,
-    "q": "in this village animation"
    }
   ],
   "rules": [
