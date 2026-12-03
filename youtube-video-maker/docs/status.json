@@ -149,6 +149,12 @@
    "ok": true,
    "time": "2026-12-02 18:03 UTC",
    "msg": "What If Taking a Photo Erased Your Shadow? (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-03 16:11 UTC",
+   "msg": "What If Your Camera Erased Reality? (private)"
   }
  ],
  "videos": [
@@ -434,17 +440,85 @@
    "experiment": false,
    "desc1": "What if taking a photo erased your shadow into a monster? When Leo snaps a picture of his friend, their dark shadows com",
    "hero": "An ornate brass instant camera featuring an oversized glowin",
+   "issues": 0,
+   "views": 1,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "What If Your Camera Erased Reality?",
+   "url": "https://youtube.com/shorts/4AcORj7nRvA",
+   "privacy": "private",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T16:19:52.261975",
+   "id": "4AcORj7nRvA",
+   "voice": "en-US-EricNeural",
+   "style": {
+    "category": "everyday object",
+    "hook": "countdown or rule",
+    "ending": "twist",
+    "mood": "creepy",
+    "format": "never touch"
+   },
+   "hook": "What if a single photo erased reality forever?",
+   "scenes": 12,
+   "thumb": "DON'T TAKE THAT PHOTO",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": false,
+   "desc1": "A forbidden camera erases everything it snaps into a terrifying empty void.",
+   "hero": "A heavy Victorian brass camera with a glowing crimson optica",
    "issues": 0
   }
  ],
- "updated": "2026-12-02 18:03 UTC",
+ "updated": "2026-12-03 16:11 UTC",
  "quota": {
-  "date": "2026-12-02",
-  "used": 3604
+  "date": "2026-12-03",
+  "used": 1802
  },
- "last_voice": "en-US-RogerNeural",
+ "last_voice": "en-US-EricNeural",
  "learn": {
   "market": [
+   {
+    "t": "His Sister SAVED Him From The TICKLE MONSTER",
+    "v": 5214666,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "POV: You found the man who will do everything for you \ud83c\udf19 #animatedshort",
+    "v": 4924487,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "My First Period in 6th Grade \ud83e\udd7a\ud83d\udc94 The Fear, The Stain & Mom's Love \u2764\ufe0f #shorts",
+    "v": 1830668,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "How A Tiny Cockroach Made Him King Of The Prison \ud83d\ude02\ud83d\udc51 #shorts #animation #funny #v",
+    "v": 329506,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "In This Town, Saying Your Name Makes You Dance \ud83d\udc83 #roblox",
+    "v": 268955,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "HUSS HUSS HUSS vs SCUBAAA \ud83e\udd23\ud83d\ude2d!!",
+    "v": 235792,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "In This World, Men Get Pregnant (Part 2) \ud83d\udc80",
+    "v": 207570,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "The Thief Who Fed His Victim! \ud83e\udd7a\u2764\ufe0f #shorts #funny",
+    "v": 185242,
+    "q": "animated storytime funny shorts"
+   },
    {
     "t": "Okulun 4. Kat\u0131na Asla \u00c7\u0131kma \ud83d\ude31",
     "v": 61638,
@@ -524,63 +598,23 @@
     "t": "The Exam With One Question",
     "v": 182609,
     "q": "stickman animation story"
-   },
-   {
-    "t": "How to make \"In this Town/World\" Videos [No AI]",
-    "v": 1763909,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "HUSS HUSS HUSS \ud83d\udca8",
-    "v": 438611,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "In This Town... Roblox story #roblox #animation #robloxstory",
-    "v": 140263,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "In this town you have to wear your gifts \ud83c\udf81 | Roblox story",
-    "v": 47052,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "What happens if you laugh too hard? \ud83c\udf88 #gravity #animation #shorts",
-    "v": 31888,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "In This Town Roblox Video",
-    "v": 31283,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "I Was the Rumor",
-    "v": 29776,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "The Town Where Drivers Kept Hitting a Wall They Could See \ud83d\ude33 (Target Fixation)",
-    "v": 26548,
-    "q": "2D animated story in this town"
    }
   ],
   "rules": [
-   "Focus on themes involving erasing or deletion, as titles with 'Erased' or 'Erasing' achieved the highest scores (28 and 15). (weak evidence)",
-   "Incorporate phone or camera concepts, as they generated the highest view count of 9 views and 2 likes. (weak evidence)",
-   "Use monster or consequence-driven horror themes over body or time transformations to drive likes. (weak evidence)",
-   "Avoid concepts based on shadows, steps, hiccups, or mirrors, which resulted in low views (2-3) and zero likes. (weak evidence)",
-   "Avoid titles starting with 'This' instead of 'What If', as 'This' titles received 0 views. (weak evidence)"
+   "Focus on themes involving erasing or deletion, as titles with 'Erased' achieved the highest scores. (weak evidence)",
+   "Incorporate phone or camera concepts, as they generated the highest view and like counts. (weak evidence)",
+   "Use creepy moods with twist endings for better performance in technology categories. (weak evidence)",
+   "Use 'What If' in titles instead of 'This' to avoid zero-view outcomes. (weak evidence)",
+   "Avoid shadow, step, hiccup, or mirror concepts due to low views and zero likes. (weak evidence)"
   ],
-  "rules_ts": "2026-12-02T02:09:09.800451",
+  "rules_ts": "2026-12-03T16:12:24.101601",
   "analyses": [
-   "Here is a concise breakdown of the short video:\n\n* **First-3-Seconds Hook:** Drops viewers immediately into high drama as the protagonist wakes up and is abruptly banished by an angry village mob.\n* **Pacing:** Rapid fast cuts averaging **1\u20132 seconds** per scene to maintain high energy.\n* **Visual Style:** Split-screen format pairing animated gamer facecam reactions on top with bright, 3D Minecraft storytelling below.\n* **Story Structure:** Exile $\\rightarrow$ Investigation (laptop footage) $\\rightarrow$ Emotional Call-to-Action.\n* **Twist/Ending:** Security footage reveals an evil imposter fr",
    "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** A parrot flies through the sky carrying a bottle gourd and drops it into a woman's basket.\n* **Pacing:** Fast-paced with smooth cuts averaging 1\u20132 seconds per shot to maintain momentum.\n* **Visual Style:** Warm, vibrant 2D animated illustrations depicting lush rural Indian scenery.\n* **Story Structure:** Linear farming lifecycle\u2014seed extraction, planting, trellis building, growth, harvesting, and selling at market.\n* **Ending:** The couple returns home after selling their harvest, gratefully sharing grain with the parrot that started their ",
    "Here is a breakdown of the video:\n\n* **Hook (00:00\u201300:03):** Promises to teach viewers how to create trending \"In This World\" Roblox videos, teasing a new update.\n* **Pacing:** Ultra-fast, averaging 1\u20132 seconds per cut to sustain high viewer retention.\n* **Visual Style:** Screen recording of Roblox's \"Story Creator\" interface featuring bold, dynamic text overlays and bright game graphics.\n* **Story Structure:** Step-by-step tutorial: search game $\\rightarrow$ add set $\\rightarrow$ select character $\\rightarrow$ animate $\\rightarrow$ add voice/script $\\rightarrow$ format & record.\n* **Ending:**",
    "Here is a breakdown of the short video:\n\n* **Hook (0\u20133s):** A boxing-glove-wearing Roblox character stands out among partying townspeople, quickly cutting to him furiously punching a bag while explaining his exclusion.\n* **Pacing:** Fast-paced, averaging 1 to 1.5 seconds per cut.\n* **Visual Style:** Bright, blocky Roblox 3D animation with vibrant party hats, expressive character faces, and lively props.\n* **Story Structure:** Setup (isolated character training alone) \u2192 Escalation (showcasing increasingly random town parties).\n* **Ending/Twist:** Ends on the absurdity of a birthday party thrown",
    "Here is the breakdown of the video:\n\n* **First 3-Second Hook:** Presents an intriguing urban legend premise\u2014a 3-story school featuring a forbidden 4th elevator button\u2014paired with spooky music and bold text.\n* **Pacing:** Fast-paced, averaging ~2 seconds per cut to maintain constant visual momentum and tension.\n* **Visual Style:** Roblox-style 3D block animation enhanced with atmospheric lighting, dark shadows, and uncanny character designs.\n* **Story Structure:** Classic mini-horror arc: Forbidden rule introduced $\\rightarrow$ Rule broken $\\rightarrow$ Eerie discovery $\\rightarrow$ Panicked es",
-   "**Hook:** A stick figure instantly grows huge, smashes into the ceiling, and shrinks tiny\u2014establishing chaotic slapstick physics immediately.\n\n**Pacing:** Fast and energetic, averaging 1\u20132 seconds per cut/scene change.\n\n**Visual Style:** 2D stick-figure animation with clean outlines, vibrant colors, and exaggerated cartoon mechanics.\n\n**Story Structure:** Classic goal-driven narrative: the protagonist repeatedly tries to press a giant blue button while unpredictably shifting sizes.\n\n**Twist/Ending:** Scaling up to tiny proportions, he climbs an outlet and chair to finally leap and press the bu"
+   "**Hook:** A stick figure instantly grows huge, smashes into the ceiling, and shrinks tiny\u2014establishing chaotic slapstick physics immediately.\n\n**Pacing:** Fast and energetic, averaging 1\u20132 seconds per cut/scene change.\n\n**Visual Style:** 2D stick-figure animation with clean outlines, vibrant colors, and exaggerated cartoon mechanics.\n\n**Story Structure:** Classic goal-driven narrative: the protagonist repeatedly tries to press a giant blue button while unpredictably shifting sizes.\n\n**Twist/Ending:** Scaling up to tiny proportions, he climbs an outlet and chair to finally leap and press the bu",
+   "Here is a summary of the video:\n\n* **Hook:** The text overlay *\u201cShe asked for the moon. He brought it\u201d* combined with a prince snatching a moon balloon off a ladder immediately captures interest.\n* **Pacing:** Fast-paced, averaging 2 to 4 seconds per cut.\n* **Visual Style:** Classic hand-drawn 2D Disney fairytale animation style with rich, romantic colors.\n* **Story Structure:** A series of escalating comedic vignettes showing a princess making playful demands fulfilled by the prince's funny visual solutions.\n* **Ending:** A heartwarming shift from silly gags to a simple, sweet moment resting "
   ]
  }
 }
