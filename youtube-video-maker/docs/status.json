@@ -173,6 +173,12 @@
    "ok": false,
    "time": "2026-12-04 12:11 UTC",
    "msg": "AttributeError: module 'stage3d' has no attribute 'LOCATIONS' (in writer_bot, line 52)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-04 12:16 UTC",
+   "msg": "What If Your Phone Camera Erased Every Door? (private)"
   }
  ],
  "videos": [
@@ -540,16 +546,184 @@
    "desc1": "What if a floating camera could instantly erase reality? Two survivors try to hide in an abandoned museum as a deadly le",
    "hero": "An ornate 1970s heavy brass Polaroid camera with a massive g",
    "issues": 0
+  },
+  {
+   "title": "What If Your Phone Camera Erased Every Door?",
+   "url": "https://youtube.com/shorts/_Vy9w01d0mE",
+   "privacy": "private",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T12:25:13.425162",
+   "id": "_Vy9w01d0mE",
+   "voice": "en-US-AriaNeural",
+   "style": {
+    "category": "technology",
+    "hook": "question",
+    "ending": "cliffhanger",
+    "mood": "chaotic",
+    "format": "what if"
+   },
+   "hook": "What if your phone camera erased every door?",
+   "scenes": 16,
+   "thumb": "VAULT DISSOLVED INSTANTLY",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": false,
+   "desc1": "What if your phone camera erased every door? Watch what happens when a simple snap opens a bank vault.",
+   "hero": "phone camera",
+   "held": false,
+   "gate": {
+    "approved": true,
+    "reasons": [],
+    "warnings": [],
+    "vision": [
+     {
+      "match": 8,
+      "subject_visible": true,
+      "problems": [
+       "The device being held looks like a standard digital camera rather than a smartphone."
+      ]
+     },
+     {
+      "match": 7,
+      "subject_visible": true,
+      "problems": [
+       "Background doesn't clearly show an open passage leading to a hallway."
+      ]
+     },
+     {
+      "match": 6,
+      "subject_visible": true,
+      "problems": [
+       "There is no steel door visible in the frame dissolving away."
+      ]
+     },
+     {
+      "match": 6,
+      "subject_visible": true,
+      "problems": [
+       "Only a single guard appears instead of an oncoming charge down the hall."
+      ]
+     },
+     {
+      "match": 5,
+      "subject_visible": true,
+      "problems": [
+       "Only one guard is shown instead of dozens flooding the hallway."
+      ]
+     },
+     {
+      "match": 8,
+      "subject_visible": true,
+      "problems": [
+       "Character expression could convey more tension regarding the surrender dilemma."
+      ]
+     }
+    ],
+    "metrics": {
+     "length_s": 46.9,
+     "freeze_s": 0,
+     "loudness": -16.4,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 8.0,
+      "decision": "revise",
+      "reason": "The draft misses critical visual alignment in scene 1 and 15, and requires specific environmental details across multiple scenes before it is ready for production.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 45,
+       "subject_visible": 1.0,
+       "cameras": 12,
+       "impacts": 3
+      }
+     },
+     {
+      "round": 2,
+      "score": 7.8,
+      "decision": "revise",
+      "reason": "The score dropped from 8.0 to 7.8 due to logic inconsistencies in the camera mechanics and visual mismatches in scene prompts.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 46,
+       "subject_visible": 1.0,
+       "cameras": 12,
+       "impacts": 3
+      }
+     },
+     {
+      "round": 3,
+      "score": 8.4,
+      "decision": "revise",
+      "reason": "The score improved to 8.4 and there are no blockers, but critical visual mismatches in scenes 9 and 12 must be fixed before rendering.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 43,
+       "subject_visible": 1.0,
+       "cameras": 12,
+       "impacts": 3
+      }
+     }
+    ],
+    "score": 8.4,
+    "approved": false
+   }
   }
  ],
- "updated": "2026-12-04 12:11 UTC",
+ "updated": "2026-12-04 12:16 UTC",
  "quota": {
   "date": "2026-12-04",
-  "used": 1904
+  "used": 3706
  },
- "last_voice": "en-US-SteffanNeural",
+ "last_voice": "en-US-AriaNeural",
  "learn": {
   "market": [
+   {
+    "t": "Okulun 4. Kat\u0131na Asla \u00c7\u0131kma \ud83d\ude31",
+    "v": 61765,
+    "q": "never touch the button animation"
+   },
+   {
+    "t": "Never press the BLUE button \ud83d\udd35 #shorts #animation",
+    "v": 36357,
+    "q": "never touch the button animation"
+   },
+   {
+    "t": "Satisfying Stickman Physics Gameplay",
+    "v": 34448,
+    "q": "never touch the button animation"
+   },
+   {
+    "t": "NUNCA APERTE O BOT\u00c3O VERMELHO DESSA CIDADE!",
+    "v": 24623,
+    "q": "never touch the button animation"
+   },
+   {
+    "t": "NEVER Press THIS Button in a Helicopter in Chicken Gun... \ud83d\ude81\ud83d\udca5 #shorts #chickengun",
+    "v": 23058,
+    "q": "never touch the button animation"
+   },
+   {
+    "t": "Never Press This RED Button! \ud83d\ude31\ud83d\ude02 #shorts",
+    "v": 18950,
+    "q": "never touch the button animation"
+   },
+   {
+    "t": "Never Touch the Red Button \ud83d\udd34\u2615 #shorts",
+    "v": 11782,
+    "q": "never touch the button animation"
+   },
+   {
+    "t": "\ud83d\ude31 NEVER PRESS THIS MAGIC BUTTON! \ud83d\ude02",
+    "v": 9166,
+    "q": "never touch the button animation"
+   },
    {
     "t": "POV: You found the man who will do everything for you \ud83c\udf19 #animatedshort",
     "v": 5064565,
@@ -629,63 +803,22 @@
     "t": "Bacon Thought T-Rex Was Real Admin, But..? \ud83d\ude02 #roblox #stealanegg",
     "v": 41699,
     "q": "roblox style story animation"
-   },
-   {
-    "t": "Pop A Wheelie \ud83d\ude2c",
-    "v": 15768827,
-    "q": "what if animation story"
-   },
-   {
-    "t": "What If The Celestial Tiamut Became an Iron Man Armor? \ud83e\udd14",
-    "v": 3416630,
-    "q": "what if animation story"
-   },
-   {
-    "t": "Everytime You CRACK, You Get TALLER  #animation #animatry #3danimation #funny #c",
-    "v": 2178962,
-    "q": "what if animation story"
-   },
-   {
-    "t": "Cinderella is the REAL Evil Stepsister! #steps #fairytale #fairygodmother #disne",
-    "v": 1370066,
-    "q": "what if animation story"
-   },
-   {
-    "t": "What If Yuji Never Ate the Finger?",
-    "v": 559705,
-    "q": "what if animation story"
-   },
-   {
-    "t": "What If Yoriichi Killed Muzan?",
-    "v": 522495,
-    "q": "what if animation story"
-   },
-   {
-    "t": "What If You Built A Castle From Nothing? \ud83c\udff0",
-    "v": 290871,
-    "q": "what if animation story"
-   },
-   {
-    "t": "\u26a0\ufe0fDIODA SAD STORY\ud83d\udc89\ud83e\udd7a// Dandy\u2019s World Animation #dandysworld #roblox #animation",
-    "v": 183214,
-    "q": "what if animation story"
    }
   ],
   "rules": [
    "Focus on themes involving erasing or deletion, as titles with 'Erased' achieved the highest scores. (weak evidence)",
    "Incorporate phone or camera concepts, as they generated the highest view and like counts. (weak evidence)",
-   "Use creepy moods with twist endings for better performance in technology categories. (weak evidence)",
    "Use 'What If' in titles instead of 'This' to avoid zero-view outcomes. (weak evidence)",
    "Avoid shadow, step, hiccup, or mirror concepts due to low views and zero likes. (weak evidence)"
   ],
-  "rules_ts": "2026-12-03T16:12:24.101601",
+  "rules_ts": "2026-12-04T12:17:22.728461",
   "analyses": [
-   "Here is a breakdown of the video:\n\n- **Hook:** Establishes a unique world rule: lifting a wheel during a race transforms riders into their favorite MotoGP legends.  \n- **Pacing:** High-octane, averaging 1\u20132 seconds per cut, tightly synchronized with snappy voiceover narration.  \n- **Visual Style:** Roblox-inspired 3D animation featuring vibrant racing liveries, bold animated subtitles, and dynamic camera angles.  \n- **Story Structure:** Underdog narrative\u2014mocked as \"Brakes\" for safe riding, Noah struggles in the Town Grand Prix.  \n- **Twist & Ending:** Hard braking lifts his *rear* wheel, trig",
-   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** A high-concept \"What If?\" premise showing Iron Man approaching Celestial Tiamat\u2019s colossal frozen head.\n* **Pacing:** Dynamic and fast-paced, averaging 1 to 2 seconds per cut.\n* **Visual Style:** 3D CGI animation featuring video-game-style graphics, vibrant action effects, and bold onscreen text overlays.\n* **Story Structure:** **Setup** (cosmic energy discovery) $\\rightarrow$ **Build-up** (building the celestial battlesuit & showcasing powers) $\\rightarrow$ **Climax** (head command center) $\\rightarrow$ **Twist**.\n* **Twist:** Moving Tiama",
    "Here is a quick breakdown of the video:\n\n* **3-Second Hook:** Immediate absurdity as an astronaut screams, *\"Help! The keys are chasing me!\"* while desperately fleeing a swarm of walking keys.\n* **Pacing:** Fast (~3 seconds per cut), speeding up as the action escalates.\n* **Visual Style:** Classic 1950s hand-drawn animation featuring vintage sci-fi aesthetics and Looney Tunes-inspired character designs.\n* **Story Structure:** Brief setup (chase), escalating conflict (falling into a crater), and rapid resolution (overwhelmed by keys).\n* **Twist/Ending:** The keys pile into the crater over him, ",
    "Here is a breakdown of the video:\n\n* **Hook (0:00\u20130:03):** Establishes an intriguing fantasy lore where turning 18 grants a light-blade whose color defines your hero rank and destiny.\n* **Pacing:** Ultra-fast, averaging roughly 1 to 1.5 seconds per cut to keep energy high and attention locked.\n* **Visual Style:** Roblox-inspired 3D blocky animation with expressive characters, dramatic camera moves, and vibrant light-blade visual effects.\n* **Story Structure:** Classic villain origin arc\u2014exposition, weakness/rejection, tragic humiliation and scar, and dark awakening.\n* **Twist/Ending:** Fueled ",
    "Here is a concise breakdown of the video:\n\n* **Hook (0\u20133s):** The caption *\"She asked for the moon. He brought it.\"* instantly sparks curiosity about how the prince will accomplish the impossible.  \n* **Pacing:** Fast and rhythmic, averaging **3 seconds per cut**, keeping the comedic momentum high.  \n* **Visual Style:** Classic 2D Disney-inspired hand-drawn animation with vibrant fairytale colors.  \n* **Story Structure:** A montage of comedic vignettes showing the prince going to hilarious extremes to fulfill every request (moon balloon, camera, painted roses, puddle bridge, rain cloud).  \n* *",
-   "* **First 3-Seconds Hook:** A girl wakes up startled, discovering a period stain on her bedsheet, creating immediate suspense and empathy.\n* **Pacing:** Gentle narrative rhythm averaging **~2.8 seconds per cut**, allowing emotional beats to land naturally.\n* **Visual Style:** Warm, Studio Ghibli-inspired 2D anime aesthetic featuring soft lighting and expressive animations.\n* **Story Structure:** Linear emotional arc\u2014fear of her first period, school anxiety, support from friends and teacher, and safe home arrival.\n* **Ending:** Her mother silently understands, preparing warm tea and tucking her"
+   "* **First 3-Seconds Hook:** A girl wakes up startled, discovering a period stain on her bedsheet, creating immediate suspense and empathy.\n* **Pacing:** Gentle narrative rhythm averaging **~2.8 seconds per cut**, allowing emotional beats to land naturally.\n* **Visual Style:** Warm, Studio Ghibli-inspired 2D anime aesthetic featuring soft lighting and expressive animations.\n* **Story Structure:** Linear emotional arc\u2014fear of her first period, school anxiety, support from friends and teacher, and safe home arrival.\n* **Ending:** Her mother silently understands, preparing warm tea and tucking her",
+   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** Establishes an instant mystery: a three-story school featuring a secret fourth-floor elevator button.  \n* **Pacing:** Rapid, high-retention editing averaging **1.5 to 2 seconds per cut**.  \n* **Visual Style:** Roblox-inspired blocky 3D animation contrasted with eerie, shadowy horror lighting.  \n* **Story Structure:** Classic urban legend archetype\u2014forbidden warning $\\rightarrow$ rule broken $\\rightarrow$ terrifying encounter $\\rightarrow$ frantic escape.  \n* **Twist/Ending:** The janitor ominously asks, *\"Was your name read?\"*, revealing th",
+   "**Hook:** A stickman attempts to press a massive blue button, immediately triggering chaotic, high-energy slapstick animation.\n\n**Pacing:** Extremely rapid, averaging 1\u20131.5 seconds per cut across 10 seconds, maintaining dynamic kinetic momentum.\n\n**Visual Style:** Minimalist 2D cartoon stick-figure animation featuring bold outlines, expressive character faces, and exaggerated squash-and-stretch physics.\n\n**Story Structure:** A concise three-act narrative: setup (targeting the button), escalation (chaos and shrinking scale), and resolution (achieving the goal).\n\n**Twist/Ending:** The stickman s"
   ]
  }
 }
