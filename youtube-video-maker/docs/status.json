@@ -161,6 +161,12 @@
    "ok": true,
    "time": "2026-12-03 22:01 UTC",
    "msg": "What If Erasing Bad Memories Made a Monster? (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-04 11:28 UTC",
+   "msg": "What If a Floating Camera Erased Reality? (private)"
   }
  ],
  "videos": [
@@ -503,16 +509,81 @@
    "desc1": "In this village, citizens must paint a mysterious lens to trap erased nightmares. When one villager scrubs the glass cle",
    "hero": "An intricate victorian-style solid brass camera lens mounted",
    "issues": 0
+  },
+  {
+   "title": "What If a Floating Camera Erased Reality?",
+   "url": "https://youtube.com/shorts/-35CDex2vvM",
+   "privacy": "private",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T11:35:17.977279",
+   "id": "-35CDex2vvM",
+   "voice": "en-US-SteffanNeural",
+   "style": {
+    "category": "technology",
+    "hook": "countdown or rule",
+    "ending": "twist",
+    "mood": "creepy",
+    "format": "survive"
+   },
+   "hook": "What if a floating camera erased reality forever?",
+   "scenes": 12,
+   "thumb": "NO ESCAPE NOW",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": true,
+   "desc1": "What if a floating camera could instantly erase reality? Two survivors try to hide in an abandoned museum as a deadly le",
+   "hero": "An ornate 1970s heavy brass Polaroid camera with a massive g",
+   "issues": 0
   }
  ],
- "updated": "2026-12-03 22:01 UTC",
+ "updated": "2026-12-04 11:28 UTC",
  "quota": {
-  "date": "2026-12-03",
-  "used": 3604
+  "date": "2026-12-04",
+  "used": 1802
  },
- "last_voice": "en-GB-RyanNeural",
+ "last_voice": "en-US-SteffanNeural",
  "learn": {
   "market": [
+   {
+    "t": "Help! The keys are chasing me... O algo! The 2011 Jupiter incident in classic 19",
+    "v": 1193874,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "Et si STARWARS \u00e9tait dans ROBLOX ?  #roblox #robloxshorts",
+    "v": 641385,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "Seth Gambhirmal ki ulti ginti shuru! \ud83d\ude02 #robloxshorts",
+    "v": 415065,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "In This Town... Roblox story #roblox #animation #robloxstory",
+    "v": 156084,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "Ranking The Best JJK Edits | Pt.140\ud83d\udd25",
+    "v": 107683,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "Pink Roblox OR New Roblox: Choose Your Side!\ud83e\udd2f\ud83c\udf80 #roblox",
+    "v": 67014,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "How to make Roblox story videos (\"i just type them\")",
+    "v": 49934,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "Bacon Thought T-Rex Was Real Admin, But..? \ud83d\ude02 #roblox #stealanegg",
+    "v": 41699,
+    "q": "roblox style story animation"
+   },
    {
     "t": "Pop A Wheelie \ud83d\ude2c",
     "v": 15768827,
@@ -592,46 +663,6 @@
     "t": "The Thief Who Fed His Victim! \ud83e\udd7a\u2764\ufe0f #shorts #funny",
     "v": 185242,
     "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "Okulun 4. Kat\u0131na Asla \u00c7\u0131kma \ud83d\ude31",
-    "v": 61638,
-    "q": "never touch the button animation"
-   },
-   {
-    "t": "Never press the BLUE button \ud83d\udd35 #shorts #animation",
-    "v": 36329,
-    "q": "never touch the button animation"
-   },
-   {
-    "t": "Satisfying Stickman Physics Gameplay",
-    "v": 34443,
-    "q": "never touch the button animation"
-   },
-   {
-    "t": "NUNCA APERTE O BOT\u00c3O VERMELHO DESSA CIDADE!",
-    "v": 23044,
-    "q": "never touch the button animation"
-   },
-   {
-    "t": "Never Press This RED Button! \ud83d\ude31\ud83d\ude02 #shorts",
-    "v": 18950,
-    "q": "never touch the button animation"
-   },
-   {
-    "t": "Never Touch the Red Button \ud83d\udd34\u2615 #shorts",
-    "v": 11621,
-    "q": "never touch the button animation"
-   },
-   {
-    "t": "\ud83d\ude31 NEVER PRESS THIS MAGIC BUTTON! \ud83d\ude02",
-    "v": 9162,
-    "q": "never touch the button animation"
-   },
-   {
-    "t": "My Town Has an Elevator With 1,000 Floors\u2026 Never Press the Blank Button \ud83d\ude31 #short",
-    "v": 8132,
-    "q": "never touch the button animation"
    }
   ],
   "rules": [
@@ -643,12 +674,12 @@
   ],
   "rules_ts": "2026-12-03T16:12:24.101601",
   "analyses": [
-   "Here is a breakdown of the short video:\n\n* **Hook (0\u20133s):** A boxing-glove-wearing Roblox character stands out among partying townspeople, quickly cutting to him furiously punching a bag while explaining his exclusion.\n* **Pacing:** Fast-paced, averaging 1 to 1.5 seconds per cut.\n* **Visual Style:** Bright, blocky Roblox 3D animation with vibrant party hats, expressive character faces, and lively props.\n* **Story Structure:** Setup (isolated character training alone) \u2192 Escalation (showcasing increasingly random town parties).\n* **Ending/Twist:** Ends on the absurdity of a birthday party thrown",
-   "Here is the breakdown of the video:\n\n* **First 3-Second Hook:** Presents an intriguing urban legend premise\u2014a 3-story school featuring a forbidden 4th elevator button\u2014paired with spooky music and bold text.\n* **Pacing:** Fast-paced, averaging ~2 seconds per cut to maintain constant visual momentum and tension.\n* **Visual Style:** Roblox-style 3D block animation enhanced with atmospheric lighting, dark shadows, and uncanny character designs.\n* **Story Structure:** Classic mini-horror arc: Forbidden rule introduced $\\rightarrow$ Rule broken $\\rightarrow$ Eerie discovery $\\rightarrow$ Panicked es",
    "**Hook:** A stick figure instantly grows huge, smashes into the ceiling, and shrinks tiny\u2014establishing chaotic slapstick physics immediately.\n\n**Pacing:** Fast and energetic, averaging 1\u20132 seconds per cut/scene change.\n\n**Visual Style:** 2D stick-figure animation with clean outlines, vibrant colors, and exaggerated cartoon mechanics.\n\n**Story Structure:** Classic goal-driven narrative: the protagonist repeatedly tries to press a giant blue button while unpredictably shifting sizes.\n\n**Twist/Ending:** Scaling up to tiny proportions, he climbs an outlet and chair to finally leap and press the bu",
    "Here is a summary of the video:\n\n* **Hook:** The text overlay *\u201cShe asked for the moon. He brought it\u201d* combined with a prince snatching a moon balloon off a ladder immediately captures interest.\n* **Pacing:** Fast-paced, averaging 2 to 4 seconds per cut.\n* **Visual Style:** Classic hand-drawn 2D Disney fairytale animation style with rich, romantic colors.\n* **Story Structure:** A series of escalating comedic vignettes showing a princess making playful demands fulfilled by the prince's funny visual solutions.\n* **Ending:** A heartwarming shift from silly gags to a simple, sweet moment resting ",
    "Here is a breakdown of the video:\n\n- **Hook:** Establishes a unique world rule: lifting a wheel during a race transforms riders into their favorite MotoGP legends.  \n- **Pacing:** High-octane, averaging 1\u20132 seconds per cut, tightly synchronized with snappy voiceover narration.  \n- **Visual Style:** Roblox-inspired 3D animation featuring vibrant racing liveries, bold animated subtitles, and dynamic camera angles.  \n- **Story Structure:** Underdog narrative\u2014mocked as \"Brakes\" for safe riding, Noah struggles in the Town Grand Prix.  \n- **Twist & Ending:** Hard braking lifts his *rear* wheel, trig",
-   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** A high-concept \"What If?\" premise showing Iron Man approaching Celestial Tiamat\u2019s colossal frozen head.\n* **Pacing:** Dynamic and fast-paced, averaging 1 to 2 seconds per cut.\n* **Visual Style:** 3D CGI animation featuring video-game-style graphics, vibrant action effects, and bold onscreen text overlays.\n* **Story Structure:** **Setup** (cosmic energy discovery) $\\rightarrow$ **Build-up** (building the celestial battlesuit & showcasing powers) $\\rightarrow$ **Climax** (head command center) $\\rightarrow$ **Twist**.\n* **Twist:** Moving Tiama"
+   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** A high-concept \"What If?\" premise showing Iron Man approaching Celestial Tiamat\u2019s colossal frozen head.\n* **Pacing:** Dynamic and fast-paced, averaging 1 to 2 seconds per cut.\n* **Visual Style:** 3D CGI animation featuring video-game-style graphics, vibrant action effects, and bold onscreen text overlays.\n* **Story Structure:** **Setup** (cosmic energy discovery) $\\rightarrow$ **Build-up** (building the celestial battlesuit & showcasing powers) $\\rightarrow$ **Climax** (head command center) $\\rightarrow$ **Twist**.\n* **Twist:** Moving Tiama",
+   "Here is a quick breakdown of the video:\n\n* **3-Second Hook:** Immediate absurdity as an astronaut screams, *\"Help! The keys are chasing me!\"* while desperately fleeing a swarm of walking keys.\n* **Pacing:** Fast (~3 seconds per cut), speeding up as the action escalates.\n* **Visual Style:** Classic 1950s hand-drawn animation featuring vintage sci-fi aesthetics and Looney Tunes-inspired character designs.\n* **Story Structure:** Brief setup (chase), escalating conflict (falling into a crater), and rapid resolution (overwhelmed by keys).\n* **Twist/Ending:** The keys pile into the crater over him, ",
+   "Here is a breakdown of the video:\n\n* **Hook (0:00\u20130:03):** Establishes an intriguing fantasy lore where turning 18 grants a light-blade whose color defines your hero rank and destiny.\n* **Pacing:** Ultra-fast, averaging roughly 1 to 1.5 seconds per cut to keep energy high and attention locked.\n* **Visual Style:** Roblox-inspired 3D blocky animation with expressive characters, dramatic camera moves, and vibrant light-blade visual effects.\n* **Story Structure:** Classic villain origin arc\u2014exposition, weakness/rejection, tragic humiliation and scar, and dark awakening.\n* **Twist/Ending:** Fueled "
   ]
  }
 }
