@@ -11,11 +11,11 @@ SW, SH, FX, FY = 460, 640, 230, 620   # sprite canvas (design units) and feet an
 INK = (22, 22, 28, 255)
 FONT_B = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 
-ACTIONS = ["idle", "walk", "run", "jump", "cheer", "shake", "point", "wave", "fall", "spin", "vanish", "shock", "use"]
+ACTIONS = ["idle", "walk", "run", "jump", "cheer", "shake", "point", "wave", "fall", "spin", "vanish", "shock", "use", "talk", "think"]
 EMOTIONS = ["neutral", "happy", "sad", "angry", "shocked", "scared", "smug", "confused"]
 HATS = ["none", "cap", "tophat", "beanie", "crown", "headband"]
-CAMERAS = ["push", "pull", "pan_left", "pan_right", "shake", "orbit", "closeup", "dutch", "static", "crane", "behind"]
-SHOTS = ["normal", "turnaround", "hero"]
+CAMERAS = ["push", "pull", "pan_left", "pan_right", "shake", "orbit", "closeup", "dutch", "static", "crane", "behind", "punch"]
+SHOTS = ["normal", "hero"]
 PROPS = ["cup", "box", "ball", "phone", "button", "hero", "key", "book", "bottle", "flashlight", "scroll", "umbrella", "balloon", "torch", "bomb"]
 SIGN_TYPES = ["sign", "newspaper_stand", "poster", "billboard", "screen"]
 COLORS = {"white": "#ffffff", "red": "#e63946", "blue": "#3a86ff", "green": "#2fbf71", "yellow": "#ffd43b", "orange": "#ff922b",
@@ -193,6 +193,7 @@ def draw_sprite(ch, p, emo, blink, prop=None, view="front", K=3.0, hero=None):
         pen.ell(hx + ox + (9 if view == "side" else side * 6), foot_y - lift + 6, 17, 9, INK)
     pen.rrect(cx - hw, 222, cx + hw, 478, hw - 4, body_c, INK, 8)
     ey, my = 318, 388; lb, rb, mouth = EMO.get(emo, EMO["neutral"]); big = emo in ("shocked", "scared")
+    if p.get("mouth"): mouth = p["mouth"]
 
     def eye(ex):
         if blink and not big: pen.line([(ex - 10, ey), (ex + 10, ey)], 5)
@@ -252,6 +253,9 @@ def pose(action, t, T):
         p["dx"] = math.sin(t * 55) * 7; p["aL"] = p["aR"] = 62; p["bL"] = p["bR"] = 105
         p["fl"] = (6 * math.sin(t * 40), 0); p["fr"] = (-6 * math.sin(t * 40), 0)
     elif action == "use": p["aR"] = 100 + 8 * math.sin(4 * t); p["bR"] = 25; p["aL"] = 14; p["dy"] = -4 * abs(math.sin(2.2 * t))
+    elif action == "talk":
+        p["aR"] = 55 + 30 * math.sin(5.2 * t); p["bR"] = 50 + 25 * math.sin(4.1 * t + 1); p["aL"] = 18 + 10 * math.sin(3.3 * t); p["dy"] = -4 * abs(math.sin(3 * t)); p["mouth"] = "open" if math.sin(t * 15) > 0.15 else "flat"
+    elif action == "think": p["aR"] = 70; p["bR"] = 128; p["aL"] = 14; p["dy"] = -2 * abs(math.sin(1.4 * t)); p["mouth"] = "flat"
     elif action == "point": p["aR"] = 92; p["bR"] = 0; p["aL"] = 10; p["dy"] = -3 * abs(math.sin(t * 3))
     elif action == "wave": p["aR"] = 150; p["bR"] = 38 * math.sin(2 * math.pi * 2.2 * t); p["dy"] = -3 * abs(math.sin(t * 4))
     elif action == "fall":
@@ -265,6 +269,19 @@ def pose(action, t, T):
     else:
         p["dy"] = -5 * abs(math.sin(math.pi * 0.9 * t)); p["aL"] = 12 + 4 * math.sin(t * 4); p["aR"] = 12 - 4 * math.sin(t * 4)
     return p
+
+
+SMOOTH_KEYS = ("aL", "bL", "aR", "bR", "dy")
+
+
+def smooth(cur, target, action, a=0.5):
+    """Low-pass the pose so limbs glide instead of snapping (tremble / spin / fall stay sharp)."""
+    if cur is None: return dict(target)
+    out = dict(target)
+    if action in ("shake", "spin", "fall"): return out
+    for k in SMOOTH_KEYS: out[k] = cur[k] + (target[k] - cur[k]) * a
+    for k in ("fl", "fr"): out[k] = (cur[k][0] + (target[k][0] - cur[k][0]) * a, cur[k][1] + (target[k][1] - cur[k][1]) * a)
+    return out
 
 
 def hold(p, action, prop):
@@ -292,7 +309,8 @@ def resolve(scene, chars, state):
         x0, x1 = max(0.1, min(0.9, x0)), max(0.1, min(0.9, x1)); s1 = max(0.12, min(1.6, s1))
         prop = c.get("prop") if c.get("prop") in PROPS else None
         items.append(dict(ch=chars[cid], action=action, emo=emo, x0=x0, x1=x1, s0=st["s"], s1=s1, prop=prop, face=c.get("face")))
-        state[cid] = {"x": x1, "s": s1}
+        state[cid] = {"x": x1, "s": s1, "pose": st.get("pose")}
+        items[-1]["sref"] = state[cid]
     return items
 
 
