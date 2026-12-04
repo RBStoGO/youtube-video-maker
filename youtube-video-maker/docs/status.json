@@ -179,6 +179,12 @@
    "ok": true,
    "time": "2026-12-04 12:16 UTC",
    "msg": "What If Your Phone Camera Erased Every Door? (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-04 21:44 UTC",
+   "msg": "What If You Touched the Forbidden Soup Mug? (private)"
   }
  ],
  "videos": [
@@ -674,16 +680,180 @@
     "score": 8.4,
     "approved": false
    }
+  },
+  {
+   "title": "What If You Touched the Forbidden Soup Mug?",
+   "url": "https://youtube.com/shorts/T7mYrMkb-P0",
+   "privacy": "private",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T21:51:09.018552",
+   "id": "T7mYrMkb-P0",
+   "voice": "en-US-AndrewNeural",
+   "style": {
+    "category": "food",
+    "hook": "bold claim",
+    "ending": "twist",
+    "mood": "wholesome",
+    "format": "never touch"
+   },
+   "hook": "Nobody touches the ancient glowing soup mug.",
+   "scenes": 16,
+   "thumb": "TASTE THE STORM",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": true,
+   "desc1": "What happens when you touch a magic soup mug? Watch the delicious chaos unfold.",
+   "hero": "soup mug",
+   "held": false,
+   "gate": {
+    "approved": true,
+    "reasons": [],
+    "warnings": [],
+    "vision": {
+     "frame_1": {
+      "match": 9,
+      "subject_visible": true,
+      "problems": []
+     },
+     "frame_2": {
+      "match": 8,
+      "subject_visible": true,
+      "problems": [
+       "Broth is not filling every empty bowl, only one small mug appears near the character."
+      ]
+     },
+     "frame_3": {
+      "match": 2,
+      "subject_visible": true,
+      "problems": [
+       "No noodle rain or sunny village depicted, just a floating character."
+      ]
+     },
+     "frame_4": {
+      "match": 4,
+      "subject_visible": true,
+      "problems": [
+       "No ladle is shown being swallowed by the mug."
+      ]
+     },
+     "frame_5": {
+      "match": 3,
+      "subject_visible": true,
+      "problems": [
+       "The mug is still a normal mug next to the character, not a gold saltshaker."
+      ]
+     },
+     "frame_6": {
+      "match": 9,
+      "subject_visible": true,
+      "problems": []
+     }
+    },
+    "metrics": {
+     "length_s": 41.9,
+     "freeze_s": 0,
+     "loudness": -16.2,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 7.6,
+      "decision": "revise",
+      "reason": "The draft misses the hero subject in multiple scenes and has visual mismatches that violate our strict alignment rules.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 46,
+       "subject_visible": 0.81,
+       "cameras": 11,
+       "impacts": 3
+      }
+     },
+     {
+      "round": 2,
+      "score": 8.2,
+      "decision": "revise",
+      "reason": "Although the score improved to 8.2 and there are no blockers, visual-to-line mismatches and detail gaps still need fixing before final render.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 44,
+       "subject_visible": 1.0,
+       "cameras": 11,
+       "impacts": 3
+      }
+     },
+     {
+      "round": 3,
+      "score": 7.0,
+      "decision": "revise",
+      "reason": "The score dropped from 8.2 to 7.0 due to severe narrative and visual mismatches in scenes 5 and 10, plus a lack of necessary detail.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 44,
+       "subject_visible": 1.0,
+       "cameras": 11,
+       "impacts": 3
+      }
+     }
+    ],
+    "score": 8.2,
+    "approved": false
+   }
   }
  ],
- "updated": "2026-12-04 12:16 UTC",
+ "updated": "2026-12-04 21:44 UTC",
  "quota": {
   "date": "2026-12-04",
-  "used": 3706
+  "used": 5508
  },
- "last_voice": "en-US-AriaNeural",
+ "last_voice": "en-US-AndrewNeural",
  "learn": {
   "market": [
+   {
+    "t": "Growing Giant Bottle Gourds From Seed to Harvest \ud83c\udf31\ud83e\udd52 Satisfying Village Farming #",
+    "v": 13804659,
+    "q": "in this village animation"
+   },
+   {
+    "t": "He Built a Refrigerator Out of Clay for His Wife! #villagelife #yt #ghibli #shor",
+    "v": 10982782,
+    "q": "in this village animation"
+   },
+   {
+    "t": "\ud83c\udf33\ud83c\udf48 Growing a Guava Orchard & Selling Fresh Fruits! \u2764\ufe0f Village Life ASMR #Ghibli ",
+    "v": 8238004,
+    "q": "in this village animation"
+   },
+   {
+    "t": "\u00a1Las huellas de Pipo se adelantan solas! \ud83d\udc63\u2728 | Villa Arco\u00edris",
+    "v": 7492028,
+    "q": "in this village animation"
+   },
+   {
+    "t": "90s Indian Village Atta Chakki \ud83c\udf3e| Ghibli ASMR #shorts",
+    "v": 5221124,
+    "q": "in this village animation"
+   },
+   {
+    "t": "The Night Grandma\u2019s Little Food Stall Became Famous\u2764\ufe0f | 1990s Amritsari Aloo Kul",
+    "v": 5175262,
+    "q": "in this village animation"
+   },
+   {
+    "t": "6 Lost Strawberries Changed Their Village Life! \ud83c\udf53\u2764\ufe0f  1990s Village Life #ghibli ",
+    "v": 4915509,
+    "q": "in this village animation"
+   },
+   {
+    "t": "How a Well Becomes a Secret Bunker \ud83e\udd2b",
+    "v": 3992070,
+    "q": "in this village animation"
+   },
    {
     "t": "Okulun 4. Kat\u0131na Asla \u00c7\u0131kma \ud83d\ude31",
     "v": 61765,
@@ -763,46 +933,6 @@
     "t": "O Duende que Aterrorizou a Escola! \ud83c\udf40\ud83d\ude31#shorts #stpatricksday #leprechaun",
     "v": 103888,
     "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "Help! The keys are chasing me... O algo! The 2011 Jupiter incident in classic 19",
-    "v": 1193874,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "Et si STARWARS \u00e9tait dans ROBLOX ?  #roblox #robloxshorts",
-    "v": 641385,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "Seth Gambhirmal ki ulti ginti shuru! \ud83d\ude02 #robloxshorts",
-    "v": 415065,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "In This Town... Roblox story #roblox #animation #robloxstory",
-    "v": 156084,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "Ranking The Best JJK Edits | Pt.140\ud83d\udd25",
-    "v": 107683,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "Pink Roblox OR New Roblox: Choose Your Side!\ud83e\udd2f\ud83c\udf80 #roblox",
-    "v": 67014,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "How to make Roblox story videos (\"i just type them\")",
-    "v": 49934,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "Bacon Thought T-Rex Was Real Admin, But..? \ud83d\ude02 #roblox #stealanegg",
-    "v": 41699,
-    "q": "roblox style story animation"
    }
   ],
   "rules": [
@@ -813,12 +943,12 @@
   ],
   "rules_ts": "2026-12-04T12:17:22.728461",
   "analyses": [
-   "Here is a quick breakdown of the video:\n\n* **3-Second Hook:** Immediate absurdity as an astronaut screams, *\"Help! The keys are chasing me!\"* while desperately fleeing a swarm of walking keys.\n* **Pacing:** Fast (~3 seconds per cut), speeding up as the action escalates.\n* **Visual Style:** Classic 1950s hand-drawn animation featuring vintage sci-fi aesthetics and Looney Tunes-inspired character designs.\n* **Story Structure:** Brief setup (chase), escalating conflict (falling into a crater), and rapid resolution (overwhelmed by keys).\n* **Twist/Ending:** The keys pile into the crater over him, ",
-   "Here is a breakdown of the video:\n\n* **Hook (0:00\u20130:03):** Establishes an intriguing fantasy lore where turning 18 grants a light-blade whose color defines your hero rank and destiny.\n* **Pacing:** Ultra-fast, averaging roughly 1 to 1.5 seconds per cut to keep energy high and attention locked.\n* **Visual Style:** Roblox-inspired 3D blocky animation with expressive characters, dramatic camera moves, and vibrant light-blade visual effects.\n* **Story Structure:** Classic villain origin arc\u2014exposition, weakness/rejection, tragic humiliation and scar, and dark awakening.\n* **Twist/Ending:** Fueled ",
    "Here is a concise breakdown of the video:\n\n* **Hook (0\u20133s):** The caption *\"She asked for the moon. He brought it.\"* instantly sparks curiosity about how the prince will accomplish the impossible.  \n* **Pacing:** Fast and rhythmic, averaging **3 seconds per cut**, keeping the comedic momentum high.  \n* **Visual Style:** Classic 2D Disney-inspired hand-drawn animation with vibrant fairytale colors.  \n* **Story Structure:** A montage of comedic vignettes showing the prince going to hilarious extremes to fulfill every request (moon balloon, camera, painted roses, puddle bridge, rain cloud).  \n* *",
    "* **First 3-Seconds Hook:** A girl wakes up startled, discovering a period stain on her bedsheet, creating immediate suspense and empathy.\n* **Pacing:** Gentle narrative rhythm averaging **~2.8 seconds per cut**, allowing emotional beats to land naturally.\n* **Visual Style:** Warm, Studio Ghibli-inspired 2D anime aesthetic featuring soft lighting and expressive animations.\n* **Story Structure:** Linear emotional arc\u2014fear of her first period, school anxiety, support from friends and teacher, and safe home arrival.\n* **Ending:** Her mother silently understands, preparing warm tea and tucking her",
    "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** Establishes an instant mystery: a three-story school featuring a secret fourth-floor elevator button.  \n* **Pacing:** Rapid, high-retention editing averaging **1.5 to 2 seconds per cut**.  \n* **Visual Style:** Roblox-inspired blocky 3D animation contrasted with eerie, shadowy horror lighting.  \n* **Story Structure:** Classic urban legend archetype\u2014forbidden warning $\\rightarrow$ rule broken $\\rightarrow$ terrifying encounter $\\rightarrow$ frantic escape.  \n* **Twist/Ending:** The janitor ominously asks, *\"Was your name read?\"*, revealing th",
-   "**Hook:** A stickman attempts to press a massive blue button, immediately triggering chaotic, high-energy slapstick animation.\n\n**Pacing:** Extremely rapid, averaging 1\u20131.5 seconds per cut across 10 seconds, maintaining dynamic kinetic momentum.\n\n**Visual Style:** Minimalist 2D cartoon stick-figure animation featuring bold outlines, expressive character faces, and exaggerated squash-and-stretch physics.\n\n**Story Structure:** A concise three-act narrative: setup (targeting the button), escalation (chaos and shrinking scale), and resolution (achieving the goal).\n\n**Twist/Ending:** The stickman s"
+   "**Hook:** A stickman attempts to press a massive blue button, immediately triggering chaotic, high-energy slapstick animation.\n\n**Pacing:** Extremely rapid, averaging 1\u20131.5 seconds per cut across 10 seconds, maintaining dynamic kinetic momentum.\n\n**Visual Style:** Minimalist 2D cartoon stick-figure animation featuring bold outlines, expressive character faces, and exaggerated squash-and-stretch physics.\n\n**Story Structure:** A concise three-act narrative: setup (targeting the button), escalation (chaos and shrinking scale), and resolution (achieving the goal).\n\n**Twist/Ending:** The stickman s",
+   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** A parrot flies through the sky carrying a bottle gourd and drops it into a woman's courtyard basket.\n* **Pacing:** Fast-paced cuts averaging 1\u20132 seconds per shot to maintain viewer engagement.\n* **Visual Style:** Vibrant, warm-toned 2D storybook-style digital animation with smooth motion graphics.\n* **Story Structure:** Linear progression: initial discovery, seed processing, soil preparation/planting, trellis building, growth/harvest, and market sale.\n* **Ending/Twist:** The couple returns home with earned money and gratefully feeds the par",
+   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** A woman opens a pot, smells spoiled food, and reacts with dismay, immediately establishing a relatable problem.  \n* **Pacing:** Fast and dynamic (~1.5 seconds per cut), alternating seamlessly between crafting and cooking scenes.  \n* **Visual Style:** Warm, Ghibli-inspired 2D animation featuring rich, vibrant rural Indian aesthetics.  \n* **Story Structure:** A classic Problem\u2013Solution\u2013Reward narrative arc (spoiled food $\\rightarrow$ crafting solution $\\rightarrow$ joyful meal).  \n* **Ending:** The husband surprises his wife by bringing home "
   ]
  }
 }
