@@ -167,6 +167,12 @@
    "ok": true,
    "time": "2026-12-04 11:28 UTC",
    "msg": "What If a Floating Camera Erased Reality? (private)"
+  },
+  {
+   "mode": "make",
+   "ok": false,
+   "time": "2026-12-04 12:11 UTC",
+   "msg": "AttributeError: module 'stage3d' has no attribute 'LOCATIONS' (in writer_bot, line 52)"
   }
  ],
  "videos": [
@@ -536,14 +542,54 @@
    "issues": 0
   }
  ],
- "updated": "2026-12-04 11:28 UTC",
+ "updated": "2026-12-04 12:11 UTC",
  "quota": {
   "date": "2026-12-04",
-  "used": 1802
+  "used": 1904
  },
  "last_voice": "en-US-SteffanNeural",
  "learn": {
   "market": [
+   {
+    "t": "POV: You found the man who will do everything for you \ud83c\udf19 #animatedshort",
+    "v": 5064565,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "My First Period in 6th Grade \ud83e\udd7a\ud83d\udc94 The Fear, The Stain & Mom's Love \u2764\ufe0f #shorts",
+    "v": 1999211,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "In This Town, Saying Your Name Makes You Dance \ud83d\udc83 #roblox",
+    "v": 277546,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "HUSS HUSS HUSS vs SCUBAAA \ud83e\udd23\ud83d\ude2d!!",
+    "v": 237001,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "In This World, Men Get Pregnant (Part 2) \ud83d\udc80",
+    "v": 225714,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "The Thief Who Fed His Victim! \ud83e\udd7a\u2764\ufe0f #shorts #funny",
+    "v": 185247,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "Her Fake Pregnancy Was Exposed! \ud83d\ude31#shorts#shortsfeed",
+    "v": 181683,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "O Duende que Aterrorizou a Escola! \ud83c\udf40\ud83d\ude31#shorts #stpatricksday #leprechaun",
+    "v": 103888,
+    "q": "animated storytime funny shorts"
+   },
    {
     "t": "Help! The keys are chasing me... O algo! The 2011 Jupiter incident in classic 19",
     "v": 1193874,
@@ -623,46 +669,6 @@
     "t": "\u26a0\ufe0fDIODA SAD STORY\ud83d\udc89\ud83e\udd7a// Dandy\u2019s World Animation #dandysworld #roblox #animation",
     "v": 183214,
     "q": "what if animation story"
-   },
-   {
-    "t": "His Sister SAVED Him From The TICKLE MONSTER",
-    "v": 5214666,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "POV: You found the man who will do everything for you \ud83c\udf19 #animatedshort",
-    "v": 4924487,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "My First Period in 6th Grade \ud83e\udd7a\ud83d\udc94 The Fear, The Stain & Mom's Love \u2764\ufe0f #shorts",
-    "v": 1830668,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "How A Tiny Cockroach Made Him King Of The Prison \ud83d\ude02\ud83d\udc51 #shorts #animation #funny #v",
-    "v": 329506,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "In This Town, Saying Your Name Makes You Dance \ud83d\udc83 #roblox",
-    "v": 268955,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "HUSS HUSS HUSS vs SCUBAAA \ud83e\udd23\ud83d\ude2d!!",
-    "v": 235792,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "In This World, Men Get Pregnant (Part 2) \ud83d\udc80",
-    "v": 207570,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "The Thief Who Fed His Victim! \ud83e\udd7a\u2764\ufe0f #shorts #funny",
-    "v": 185242,
-    "q": "animated storytime funny shorts"
    }
   ],
   "rules": [
@@ -674,12 +680,12 @@
   ],
   "rules_ts": "2026-12-03T16:12:24.101601",
   "analyses": [
-   "**Hook:** A stick figure instantly grows huge, smashes into the ceiling, and shrinks tiny\u2014establishing chaotic slapstick physics immediately.\n\n**Pacing:** Fast and energetic, averaging 1\u20132 seconds per cut/scene change.\n\n**Visual Style:** 2D stick-figure animation with clean outlines, vibrant colors, and exaggerated cartoon mechanics.\n\n**Story Structure:** Classic goal-driven narrative: the protagonist repeatedly tries to press a giant blue button while unpredictably shifting sizes.\n\n**Twist/Ending:** Scaling up to tiny proportions, he climbs an outlet and chair to finally leap and press the bu",
-   "Here is a summary of the video:\n\n* **Hook:** The text overlay *\u201cShe asked for the moon. He brought it\u201d* combined with a prince snatching a moon balloon off a ladder immediately captures interest.\n* **Pacing:** Fast-paced, averaging 2 to 4 seconds per cut.\n* **Visual Style:** Classic hand-drawn 2D Disney fairytale animation style with rich, romantic colors.\n* **Story Structure:** A series of escalating comedic vignettes showing a princess making playful demands fulfilled by the prince's funny visual solutions.\n* **Ending:** A heartwarming shift from silly gags to a simple, sweet moment resting ",
    "Here is a breakdown of the video:\n\n- **Hook:** Establishes a unique world rule: lifting a wheel during a race transforms riders into their favorite MotoGP legends.  \n- **Pacing:** High-octane, averaging 1\u20132 seconds per cut, tightly synchronized with snappy voiceover narration.  \n- **Visual Style:** Roblox-inspired 3D animation featuring vibrant racing liveries, bold animated subtitles, and dynamic camera angles.  \n- **Story Structure:** Underdog narrative\u2014mocked as \"Brakes\" for safe riding, Noah struggles in the Town Grand Prix.  \n- **Twist & Ending:** Hard braking lifts his *rear* wheel, trig",
    "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** A high-concept \"What If?\" premise showing Iron Man approaching Celestial Tiamat\u2019s colossal frozen head.\n* **Pacing:** Dynamic and fast-paced, averaging 1 to 2 seconds per cut.\n* **Visual Style:** 3D CGI animation featuring video-game-style graphics, vibrant action effects, and bold onscreen text overlays.\n* **Story Structure:** **Setup** (cosmic energy discovery) $\\rightarrow$ **Build-up** (building the celestial battlesuit & showcasing powers) $\\rightarrow$ **Climax** (head command center) $\\rightarrow$ **Twist**.\n* **Twist:** Moving Tiama",
    "Here is a quick breakdown of the video:\n\n* **3-Second Hook:** Immediate absurdity as an astronaut screams, *\"Help! The keys are chasing me!\"* while desperately fleeing a swarm of walking keys.\n* **Pacing:** Fast (~3 seconds per cut), speeding up as the action escalates.\n* **Visual Style:** Classic 1950s hand-drawn animation featuring vintage sci-fi aesthetics and Looney Tunes-inspired character designs.\n* **Story Structure:** Brief setup (chase), escalating conflict (falling into a crater), and rapid resolution (overwhelmed by keys).\n* **Twist/Ending:** The keys pile into the crater over him, ",
-   "Here is a breakdown of the video:\n\n* **Hook (0:00\u20130:03):** Establishes an intriguing fantasy lore where turning 18 grants a light-blade whose color defines your hero rank and destiny.\n* **Pacing:** Ultra-fast, averaging roughly 1 to 1.5 seconds per cut to keep energy high and attention locked.\n* **Visual Style:** Roblox-inspired 3D blocky animation with expressive characters, dramatic camera moves, and vibrant light-blade visual effects.\n* **Story Structure:** Classic villain origin arc\u2014exposition, weakness/rejection, tragic humiliation and scar, and dark awakening.\n* **Twist/Ending:** Fueled "
+   "Here is a breakdown of the video:\n\n* **Hook (0:00\u20130:03):** Establishes an intriguing fantasy lore where turning 18 grants a light-blade whose color defines your hero rank and destiny.\n* **Pacing:** Ultra-fast, averaging roughly 1 to 1.5 seconds per cut to keep energy high and attention locked.\n* **Visual Style:** Roblox-inspired 3D blocky animation with expressive characters, dramatic camera moves, and vibrant light-blade visual effects.\n* **Story Structure:** Classic villain origin arc\u2014exposition, weakness/rejection, tragic humiliation and scar, and dark awakening.\n* **Twist/Ending:** Fueled ",
+   "Here is a concise breakdown of the video:\n\n* **Hook (0\u20133s):** The caption *\"She asked for the moon. He brought it.\"* instantly sparks curiosity about how the prince will accomplish the impossible.  \n* **Pacing:** Fast and rhythmic, averaging **3 seconds per cut**, keeping the comedic momentum high.  \n* **Visual Style:** Classic 2D Disney-inspired hand-drawn animation with vibrant fairytale colors.  \n* **Story Structure:** A montage of comedic vignettes showing the prince going to hilarious extremes to fulfill every request (moon balloon, camera, painted roses, puddle bridge, rain cloud).  \n* *",
+   "* **First 3-Seconds Hook:** A girl wakes up startled, discovering a period stain on her bedsheet, creating immediate suspense and empathy.\n* **Pacing:** Gentle narrative rhythm averaging **~2.8 seconds per cut**, allowing emotional beats to land naturally.\n* **Visual Style:** Warm, Studio Ghibli-inspired 2D anime aesthetic featuring soft lighting and expressive animations.\n* **Story Structure:** Linear emotional arc\u2014fear of her first period, school anxiety, support from friends and teacher, and safe home arrival.\n* **Ending:** Her mother silently understands, preparing warm tea and tucking her"
   ]
  }
 }
