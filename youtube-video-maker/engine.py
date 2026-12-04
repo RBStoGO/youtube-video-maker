@@ -1,7 +1,7 @@
 """YouTube Video Maker engine: idea -> script -> images -> voice -> video -> upload -> text you."""
-import traceback, zoneinfo, os, sys, json, time, random, subprocess, textwrap, asyncio, pathlib, datetime, urllib.parse
+import math, traceback, zoneinfo, os, sys, json, time, random, subprocess, textwrap, asyncio, pathlib, datetime, urllib.parse
 import requests, edge_tts
-import anim, sound, re, stage3d
+import anim, sound, re, stage3d, heroes, crew, base64
 
 ROOT = pathlib.Path(__file__).parent
 OUT = ROOT / "out"; OUT.mkdir(exist_ok=True)
@@ -27,7 +27,7 @@ STYLE = ("Vertical 9:16. A rich stylized scene that mixes flat hand-painted 2D s
 def env_int(name, default):
     try: return int(os.getenv(name) or default)
     except ValueError: return default
-SCENES = env_int("SCENES", 12)   # ~3 seconds each = fast cuts
+SCENES = env_int("SCENES", 16)   # ~3 seconds each = fast cuts
 NICHE_QUERIES = ["what if animation story", "2D animated story in this town", "animated storytime funny shorts", "in this village animation",
                  "stickman animation story", "roblox style story animation", "never touch the button animation"]
 FORMATS = {
@@ -72,6 +72,14 @@ def quota_line():
     return (f"📈 YouTube quota today: about {QUOTA['used']:,} of {lim:,} used.\n"
             f"You can post about {left // PER_VIDEO} more video(s) today. Resets in {mins // 60}h {mins % 60}m ({local} {os.getenv('TZ_LABEL') or 'ET'}).")
 
+def send_video(path, caption=""):
+    t, c = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_CHAT_ID")
+    if not (t and c): return False
+    try:
+        with open(path, "rb") as f: r = requests.post(f"https://api.telegram.org/bot{t}/sendVideo", data={"chat_id": c, "caption": caption[:1000]}, files={"video": f}, timeout=300)
+        return bool(r.ok)
+    except Exception as e: print("sendVideo failed", e); return False
+
 def _json(text):
     text = text.strip()
     if text.startswith("```"):
@@ -105,6 +113,19 @@ def llm(prompt):
                 return _json(r.json()["choices"][0]["message"]["content"])
             except Exception as e: errs.append(f"groq/{m}: {e}")
     raise RuntimeError("No LLM worked: " + " | ".join(errs))
+
+def llm_vision(prompt, paths):
+    """Gemini looks at real frames (the boss's final check). Raises if there is no key or no model works."""
+    key = os.getenv("GEMINI_API_KEY")
+    if not key: raise RuntimeError("no Gemini key for the vision check")
+    parts = [{"text": prompt}] + [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(pathlib.Path(p).read_bytes()).decode()}} for p in paths]; err = "no model"
+    for m in [os.getenv("GEMINI_MODEL"), "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-flash-latest"]:
+        if not m: continue
+        r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", headers={"x-goog-api-key": key}, timeout=120,
+                          json={"contents": [{"parts": parts}], "generationConfig": {"responseMimeType": "application/json"}})
+        if r.ok: return _json(r.json()["candidates"][0]["content"]["parts"][0]["text"])
+        err = f"{m} {r.status_code}"
+    raise RuntimeError("vision failed: " + err)
 
 VOCAB = f"""ANIMATION VOCABULARY (use only these words):
 - action: {anim.ACTIONS} (walk/run move a character from x to x_to; use = arm raised showing/using the held object; shake = trembling; shock = jumps back; fall = falls over; vanish = fades away; point = points right; cheer/jump = jumping)
@@ -205,65 +226,75 @@ def merge_plan(story, plan):
     story["plan_signs"] = plan.get("signs", [])
     return story
 
+def _hero_in(x): return x["shot"] == "hero" or (x.get("ground_prop") or {}).get("type") == "hero" or any(c.get("prop") == "hero" for c in x["chars"])
+
 def autofix(story):
     """Deterministic guardrails so the script always meets the rules even when a free AI ignores them."""
-    sc = story["scenes"][:SCENES + 3]; story["scenes"] = sc; n = len(sc); hero = bool(story.get("hero_object"))
-    cycle = ["push", "shake", "pan_right", "closeup", "pull", "pan_left", "dutch", "crane", "behind"]
+    sc = story["scenes"][:SCENES + 3]; story["scenes"] = sc; n = len(sc); hero = bool(story.get("hero_object") or story.get("hero_kind"))
+    for x in sc: x.setdefault("place", 0); x.setdefault("impact", False)
+    cycle = ["push", "shake", "pan_right", "closeup", "pull", "pan_left", "dutch", "crane", "behind", "punch"]
     for i in range(1, n):
         if sc[i]["camera"] == sc[i - 1]["camera"]:
             sc[i]["camera"] = next(c for c in cycle if c != sc[i - 1]["camera"] and (i + 1 >= n or c != sc[i + 1]["camera"]))
-    if "orbit" not in [x["camera"] for x in sc] and n > 4: sc[n // 2]["camera"] = "orbit"
+    if "orbit" not in [x["camera"] for x in sc] and n > 4: sc[int(n * 0.6)]["camera"] = "orbit"
     for i in range(1, n - 1):
-        if sc[i]["camera"] == "orbit" and (sc[i - 1]["camera"] == "orbit" or sc[i + 1]["camera"] == "orbit"): sc[i]["camera"] = "push"
-    for i, c in zip((2, 5, 8), ("closeup", "dutch", "pan_left")):
-        if len({x["camera"] for x in sc}) >= 4 or i >= n: break
-        if sc[i]["camera"] != c and (i == 0 or sc[i - 1]["camera"] != c) and (i + 1 >= n or sc[i + 1]["camera"] != c): sc[i]["camera"] = c
+        if sc[i]["camera"] == "orbit" and "orbit" in (sc[i - 1]["camera"], sc[i + 1]["camera"]): sc[i]["camera"] = "push"
+    k = 0
+    while len({x["camera"] for x in sc}) < 6 and k < 30:
+        c = cycle[k % len(cycle)]; i = (k * 3 + 2) % max(1, n); k += 1
+        if sc[i]["camera"] != "orbit" and (i == 0 or sc[i - 1]["camera"] != c) and (i + 1 >= n or sc[i + 1]["camera"] != c): sc[i]["camera"] = c
     if hero: sc[0]["shot"] = "hero"; sc[0]["camera"] = "push"
-    if not any(x["shot"] == "turnaround" for x in sc):
-        k = next((i for i in range(1, min(n, 4)) if sc[i]["chars"] and sc[i]["shot"] == "normal"), None)
-        if k is not None: sc[k]["shot"] = "turnaround"; sc[k]["camera"] = "push" if sc[k]["camera"] == "orbit" else sc[k]["camera"]
-    if hero:
-        if sum(1 for x in sc if x["shot"] == "hero") < 2:
-            k = next((i for i in (n * 2 // 3, n - 3, n - 2) if 0 < i < n and sc[i]["shot"] == "normal"), None)
-            if k is not None: sc[k]["shot"] = "hero"
-        def has_hero(x): return x["shot"] == "hero" or (x.get("ground_prop") or {}).get("type") == "hero" or any(c.get("prop") == "hero" for c in x["chars"])
-        for i in (3, 6, 9, 4, 7, 2, 5):
-            if sum(1 for x in sc if has_hero(x)) >= 3: break
-            if i < n and not has_hero(sc[i]) and not sc[i].get("ground_prop") and sc[i]["shot"] == "normal":
-                xs = [c.get("x", 0.5) for c in sc[i]["chars"] if isinstance(c.get("x"), (int, float))]
+    if hero and n > 6 and sum(1 for x in sc if x["shot"] == "hero") < 2:
+        i = next((i for i in (int(n * .7), n - 3, n - 2) if 1 < i < n and sc[i]["shot"] == "normal"), None)
+        if i is not None: sc[i]["shot"] = "hero"
+    if hero:                                                                # THE SUBJECT IS ALWAYS ON SCREEN: in at least ~62% of the shots
+        need = math.ceil(0.62 * n)
+        for i in sorted(range(n), key=lambda i: (i * 7) % n):
+            if sum(1 for x in sc if _hero_in(x)) >= need: break
+            if _hero_in(sc[i]): continue
+            ch = sc[i]["chars"]
+            if ch and not ch[0].get("prop"):
+                ch[0]["prop"] = "hero"
+                if ch[0].get("action") in (None, "idle"): ch[0]["action"] = "use"
+            elif not sc[i].get("ground_prop") and sc[i]["shot"] == "normal":
+                xs = [c.get("x", 0.5) for c in ch if isinstance(c.get("x"), (int, float))]
                 sc[i]["ground_prop"] = {"type": "hero", "x": max((0.2, 0.5, 0.8), key=lambda c: min([abs(c - v) for v in xs] + [1]))}
-    if n > 2 and not any(any(c.get("action") in ("shock", "shake", "fall", "vanish", "jump", "run", "cheer") or c.get("emotion") in ("shocked", "scared", "angry") for c in x["chars"]) for x in sc[1:3]):
-        k = next((i for i in (2, 1) if sc[i]["chars"]), None)       # guarantee something dramatic happens in the first 10 seconds
-        if k is not None: sc[k]["chars"][0]["action"] = "shock"; sc[k]["chars"][0]["emotion"] = "shocked"
-    held = story.get("held_object") or ("hero" if hero else "box")                    # objects the characters use are IN their hands
-    for i in (2, 4, 6, 3, 5, 7):
+    held = story.get("held_object") or ("hero" if hero else "box")                # objects the characters use are IN their hands
+    for i in (2, 4, 6, 3, 5, 7, 8):
         if sum(1 for x in sc if any(c.get("prop") for c in x["chars"])) >= 3: break
-        if i < n and sc[i]["chars"] and sc[i]["shot"] != "turnaround" and not sc[i]["chars"][0].get("prop"):
-            sc[i]["chars"][0]["prop"] = held
+        if i < n and sc[i]["chars"] and not sc[i]["chars"][0].get("prop"):
+            sc[i]["chars"][0]["prop"] = held if (held in anim.PROPS) else "hero"
             if sc[i]["chars"][0].get("action") in (None, "idle"): sc[i]["chars"][0]["action"] = "use"
-    if len(story.get("plan_signs") or []) < 2:
-        words = [w for w in re.findall(r"[A-Za-z']+", story.get("title", "")) if len(w) > 2][:3] or ["NEWS"]
-        story["plan_signs"] = (story.get("plan_signs") or []) + [{"type": "newspaper_stand", "text": " ".join(words).upper()}, {"type": "sign", "text": (words[0] + " ONLY").upper()}]
-    if sum(1 for x in sc if x["signs"]) < 2 and story.get("plan_signs"):
-        for i, sg in zip((1, n // 2 + 1, 4), story["plan_signs"] * 2):
-            if i < n and not sc[i]["signs"] and sum(1 for x in sc if x["signs"]) < 2: sc[i]["signs"] = [{"type": sg.get("type") if sg.get("type") in anim.SIGN_TYPES else "sign", "text": str(sg["text"])[:60], "x": 0.5}]
+    if n > 3 and not any(any(c.get("action") in ("shock", "shake", "fall", "vanish", "jump", "run", "cheer") or c.get("emotion") in ("shocked", "scared", "angry") for c in x["chars"]) for x in sc[1:4]):
+        k = next((i for i in (2, 1, 3) if sc[i]["chars"]), None)                 # something dramatic in the first 10 seconds
+        if k is not None: sc[k]["chars"][0]["action"] = "shock"; sc[k]["chars"][0]["emotion"] = "shocked"
+    acts = lambda: {c.get("action") for x in sc for c in x["chars"]}
+    for act in ("talk", "think", "point", "wave", "cheer", "shake"):                # acting variety: at least 4 different actions in the video
+        if len(acts()) >= 4: break
+        for i in range(2, n, 3):
+            ch = sc[i]["chars"]; k = len(ch) - 1
+            if ch and ch[k].get("action") in (None, "idle") and not (ch[k].get("prop") and act in ("wave", "point")): ch[k]["action"] = act; break
+    big = 0
+    for i, x in enumerate(sc):                                                  # impact frames on the biggest moments (max 3)
+        if big < 3 and i > 1 and x["chars"] and x["chars"][0].get("action") in ("shock", "fall", "vanish") and not x["impact"]:
+            x["impact"] = True; big += 1
+            if x["camera"] not in ("orbit", "punch") and (sc[i - 1]["camera"] != "punch") and (i + 1 >= n or sc[i + 1]["camera"] != "punch"): x["camera"] = "punch"
     return story
 
 def validate_story(story):
     sc = story["scenes"]; n = len(sc); issues = []; wc = lambda x: len(x["narration"].split())
-    if not 8 <= n <= SCENES + 3: issues.append(f"need about {SCENES} scenes, got {n}")
-    if not 3 <= wc(sc[0]) <= 10: issues.append("scene 1 narration must be a 4-9 word hook")
-    long_ = [i + 1 for i, x in enumerate(sc) if wc(x) > 13]
-    if long_: issues.append(f"narration too long in scenes {long_} (max 12 words)")
+    if not 8 <= n <= SCENES + 4: issues.append(f"need about {SCENES} scenes, got {n}")
+    if not 3 <= wc(sc[0]) <= 10: issues.append("line 1 must be a 4-9 word hook")
+    long_ = [i + 1 for i, x in enumerate(sc) if wc(x) > 11]
+    if long_: issues.append(f"lines too long in scenes {long_} (max 10 words)")
     drama = {"shock", "shake", "fall", "vanish", "jump", "run", "cheer"}
-    if not any(any(c.get("action") in drama or c.get("emotion") in ("shocked", "scared", "angry") for c in x["chars"]) for x in sc[1:3]):
-        issues.append("something dramatic must happen in scenes 2-3 (the first 10 seconds): a shock/shake/fall/jump action or a shocked/scared/angry face")
-    if len({x["camera"] for x in sc}) < 4: issues.append("use at least 4 different camera types")
+    if n > 3 and not any(any(c.get("action") in drama or c.get("emotion") in ("shocked", "scared", "angry") for c in x["chars"]) for x in sc[1:4]):
+        issues.append("something dramatic must happen in lines 2-4 (the first 10 seconds)")
+    if len({x["camera"] for x in sc}) < 5: issues.append("use at least 5 different camera types")
     if "orbit" not in [x["camera"] for x in sc]: issues.append('include one "orbit" camera scene')
-    if not any(x["shot"] == "turnaround" for x in sc): issues.append('include one "turnaround" shot')
-    if story.get("hero_object"):
-        hs = [i for i, x in enumerate(sc) if x["shot"] == "hero" or (x.get("ground_prop") or {}).get("type") == "hero" or any(c.get("prop") == "hero" for c in x["chars"])]
-        if 0 not in hs or len(hs) < 3: issues.append("the hero object must be big in scene 1 and appear in at least 3 scenes")
+    if story.get("hero_object") or story.get("hero_kind"):
+        hs = [i for i, x in enumerate(sc) if _hero_in(x)]
+        if 0 not in hs or len(hs) < 0.55 * n: issues.append("the subject must be on screen in scene 1 and in at least 60% of the scenes")
     if sum(1 for x in sc if any(c.get("prop") for c in x["chars"])) < 2: issues.append("a character must visibly hold the object they use (chars[].prop) in at least 2 scenes")
     if len({c.get("action") for x in sc for c in x["chars"]}) < 4: issues.append("vary the character actions more (use at least 4 different actions)")
     return issues
@@ -611,32 +642,44 @@ def make_ass(words, dur, path):
             ass += f"Dialogue: 0,{_t(st)},{_t(end)},Cap,,0,0,0,,{txt}\n"
     path.write_text(ass, encoding="utf-8")
 
-def make_clip(img, aud, words, text, out, i, scene, hero=None, stage=None):
+def make_clip(img, aud, words, text, out, i, scene, hero=None, stage=None, debug=None, tail=0.3):
     d = duration(aud)
     if not words:  # fallback: spread the words evenly over the audio
         ws = text.split(); tot = sum(len(w) + 2 for w in ws); t = 0.0; words = []
         for w in ws:
             span = d * (len(w) + 2) / tot; words.append((t, t + span, w)); t += span
     if stage is not None:
-        try: return stage3d.render_scene3d(stage, scene, d, aud, words, out, i, hero)
+        try: return stage3d.render_scene3d(stage, scene, d, aud, words, out, i, hero, debug, tail)
         except Exception as e:
             print("3D render failed, using the painted backdrop instead:", repr(e)[:200])
             if img is None: img = OUT / "fallback_bg.jpg"; anim.make_fallback_bg(img, i)
     anim.render_scene(img, scene, d, aud, words, out, i, hero)
 
 def make_hero(story, seed):
-    """The story's main topic, drawn far more detailed than the simple characters: procedural dynamite, or an AI picture cut out of its white background."""
-    desc = story.get("hero_object") or ""
-    if not desc: return None
-    if story.get("hero_kind") == "dynamite" or "dynamite" in desc.lower(): return anim.make_dynamite()
-    try:
-        raw = OUT / "hero_raw.jpg"
-        get_image(f"{desc}. Single object, centered, highly detailed stylized 3D render, soft studio lighting, isolated on a plain pure white background, no shadow, no text, no people.", raw, seed, size=(1024, 1024))
-        h = anim.cutout_white(raw)
-        if h is None: print("hero cutout failed; continuing without the hero picture")
-        return h
+    """The SUBJECT of the video, drawn by code in far more detail than the characters. Never depends on an image service, so it is never missing."""
+    desc = story.get("hero_object") or ""; kind = story.get("hero_kind") or ""
+    if not (desc or kind or story.get("subject_name")): return None
+    return heroes.make_hero(heroes.guess_kind(kind, desc + " " + (story.get("subject_name") or "") + " " + story.get("title", "")))
+
+async def tts_full(lines, path, voice=FALLBACK_VOICE, rate="+8%"):
+    """ONE continuous take of the whole narration (natural flow), with word timings for every line."""
+    text = " ".join(lines)
+    try: return await _speak(text, path, voice, rate)
     except Exception as e:
-        print("hero image failed:", e); return None
+        print(f"voice {voice} failed ({e}); using {FALLBACK_VOICE}"); return await _speak(text, path, FALLBACK_VOICE, rate)
+
+def split_script(words, lines):
+    """Cuts the single voice take into one window per scene using the word timings. None if the words cannot be matched (then each line is spoken on its own)."""
+    tok = [len(l.split()) for l in lines]; total = sum(tok); M = len(words)
+    if M == 0 or abs(M - total) > max(3, total * 0.15): return None
+    cum = 0; starts = []
+    for k in tok: starts.append(min(M - 1, round(cum * M / total))); cum += k
+    end = words[-1][1] + 0.35; segs = []
+    for i, si in enumerate(starts):
+        nxt = starts[i + 1] if i + 1 < len(starts) else M
+        t0 = 0.0 if i == 0 else max(0.0, words[si][0] - 0.07); t1 = end if i == len(starts) - 1 else max(t0 + 0.5, words[starts[i + 1]][0] - 0.07)
+        segs.append((t0, t1, [(a - t0, b - t0, w) for a, b, w in words[si:nxt]]))
+    return segs
 
 def sound_events(story, durs):
     """Small sound effects: a boom on the hook, a whoosh on every cut, and hits on big moments."""
@@ -715,60 +758,64 @@ def make(st):
     except Exception as e: print("rule update skipped:", e)
     experiment = len(judged(st)) < 5 or random.random() < 0.25
     fmt = pick_format(st, experiment); notes = (learning_notes(st) + "\n" + research_notes).strip()
-    plan = clean_plan(plan_story(used, notes, experiment, fmt), fmt)                        # 1. plan the whole story
-    story = autofix(merge_plan(clean_story(write_story(plan, notes)), plan))                 # 2. write it, 3. enforce the rules in code
-    issues = validate_story(story)
-    if issues:                                                                               # 4. self-check; the writer fixes what is wrong
-        print("story issues, repairing:", issues)
-        try: story = autofix(merge_plan(clean_story(repair_story(story, issues)), plan)); issues = validate_story(story)
-        except Exception as e: print("repair skipped:", e)
-        if issues: print("remaining story issues:", issues)
-    try: story = enforce_metadata(story, polish_metadata(story, notes))                      # 5. title / thumbnail text / description review
+    story, crew_log = crew.run_crew(fmt, notes, used, experiment)                        # WRITER -> DESIGNER -> QA -> BOSS, in rounds
+    try: story = enforce_metadata(story, polish_metadata(story, notes))
     except Exception as e: print("metadata polish skipped:", e); story = enforce_metadata(story)
     chars = {c["id"]: c for c in story["characters"] if c.get("id")}
-    seed = random.randint(1, 10**6)  # one seed per video keeps the painted look consistent
-    voice = pick_voice(st); n_sc = len(story["scenes"]); hero = make_hero(story, seed)
-    state, clips, durs, bgs, bg_paths = {}, [], [], {}, []
-    use3d = (os.getenv("STAGE_MODE") or "3d").lower() != "2d"
-    stage = None
-    if use3d:                                                                 # ONE consistent 3D set for the whole video; the camera moves through it
-        try:
-            stage = stage3d.Stage(story.get("location", "room"), story.get("palette", "day"), seed)
-            sg = list(story.get("plan_signs") or []) + [x for sc in story["scenes"] for x in sc.get("signs", [])]
-            stage.add_texts(list({str(x.get("text")).upper(): x for x in sg if isinstance(x, dict)}.values()))
-            backdrop = OUT / "backdrop.jpg"; stage3d.render_backdrop(stage, backdrop)
-        except Exception as e: print("3D stage failed, using painted backgrounds:", repr(e)[:200]); stage = None
+    seed = random.randint(1, 10**6); voice = pick_voice(st); n_sc = len(story["scenes"]); hero = make_hero(story, seed)
+    stages = []
+    for k, pl in enumerate(story.get("places") or [{}]):                                   # up to 3 consistent 3D places
+        s_ = stage3d.Stage(pl.get("location", "room"), pl.get("palette", "day"), seed + k); s_.add_texts(pl.get("signs") or []); stages.append(s_)
+    backdrop = OUT / "backdrop.jpg"; stage3d.render_backdrop(stages[0], backdrop)
+    lines = [sc["narration"] for sc in story["scenes"]]; full = OUT / "voice_full.mp3"; segs = None
+    try: segs = split_script(asyncio.run(tts_full(lines, full, voice, "+8%")), lines)       # one natural voice take, cut per scene
+    except Exception as e: print("continuous voice failed, speaking line by line:", e)
+    state, clips, durs, dbg = {}, [], [], []
     for i, sc in enumerate(story["scenes"]):
-        aud, clip = OUT / f"s{i}.mp3", OUT / f"s{i}.mp4"; img = None
-        if stage is not None: img = backdrop
-        else:
-            key_ = " ".join((sc.get("bg_prompt") or story.get("setting") or "a town").lower().split())
-            if key_ in bgs: img = bgs[key_]
-            elif len(bgs) >= env_int("MAX_BACKGROUNDS", 4): img = list(bgs.values())[i % len(bgs)]
-            else:
-                img = OUT / f"bg{len(bgs)}.jpg"; scene_background(f"{sc.get('bg_prompt') or story.get('setting', '')}. Setting: {story.get('setting', '')}. {STYLE}", img, seed); bgs[key_] = img
-        bg_paths.append(img)
-        rate = "+12%" if i == 0 else ("-4%" if i == n_sc - 1 else "+5%")   # punchy hook, slower final line
-        words = asyncio.run(tts_words(sc["narration"], aud, voice, rate))
-        sc["items"] = anim.resolve(sc, chars, state)
-        make_clip(img, aud, words, sc["narration"], clip, i, sc, hero, stage); clips.append(clip); durs.append(duration(clip))
+        aud, clip = OUT / f"s{i}.m4a", OUT / f"s{i}.mp4"
+        if segs:
+            t0, t1, words = segs[i]; run(["ffmpeg", "-y", "-ss", f"{t0:.3f}", "-t", f"{t1 - t0:.3f}", "-i", str(full), "-c:a", "aac", "-b:a", "160k", str(aud)])
+        else: words = asyncio.run(tts_words(sc["narration"], aud, voice, "+8%"))
+        sc["items"] = anim.resolve(sc, chars, state); stage = stages[min(max(int(sc.get("place", 0)), 0), len(stages) - 1)]
+        make_clip(backdrop, aud, words, sc["narration"], clip, i, sc, hero, stage, dbg, 0.0 if segs else 0.3); clips.append(clip); durs.append(duration(clip))
     lst = OUT / "list.txt"; lst.write_text("".join(f"file '{c.resolve()}'\n" for c in clips))
     joined = OUT / "joined.mp4"; run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(joined)])
     final = add_sound(joined, OUT / "final.mp4", story["style"].get("mood", "other"), sound_events(story, durs), seed)
     thumb = OUT / "thumb.jpg"
     try:
         k = best_thumb_scene(story["scenes"])
-        anim.render_thumb(bg_paths[k], story["scenes"][k].get("items", []), story["thumb_text"], thumb, hero)
+        anim.render_thumb(backdrop, story["scenes"][k].get("items", []), story["thumb_text"], thumb, hero)
     except Exception as e:
         print("designed thumbnail failed, using a plain frame:", e)
         try: run(["ffmpeg", "-y", "-ss", "1.2", "-i", str(clips[0]), "-frames:v", "1", "-q:v", "2", str(thumb)])
         except Exception: thumb = None
-    vid, privacy = upload(final, story, thumb) if os.getenv("YT_REFRESH_TOKEN") else (None, "not uploaded")
+    mode = (os.getenv("BOSS_MODE") or "on").lower()                                        # on = boss decides | manual = always hold for me | off = no gate
+    gate = crew.final_gate(story, final, durs, dbg, crew_log, OUT) if mode != "off" else {"approved": True, "reasons": [], "warnings": [], "metrics": {}}
+    held = mode == "manual" or not gate["approved"]
+    if held:
+        try:
+            prev = OUT / "preview.mp4"; run(["ffmpeg", "-y", "-i", str(final), "-vf", "scale=540:-2", "-c:v", "libx264", "-crf", "27", "-preset", "veryfast", "-c:a", "aac", "-b:a", "96k", str(prev)])
+            send_video(prev, f"{story['title']}\n" + "\n".join("• " + r for r in gate["reasons"]))
+        except Exception as e: print("preview not sent:", e)
+        vid, privacy = None, "held back"
+    else: vid, privacy = upload(final, story, thumb) if os.getenv("YT_REFRESH_TOKEN") else (None, "not uploaded")
     used.append(story["title"]); USED.write_text(json.dumps(used))
     return {"title": story["title"], "url": f"https://youtube.com/shorts/{vid}" if vid else "", "privacy": privacy,
             "date": datetime.date.today().isoformat(), "ts": datetime.datetime.utcnow().isoformat(), "id": vid, "voice": voice,
-            "style": story["style"], "hook": story["scenes"][0]["narration"][:100], "scenes": n_sc, "thumb": story["thumb_text"],
-            "bg_fallbacks": IMG_STATS["fallback"], "img_errors": ", ".join(IMG_STATS["errors"])[:120], "experiment": experiment, "desc1": story["description"][:120], "hero": (story.get("hero_object") or "")[:60], "issues": len(issues)}
+            "style": story["style"], "hook": story["scenes"][0]["narration"][:100], "scenes": n_sc, "thumb": story["thumb_text"], "bg_fallbacks": 0, "img_errors": "",
+            "experiment": experiment, "desc1": story["description"][:120], "hero": (story.get("subject_name") or story.get("hero_object") or "")[:60],
+            "held": held, "gate": gate, "crew": {"rounds": crew_log["history"], "score": crew_log["best_score"], "approved": crew_log["approved"]}}
+
+def done_message(v):
+    c = v.get("crew") or {}; path = " → ".join(str(r["score"]) for r in c.get("rounds", [])); g = v.get("gate") or {}
+    boss = f"👔 Boss: {'approved the script' if c.get('approved') else 'took the best draft'} (crew score {c.get('score')}, rounds {path or '-'})"
+    warn = ("\n⚠️ " + "; ".join(g.get("warnings", []))) if g.get("warnings") else ""
+    if v.get("held"):
+        why = "\n".join("• " + r for r in g.get("reasons", [])) or "• manual review mode"
+        return f"🛑 The boss held this video back (NOT uploaded): {v['title']}\n{why}{warn}\n{boss}\nI sent you a preview above.\n\n{quota_line()}"
+    return (f"✅ Video done: {v['title']}\n{v['url']}\nPrivacy: {v['privacy']}\n{boss}{warn}\n🖼 Thumbnail: {v.get('thumb')}\n📝 {v.get('desc1')}\n"
+            f"🎭 Format: {v['style'].get('format')} | Subject: {v.get('hero') or 'none'}\n🎙 Voice: {v.get('voice', '?').replace('Neural', '')}\n"
+            f"🧠 {'Experiment' if v.get('experiment') else 'Playing to strengths'}: {v['style']['category']} / {v['style']['hook']} / {v['style']['ending']} / {v['style']['mood']}\n\n{quota_line()}")
 
 def checkup(st):
     from googleapiclient.discovery import build
@@ -801,7 +848,7 @@ def main():
             msg = insights_text(st); notify(msg + "\n\n" + quota_line())
         else:
             v = make(st); st["videos"].append(v); st["last_voice"] = v.get("voice"); msg = f"{v['title']} ({v['privacy']})"
-            notify(f"✅ Video done: {v['title']}\n{v['url']}\nPrivacy: {v['privacy']}\n🖼 Thumbnail: {v.get('thumb')}\n📝 {v.get('desc1')}\n🎭 Format: {v['style'].get('format')} | Hero: {v.get('hero') or 'none'}\n🎙 Voice: {v.get('voice', '?').replace('Neural', '')}\n{'⚠️ Image service was busy: ' + str(v['bg_fallbacks']) + ' background(s) were drawn locally. (' + str(v.get('img_errors')) + ')' + chr(10) if v.get('bg_fallbacks') else ''}🧠 {'Experiment' if v.get('experiment') else 'Playing to strengths'}: {v['style']['category']} / {v['style']['hook']} / {v['style']['ending']} / {v['style']['mood']}\n\n{quota_line()}")
+            notify(done_message(v))
         st["runs"].append({"mode": mode, "ok": True, "time": now, "msg": msg})
     except Exception as e:
         tb = traceback.extract_tb(e.__traceback__)[-1]
@@ -811,5 +858,7 @@ def main():
         notify(f"❌ {mode} failed: {detail}")
     st["runs"] = st["runs"][-50:]; st["updated"] = now; st["quota"] = dict(QUOTA)
     STATUS.write_text(json.dumps(st, indent=1))
+
+crew.E = sys.modules[__name__]
 
 if __name__ == "__main__": main()
