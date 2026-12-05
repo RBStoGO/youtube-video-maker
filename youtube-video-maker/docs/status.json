@@ -191,6 +191,12 @@
    "ok": true,
    "time": "2026-12-05 04:08 UTC",
    "msg": "What If Your Phone Camera Erased Mistakes? (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-05 21:38 UTC",
+   "msg": "This Camera Swaps Your Age With Every Snap (private)"
   }
  ],
  "videos": [
@@ -912,17 +918,174 @@
     ],
     "score": 8.2,
     "approved": true
+   },
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "This Camera Swaps Your Age With Every Snap",
+   "url": "https://youtube.com/shorts/67EG0FKcPUE",
+   "privacy": "private",
+   "date": "2026-12-05",
+   "ts": "2026-12-05T21:47:27.124209",
+   "id": "67EG0FKcPUE",
+   "voice": "en-GB-SoniaNeural",
+   "style": {
+    "category": "rules or laws",
+    "hook": "countdown or rule",
+    "ending": "cliffhanger",
+    "mood": "funny",
+    "format": "in this village"
+   },
+   "hook": "In this village, one camera steals your age.",
+   "scenes": 16,
+   "thumb": "TIME GLITCH FLASH",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": true,
+   "desc1": "In this village, a mysterious camera steals your age every time the shutter clicks. When Leo tries to reach the giant tr",
+   "hero": "camera",
+   "held": false,
+   "gate": {
+    "approved": true,
+    "reasons": [],
+    "warnings": [],
+    "vision": [
+     {
+      "match": 8,
+      "subject_visible": true,
+      "problems": []
+     },
+     {
+      "match": 5,
+      "subject_visible": true,
+      "problems": [
+       "No blue flash visual effect shown across the square"
+      ]
+     },
+     {
+      "match": 2,
+      "subject_visible": true,
+      "problems": [
+       "Character is standing rather than crawling",
+       "No red security tape visible"
+      ]
+     },
+     {
+      "match": 3,
+      "subject_visible": true,
+      "problems": [
+       "No purple pulse visual effect shown",
+       "No shaking pavement visual"
+      ]
+     },
+     {
+      "match": 2,
+      "subject_visible": true,
+      "problems": [
+       "Character does not have a long beard"
+      ]
+     },
+     {
+      "match": 5,
+      "subject_visible": true,
+      "problems": [
+       "No sparks visible from the camera"
+      ]
+     }
+    ],
+    "metrics": {
+     "length_s": 47.8,
+     "freeze_s": 0,
+     "loudness": -16.0,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 8.2,
+      "decision": "revise",
+      "reason": "Despite passing the minimum score threshold, the draft contains specific logical contradictions in scene actions and visual spoilers at the ending that must be fixed before rendering.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 43,
+       "subject_visible": 1.0,
+       "cameras": 12,
+       "impacts": 4
+      }
+     },
+     {
+      "round": 2,
+      "score": 8.6,
+      "decision": "approve",
+      "reason": "The production quality improved from 8.2 to 8.6 with zero blockers and all core scores well above the threshold of 7.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 42,
+       "subject_visible": 1.0,
+       "cameras": 12,
+       "impacts": 3
+      }
+     }
+    ],
+    "score": 8.6,
+    "approved": true
    }
   }
  ],
- "updated": "2026-12-05 04:08 UTC",
+ "updated": "2026-12-05 21:38 UTC",
  "quota": {
-  "date": "2026-12-04",
-  "used": 7310
+  "date": "2026-12-05",
+  "used": 1802
  },
- "last_voice": "en-US-ChristopherNeural",
+ "last_voice": "en-GB-SoniaNeural",
  "learn": {
   "market": [
+   {
+    "t": "Help! The keys are chasing me... O algo! The 2011 Jupiter incident in classic 19",
+    "v": 1448835,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "Seth Gambhirmal ki ulti ginti shuru! \ud83d\ude02 #robloxshorts",
+    "v": 421853,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "In This Town... Roblox story #roblox #animation #robloxstory",
+    "v": 168891,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "Claude AI can create animations in 10 different styles\ud83e\udd2f But How??",
+    "v": 70496,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "Pink Roblox OR New Roblox: Choose Your Side!\ud83e\udd2f\ud83c\udf80 #roblox",
+    "v": 69265,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "In this town you have to wear your gifts \ud83c\udf81 | Roblox story",
+    "v": 52692,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "How to make viral Roblox story video for free (FULL GUIDE)",
+    "v": 52034,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "Bacon Thought T-Rex Was Real Admin, But..? \ud83d\ude02 #roblox #stealanegg",
+    "v": 43950,
+    "q": "roblox style story animation"
+   },
    {
     "t": "Help! The keys are chasing me... O algo! The 2011 Jupiter incident in classic 19",
     "v": 1307708,
@@ -1002,62 +1165,22 @@
     "t": "How a Well Becomes a Secret Bunker \ud83e\udd2b",
     "v": 3992070,
     "q": "in this village animation"
-   },
-   {
-    "t": "Okulun 4. Kat\u0131na Asla \u00c7\u0131kma \ud83d\ude31",
-    "v": 61765,
-    "q": "never touch the button animation"
-   },
-   {
-    "t": "Never press the BLUE button \ud83d\udd35 #shorts #animation",
-    "v": 36357,
-    "q": "never touch the button animation"
-   },
-   {
-    "t": "Satisfying Stickman Physics Gameplay",
-    "v": 34448,
-    "q": "never touch the button animation"
-   },
-   {
-    "t": "NUNCA APERTE O BOT\u00c3O VERMELHO DESSA CIDADE!",
-    "v": 24623,
-    "q": "never touch the button animation"
-   },
-   {
-    "t": "NEVER Press THIS Button in a Helicopter in Chicken Gun... \ud83d\ude81\ud83d\udca5 #shorts #chickengun",
-    "v": 23058,
-    "q": "never touch the button animation"
-   },
-   {
-    "t": "Never Press This RED Button! \ud83d\ude31\ud83d\ude02 #shorts",
-    "v": 18950,
-    "q": "never touch the button animation"
-   },
-   {
-    "t": "Never Touch the Red Button \ud83d\udd34\u2615 #shorts",
-    "v": 11782,
-    "q": "never touch the button animation"
-   },
-   {
-    "t": "\ud83d\ude31 NEVER PRESS THIS MAGIC BUTTON! \ud83d\ude02",
-    "v": 9166,
-    "q": "never touch the button animation"
    }
   ],
   "rules": [
    "Focus on themes involving erasing or deletion, as titles with 'Erased' achieved the highest scores. (weak evidence)",
    "Incorporate phone or camera concepts, as they generated the highest view and like counts. (weak evidence)",
-   "Use 'What If' in titles instead of 'This' to avoid zero-view outcomes. (weak evidence)",
-   "Avoid shadow, step, hiccup, or mirror concepts due to low views and zero likes. (weak evidence)"
+   "Start titles with 'What If' instead of 'This', as 'This' titles received zero views. (weak evidence)",
+   "Avoid shadow, step, hiccup, or mirror concepts, as they yielded zero likes. (weak evidence)"
   ],
-  "rules_ts": "2026-12-04T12:17:22.728461",
+  "rules_ts": "2026-12-05T21:39:39.917108",
   "analyses": [
-   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** Establishes an instant mystery: a three-story school featuring a secret fourth-floor elevator button.  \n* **Pacing:** Rapid, high-retention editing averaging **1.5 to 2 seconds per cut**.  \n* **Visual Style:** Roblox-inspired blocky 3D animation contrasted with eerie, shadowy horror lighting.  \n* **Story Structure:** Classic urban legend archetype\u2014forbidden warning $\\rightarrow$ rule broken $\\rightarrow$ terrifying encounter $\\rightarrow$ frantic escape.  \n* **Twist/Ending:** The janitor ominously asks, *\"Was your name read?\"*, revealing th",
-   "**Hook:** A stickman attempts to press a massive blue button, immediately triggering chaotic, high-energy slapstick animation.\n\n**Pacing:** Extremely rapid, averaging 1\u20131.5 seconds per cut across 10 seconds, maintaining dynamic kinetic momentum.\n\n**Visual Style:** Minimalist 2D cartoon stick-figure animation featuring bold outlines, expressive character faces, and exaggerated squash-and-stretch physics.\n\n**Story Structure:** A concise three-act narrative: setup (targeting the button), escalation (chaos and shrinking scale), and resolution (achieving the goal).\n\n**Twist/Ending:** The stickman s",
    "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** A parrot flies through the sky carrying a bottle gourd and drops it into a woman's courtyard basket.\n* **Pacing:** Fast-paced cuts averaging 1\u20132 seconds per shot to maintain viewer engagement.\n* **Visual Style:** Vibrant, warm-toned 2D storybook-style digital animation with smooth motion graphics.\n* **Story Structure:** Linear progression: initial discovery, seed processing, soil preparation/planting, trellis building, growth/harvest, and market sale.\n* **Ending/Twist:** The couple returns home with earned money and gratefully feeds the par",
    "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** A woman opens a pot, smells spoiled food, and reacts with dismay, immediately establishing a relatable problem.  \n* **Pacing:** Fast and dynamic (~1.5 seconds per cut), alternating seamlessly between crafting and cooking scenes.  \n* **Visual Style:** Warm, Ghibli-inspired 2D animation featuring rich, vibrant rural Indian aesthetics.  \n* **Story Structure:** A classic Problem\u2013Solution\u2013Reward narrative arc (spoiled food $\\rightarrow$ crafting solution $\\rightarrow$ joyful meal).  \n* **Ending:** The husband surprises his wife by bringing home ",
    "* **Hook (First 3s):** An astronaut frantically screams for help while being pursued across an alien landscape by a bizarre swarm of anthropomorphic keys.\n* **Pacing:** Fast and comedic, averaging ~2.5 seconds per cut.\n* **Visual Style:** Classic 1950s hand-drawn cel animation with a retro sci-fi space aesthetic.\n* **Story Structure:** High-stakes chase $\\rightarrow$ slapstick trip into a crater $\\rightarrow$ overwhelmed defeat.\n* **Twist/Ending:** He falls into a hole, gets instantly buried by the key horde, followed by a smug, winking key iris-out.\n* **Why It Holds Attention:** Absurd, surre",
-   "* **Hook (0\u20133s):** Establishes an 18th-birthday ritual where an igniting lightsaber\u2019s color determines one's hero rank and destiny.\n* **Pacing:** Rapid and rhythmic, averaging 1\u20132 seconds per cut.\n* **Visual Style:** Blocky Roblox/Lego-style 3D animation featuring expressive lighting and glowing sabers.\n* **Story Structure:** A classic underdog arc: an outcast fails to ignite his blade, endures severe bullying, and experiences an emotional turning point.\n* **Twist/Ending:** Channelling rage rather than heroism, his lightsaber ignites dark red with glowing eyes, ending on a cliffhanger (\"Part 2"
+   "* **Hook (0\u20133s):** Establishes an 18th-birthday ritual where an igniting lightsaber\u2019s color determines one's hero rank and destiny.\n* **Pacing:** Rapid and rhythmic, averaging 1\u20132 seconds per cut.\n* **Visual Style:** Blocky Roblox/Lego-style 3D animation featuring expressive lighting and glowing sabers.\n* **Story Structure:** A classic underdog arc: an outcast fails to ignite his blade, endures severe bullying, and experiences an emotional turning point.\n* **Twist/Ending:** Channelling rage rather than heroism, his lightsaber ignites dark red with glowing eyes, ending on a cliffhanger (\"Part 2",
+   "Here is a breakdown of the video:\n\n* **Hook:** Instant high-energy absurdity\u2014a panicked astronaut screams for help as an army of golden keys chases him across space.\n* **Pacing:** Fast (~3.3 seconds per cut; 3 cuts over 10 seconds).\n* **Visual Style:** Classic 1950s retro hand-drawn cartoon animation.\n* **Story Structure:** Escalating chase $\\rightarrow$ sudden fall $\\rightarrow$ dramatic swarm $\\rightarrow$ comedic punchline.\n* **Twist/Ending:** The keys pile into the crater, completely burying the astronaut, ending with a mischievous key winking at the screen.\n* **Viewer Retention:** The sur",
+   "Here is a breakdown of the video:\n\n* **First-3-Seconds Hook:** Establishes an absurd, high-stakes premise: every laugh costs \u20b910, and the protagonist hasn\u2019t laughed in 3 years.\n* **Pacing:** Extremely rapid hyper-cutting, averaging 1 to 1.5 seconds per shot.\n* **Visual Style:** Roblox-inspired 3D blocky animation featuring dynamic chest counters, bold text overlays, and sound-effect pop-ups.\n* **Story Structure:** Problem setup $\\rightarrow$ discovering loopholes $\\rightarrow$ villain's counter-bans $\\rightarrow$ battery crash $\\rightarrow$ ironic revenge.\n* **Twist/Ending:** The hero buys all"
   ]
  }
 }
