@@ -185,6 +185,12 @@
    "ok": true,
    "time": "2026-12-04 21:44 UTC",
    "msg": "What If You Touched the Forbidden Soup Mug? (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-05 04:08 UTC",
+   "msg": "What If Your Phone Camera Erased Mistakes? (private)"
   }
  ],
  "videos": [
@@ -803,17 +809,160 @@
     ],
     "score": 8.2,
     "approved": false
+   },
+   "views": 1,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "What If Your Phone Camera Erased Mistakes?",
+   "url": "https://youtube.com/shorts/omT0A9fXqk0",
+   "privacy": "private",
+   "date": "2026-12-05",
+   "ts": "2026-12-05T04:13:56.878633",
+   "id": "omT0A9fXqk0",
+   "voice": "en-US-ChristopherNeural",
+   "style": {
+    "category": "technology",
+    "hook": "bold claim",
+    "ending": "twist",
+    "mood": "creepy",
+    "format": "in this world"
+   },
+   "hook": "In this world, your phone camera erases mistakes.",
+   "scenes": 16,
+   "thumb": "NEVER HIT DELETE",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": false,
+   "desc1": "In this world, a phone camera can erase any mistake instantly. Leo uses his device to fix broken objects around the vill",
+   "hero": "phone camera",
+   "held": false,
+   "gate": {
+    "approved": true,
+    "reasons": [],
+    "warnings": [],
+    "vision": [
+     {
+      "match": 6,
+      "subject_visible": true,
+      "problems": [
+       "Narration mentions phone camera erasing mistakes, but the object in the background looks more like a washing machine or battery than a phone camera."
+      ]
+     },
+     {
+      "match": 5,
+      "subject_visible": true,
+      "problems": [
+       "Narration mentions digital dust and blue screen, but there are no visible sparkles or prominent blue screen elements."
+      ]
+     },
+     {
+      "match": 7,
+      "subject_visible": true,
+      "problems": [
+       "Character is holding a traditional compact camera instead of a phone camera."
+      ]
+     },
+     {
+      "match": 6,
+      "subject_visible": true,
+      "problems": [
+       "Narration says 'glass turns smooth and clear instantly', but the scene just shows a second character appearing."
+      ]
+     },
+     {
+      "match": 5,
+      "subject_visible": true,
+      "problems": [
+       "Character is facing away from the camera, making facial expression invisible."
+      ]
+     },
+     {
+      "match": 8,
+      "subject_visible": true,
+      "problems": [
+       "A different character appears in the room with the washing machine/camera object."
+      ]
+     }
+    ],
+    "metrics": {
+     "length_s": 49.6,
+     "freeze_s": 0,
+     "loudness": -16.6,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 8.2,
+      "decision": "approve",
+      "reason": "The draft meets all production thresholds with no automatic blockers and all core scores at 7 or above.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 43,
+       "subject_visible": 1.0,
+       "cameras": 11,
+       "impacts": 5
+      }
+     }
+    ],
+    "score": 8.2,
+    "approved": true
    }
   }
  ],
- "updated": "2026-12-04 21:44 UTC",
+ "updated": "2026-12-05 04:08 UTC",
  "quota": {
   "date": "2026-12-04",
-  "used": 5508
+  "used": 7310
  },
- "last_voice": "en-US-AndrewNeural",
+ "last_voice": "en-US-ChristopherNeural",
  "learn": {
   "market": [
+   {
+    "t": "Help! The keys are chasing me... O algo! The 2011 Jupiter incident in classic 19",
+    "v": 1307708,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "Et si STARWARS \u00e9tait dans ROBLOX ?  #roblox #robloxshorts",
+    "v": 642088,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "Seth Gambhirmal ki ulti ginti shuru! \ud83d\ude02 #robloxshorts",
+    "v": 417740,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "In This Town... Roblox story #roblox #animation #robloxstory",
+    "v": 162637,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "Ranking The Best JJK Edits | Pt.140\ud83d\udd25",
+    "v": 108513,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "Claude AI can create animations in 10 different styles\ud83e\udd2f But How??",
+    "v": 67264,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "In this town you have to wear your gifts \ud83c\udf81 | Roblox story",
+    "v": 52137,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "How to make Roblox story videos (\"i just type them\")",
+    "v": 50359,
+    "q": "roblox style story animation"
+   },
    {
     "t": "Growing Giant Bottle Gourds From Seed to Harvest \ud83c\udf31\ud83e\udd52 Satisfying Village Farming #",
     "v": 13804659,
@@ -893,46 +1042,6 @@
     "t": "\ud83d\ude31 NEVER PRESS THIS MAGIC BUTTON! \ud83d\ude02",
     "v": 9166,
     "q": "never touch the button animation"
-   },
-   {
-    "t": "POV: You found the man who will do everything for you \ud83c\udf19 #animatedshort",
-    "v": 5064565,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "My First Period in 6th Grade \ud83e\udd7a\ud83d\udc94 The Fear, The Stain & Mom's Love \u2764\ufe0f #shorts",
-    "v": 1999211,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "In This Town, Saying Your Name Makes You Dance \ud83d\udc83 #roblox",
-    "v": 277546,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "HUSS HUSS HUSS vs SCUBAAA \ud83e\udd23\ud83d\ude2d!!",
-    "v": 237001,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "In This World, Men Get Pregnant (Part 2) \ud83d\udc80",
-    "v": 225714,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "The Thief Who Fed His Victim! \ud83e\udd7a\u2764\ufe0f #shorts #funny",
-    "v": 185247,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "Her Fake Pregnancy Was Exposed! \ud83d\ude31#shorts#shortsfeed",
-    "v": 181683,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "O Duende que Aterrorizou a Escola! \ud83c\udf40\ud83d\ude31#shorts #stpatricksday #leprechaun",
-    "v": 103888,
-    "q": "animated storytime funny shorts"
    }
   ],
   "rules": [
@@ -943,12 +1052,12 @@
   ],
   "rules_ts": "2026-12-04T12:17:22.728461",
   "analyses": [
-   "Here is a concise breakdown of the video:\n\n* **Hook (0\u20133s):** The caption *\"She asked for the moon. He brought it.\"* instantly sparks curiosity about how the prince will accomplish the impossible.  \n* **Pacing:** Fast and rhythmic, averaging **3 seconds per cut**, keeping the comedic momentum high.  \n* **Visual Style:** Classic 2D Disney-inspired hand-drawn animation with vibrant fairytale colors.  \n* **Story Structure:** A montage of comedic vignettes showing the prince going to hilarious extremes to fulfill every request (moon balloon, camera, painted roses, puddle bridge, rain cloud).  \n* *",
-   "* **First 3-Seconds Hook:** A girl wakes up startled, discovering a period stain on her bedsheet, creating immediate suspense and empathy.\n* **Pacing:** Gentle narrative rhythm averaging **~2.8 seconds per cut**, allowing emotional beats to land naturally.\n* **Visual Style:** Warm, Studio Ghibli-inspired 2D anime aesthetic featuring soft lighting and expressive animations.\n* **Story Structure:** Linear emotional arc\u2014fear of her first period, school anxiety, support from friends and teacher, and safe home arrival.\n* **Ending:** Her mother silently understands, preparing warm tea and tucking her",
    "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** Establishes an instant mystery: a three-story school featuring a secret fourth-floor elevator button.  \n* **Pacing:** Rapid, high-retention editing averaging **1.5 to 2 seconds per cut**.  \n* **Visual Style:** Roblox-inspired blocky 3D animation contrasted with eerie, shadowy horror lighting.  \n* **Story Structure:** Classic urban legend archetype\u2014forbidden warning $\\rightarrow$ rule broken $\\rightarrow$ terrifying encounter $\\rightarrow$ frantic escape.  \n* **Twist/Ending:** The janitor ominously asks, *\"Was your name read?\"*, revealing th",
    "**Hook:** A stickman attempts to press a massive blue button, immediately triggering chaotic, high-energy slapstick animation.\n\n**Pacing:** Extremely rapid, averaging 1\u20131.5 seconds per cut across 10 seconds, maintaining dynamic kinetic momentum.\n\n**Visual Style:** Minimalist 2D cartoon stick-figure animation featuring bold outlines, expressive character faces, and exaggerated squash-and-stretch physics.\n\n**Story Structure:** A concise three-act narrative: setup (targeting the button), escalation (chaos and shrinking scale), and resolution (achieving the goal).\n\n**Twist/Ending:** The stickman s",
    "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** A parrot flies through the sky carrying a bottle gourd and drops it into a woman's courtyard basket.\n* **Pacing:** Fast-paced cuts averaging 1\u20132 seconds per shot to maintain viewer engagement.\n* **Visual Style:** Vibrant, warm-toned 2D storybook-style digital animation with smooth motion graphics.\n* **Story Structure:** Linear progression: initial discovery, seed processing, soil preparation/planting, trellis building, growth/harvest, and market sale.\n* **Ending/Twist:** The couple returns home with earned money and gratefully feeds the par",
-   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** A woman opens a pot, smells spoiled food, and reacts with dismay, immediately establishing a relatable problem.  \n* **Pacing:** Fast and dynamic (~1.5 seconds per cut), alternating seamlessly between crafting and cooking scenes.  \n* **Visual Style:** Warm, Ghibli-inspired 2D animation featuring rich, vibrant rural Indian aesthetics.  \n* **Story Structure:** A classic Problem\u2013Solution\u2013Reward narrative arc (spoiled food $\\rightarrow$ crafting solution $\\rightarrow$ joyful meal).  \n* **Ending:** The husband surprises his wife by bringing home "
+   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** A woman opens a pot, smells spoiled food, and reacts with dismay, immediately establishing a relatable problem.  \n* **Pacing:** Fast and dynamic (~1.5 seconds per cut), alternating seamlessly between crafting and cooking scenes.  \n* **Visual Style:** Warm, Ghibli-inspired 2D animation featuring rich, vibrant rural Indian aesthetics.  \n* **Story Structure:** A classic Problem\u2013Solution\u2013Reward narrative arc (spoiled food $\\rightarrow$ crafting solution $\\rightarrow$ joyful meal).  \n* **Ending:** The husband surprises his wife by bringing home ",
+   "* **Hook (First 3s):** An astronaut frantically screams for help while being pursued across an alien landscape by a bizarre swarm of anthropomorphic keys.\n* **Pacing:** Fast and comedic, averaging ~2.5 seconds per cut.\n* **Visual Style:** Classic 1950s hand-drawn cel animation with a retro sci-fi space aesthetic.\n* **Story Structure:** High-stakes chase $\\rightarrow$ slapstick trip into a crater $\\rightarrow$ overwhelmed defeat.\n* **Twist/Ending:** He falls into a hole, gets instantly buried by the key horde, followed by a smug, winking key iris-out.\n* **Why It Holds Attention:** Absurd, surre",
+   "* **Hook (0\u20133s):** Establishes an 18th-birthday ritual where an igniting lightsaber\u2019s color determines one's hero rank and destiny.\n* **Pacing:** Rapid and rhythmic, averaging 1\u20132 seconds per cut.\n* **Visual Style:** Blocky Roblox/Lego-style 3D animation featuring expressive lighting and glowing sabers.\n* **Story Structure:** A classic underdog arc: an outcast fails to ignite his blade, endures severe bullying, and experiences an emotional turning point.\n* **Twist/Ending:** Channelling rage rather than heroism, his lightsaber ignites dark red with glowing eyes, ending on a cliffhanger (\"Part 2"
   ]
  }
 }
