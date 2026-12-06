@@ -203,6 +203,12 @@
    "ok": true,
    "time": "2026-12-06 03:44 UTC",
    "msg": "What If Your Golden Camera Erased Reality? (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-06 21:34 UTC",
+   "msg": "What If Your Camera Erased People? (private)"
   }
  ],
  "videos": [
@@ -1158,17 +1164,189 @@
     ],
     "score": 8.2,
     "approved": true
+   },
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "What If Your Camera Erased People?",
+   "url": "https://youtube.com/shorts/eTjsBylXn_E",
+   "privacy": "private",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T21:48:54.463389",
+   "id": "eTjsBylXn_E",
+   "voice": "en-US-JennyNeural",
+   "style": {
+    "category": "technology",
+    "hook": "question",
+    "ending": "twist",
+    "mood": "creepy",
+    "format": "what if"
+   },
+   "hook": "What if your pocket camera erased everyone you photographed?",
+   "scenes": 16,
+   "thumb": "WHERE DID THEY GO?!",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": false,
+   "desc1": "What if a single photo from a strange pocket camera could erase someone forever? When Leo snaps a picture outside a bake",
+   "hero": "camera",
+   "held": false,
+   "gate": {
+    "approved": true,
+    "reasons": [],
+    "warnings": [],
+    "vision": [
+     {
+      "match": 8,
+      "subject_visible": true,
+      "problems": []
+     },
+     {
+      "match": 6,
+      "subject_visible": true,
+      "problems": [
+       "Character is holding up the camera instead of dropping his hands"
+      ]
+     },
+     {
+      "match": 1,
+      "subject_visible": true,
+      "problems": [
+       "Frame is identical to Frame 1",
+       "No dog or ash is visible in the scene"
+      ]
+     },
+     {
+      "match": 6,
+      "subject_visible": true,
+      "problems": [
+       "Does not show a close-up or clear action of a trembling finger clicking the shutter button"
+      ]
+     },
+     {
+      "match": 3,
+      "subject_visible": true,
+      "problems": [
+       "Reuses the main character instead of depicting a new stranger",
+       "Character has a neutral expression rather than looking terrified"
+      ]
+     },
+     {
+      "match": 2,
+      "subject_visible": true,
+      "problems": [
+       "Frame is identical to Frame 1 and Frame 3",
+       "Does not illustrate taking a photo or disappearing"
+      ]
+     }
+    ],
+    "metrics": {
+     "length_s": 57.0,
+     "freeze_s": 1.2,
+     "loudness": -16.4,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 8.4,
+      "decision": "revise",
+      "reason": "Despite a passing score, there are critical subject-visibility failures and visual mismatches in scenes 4, 10, and 13 that violate our strict on-screen standards.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 54,
+       "subject_visible": 0.69,
+       "cameras": 12,
+       "impacts": 3
+      }
+     },
+     {
+      "round": 2,
+      "score": 8.2,
+      "decision": "revise",
+      "reason": "The score dropped slightly and visual alignment issues remain in scenes 3, 11, and 15 that must be corrected before upload.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 54,
+       "subject_visible": 0.88,
+       "cameras": 12,
+       "impacts": 4
+      }
+     },
+     {
+      "round": 3,
+      "score": 9.0,
+      "decision": "revise",
+      "reason": "Although the overall score improved to 9.0, visual mismatches in key scenes break story logic and must be fixed before rendering.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 54,
+       "subject_visible": 0.88,
+       "cameras": 12,
+       "impacts": 4
+      }
+     }
+    ],
+    "score": 9.0,
+    "approved": false
    }
   }
  ],
- "updated": "2026-12-06 03:44 UTC",
+ "updated": "2026-12-06 21:34 UTC",
  "quota": {
-  "date": "2026-12-05",
-  "used": 3604
+  "date": "2026-12-06",
+  "used": 1802
  },
- "last_voice": "en-AU-WilliamNeural",
+ "last_voice": "en-US-JennyNeural",
  "learn": {
   "market": [
+   {
+    "t": "Pop A Wheelie \ud83d\ude2c",
+    "v": 17147892,
+    "q": "what if animation story"
+   },
+   {
+    "t": "Half Court Legend \ud83e\udd29",
+    "v": 9736512,
+    "q": "what if animation story"
+   },
+   {
+    "t": "Kumbhkarn Men Are Brave \ud83e\udd7a\ud83d\udd25 | Khumbkarn Story \u26a1 #kumbhkarn #ytshorts #hanuman",
+    "v": 2337207,
+    "q": "what if animation story"
+   },
+   {
+    "t": "Everytime You CRACK, You Get TALLER  #animation #animatry #3danimation #funny #c",
+    "v": 2201834,
+    "q": "what if animation story"
+   },
+   {
+    "t": "Cinderella is the REAL Evil Stepsister! #steps #fairytale #fairygodmother #disne",
+    "v": 1388549,
+    "q": "what if animation story"
+   },
+   {
+    "t": "The most painful game of Hikaru's life \ud83d\ude2d #chess #hikarunakamura #chessshorts #pa",
+    "v": 1271507,
+    "q": "what if animation story"
+   },
+   {
+    "t": "What If You Were Born in Bangladesh? \ud83c\udde7\ud83c\udde9 |#shorts #bangladesh #viral #animation",
+    "v": 902794,
+    "q": "what if animation story"
+   },
+   {
+    "t": "On Jupiter everyone is a kies key! #roblox #animation",
+    "v": 622819,
+    "q": "what if animation story"
+   },
    {
     "t": "HUSS HUSS HUSS Meme - ROBLOX in this town meme 360\u00b0 Video | VR / 8K | (roblox fu",
     "v": 760187,
@@ -1248,62 +1426,22 @@
     "t": "Bacon Thought T-Rex Was Real Admin, But..? \ud83d\ude02 #roblox #stealanegg",
     "v": 43950,
     "q": "roblox style story animation"
-   },
-   {
-    "t": "Help! The keys are chasing me... O algo! The 2011 Jupiter incident in classic 19",
-    "v": 1307708,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "Et si STARWARS \u00e9tait dans ROBLOX ?  #roblox #robloxshorts",
-    "v": 642088,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "Seth Gambhirmal ki ulti ginti shuru! \ud83d\ude02 #robloxshorts",
-    "v": 417740,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "In This Town... Roblox story #roblox #animation #robloxstory",
-    "v": 162637,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "Ranking The Best JJK Edits | Pt.140\ud83d\udd25",
-    "v": 108513,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "Claude AI can create animations in 10 different styles\ud83e\udd2f But How??",
-    "v": 67264,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "In this town you have to wear your gifts \ud83c\udf81 | Roblox story",
-    "v": 52137,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "How to make Roblox story videos (\"i just type them\")",
-    "v": 50359,
-    "q": "roblox style story animation"
    }
   ],
   "rules": [
-   "Focus on themes involving erasing or deletion, as titles with 'Erased' achieved the highest scores. (weak evidence)",
-   "Incorporate phone or camera concepts, as they generated the highest view and like counts. (weak evidence)",
-   "Start titles with 'What If' instead of 'This', as 'This' titles received zero views. (weak evidence)",
+   "Focus on phone or camera concepts, as they generated the highest view and like counts. (weak evidence)",
+   "Incorporate erasing or deletion themes, as titles containing 'Erased' achieved the highest scores. (weak evidence)",
+   "Start titles with 'What If' rather than 'This', because 'This' titles received zero views. (weak evidence)",
    "Avoid shadow, step, hiccup, or mirror concepts, as they yielded zero likes. (weak evidence)"
   ],
-  "rules_ts": "2026-12-05T21:39:39.917108",
+  "rules_ts": "2026-12-06T21:39:36.049635",
   "analyses": [
-   "* **Hook (First 3s):** An astronaut frantically screams for help while being pursued across an alien landscape by a bizarre swarm of anthropomorphic keys.\n* **Pacing:** Fast and comedic, averaging ~2.5 seconds per cut.\n* **Visual Style:** Classic 1950s hand-drawn cel animation with a retro sci-fi space aesthetic.\n* **Story Structure:** High-stakes chase $\\rightarrow$ slapstick trip into a crater $\\rightarrow$ overwhelmed defeat.\n* **Twist/Ending:** He falls into a hole, gets instantly buried by the key horde, followed by a smug, winking key iris-out.\n* **Why It Holds Attention:** Absurd, surre",
    "* **Hook (0\u20133s):** Establishes an 18th-birthday ritual where an igniting lightsaber\u2019s color determines one's hero rank and destiny.\n* **Pacing:** Rapid and rhythmic, averaging 1\u20132 seconds per cut.\n* **Visual Style:** Blocky Roblox/Lego-style 3D animation featuring expressive lighting and glowing sabers.\n* **Story Structure:** A classic underdog arc: an outcast fails to ignite his blade, endures severe bullying, and experiences an emotional turning point.\n* **Twist/Ending:** Channelling rage rather than heroism, his lightsaber ignites dark red with glowing eyes, ending on a cliffhanger (\"Part 2",
    "Here is a breakdown of the video:\n\n* **Hook:** Instant high-energy absurdity\u2014a panicked astronaut screams for help as an army of golden keys chases him across space.\n* **Pacing:** Fast (~3.3 seconds per cut; 3 cuts over 10 seconds).\n* **Visual Style:** Classic 1950s retro hand-drawn cartoon animation.\n* **Story Structure:** Escalating chase $\\rightarrow$ sudden fall $\\rightarrow$ dramatic swarm $\\rightarrow$ comedic punchline.\n* **Twist/Ending:** The keys pile into the crater, completely burying the astronaut, ending with a mischievous key winking at the screen.\n* **Viewer Retention:** The sur",
    "Here is a breakdown of the video:\n\n* **First-3-Seconds Hook:** Establishes an absurd, high-stakes premise: every laugh costs \u20b910, and the protagonist hasn\u2019t laughed in 3 years.\n* **Pacing:** Extremely rapid hyper-cutting, averaging 1 to 1.5 seconds per shot.\n* **Visual Style:** Roblox-inspired 3D blocky animation featuring dynamic chest counters, bold text overlays, and sound-effect pop-ups.\n* **Story Structure:** Problem setup $\\rightarrow$ discovering loopholes $\\rightarrow$ villain's counter-bans $\\rightarrow$ battery crash $\\rightarrow$ ironic revenge.\n* **Twist/Ending:** The hero buys all",
    "Here is a breakdown of the video:\n\n* **First-3-Seconds Hook:** Features a dramatic sound byte with a wolf logo intro before quickly launching into an immersive 360-degree animated environment.  \n* **Pacing:** High-energy and fast-paced, averaging 1 to 2 seconds per scene transition.  \n* **Visual Style:** 360-degree VR/equirectangular view featuring colorful, blocky Roblox-inspired 3D animations and expressive characters.  \n* **Story Structure:** Narrated by a basketball detailing its exhausting routine, escape to a party, retrieval, championship win, brief rest, and quick return to training.  ",
-   "**Hook (First 3s):** Establishes a chilling urban legend: *\"In this town, when someone knocks after dark, you never open the door.\"*\n\n**Pacing:** Fast-paced and urgent, averaging quick cuts every 1\u20132 seconds.\n\n**Visual Style:** 3D Roblox-style blocky animation combined with eerie lighting and body-horror distortions (stretched necks, sharp teeth).\n\n**Story Structure:** Standard short-form horror\u2014Rule Setup $\\rightarrow$ Suspicion $\\rightarrow$ Reveal $\\rightarrow$ Chase Climax $\\rightarrow$ Resolution.\n\n**Twist/Ending:** The mom inside was the imposter monster all along; the real mom was locke"
+   "**Hook (First 3s):** Establishes a chilling urban legend: *\"In this town, when someone knocks after dark, you never open the door.\"*\n\n**Pacing:** Fast-paced and urgent, averaging quick cuts every 1\u20132 seconds.\n\n**Visual Style:** 3D Roblox-style blocky animation combined with eerie lighting and body-horror distortions (stretched necks, sharp teeth).\n\n**Story Structure:** Standard short-form horror\u2014Rule Setup $\\rightarrow$ Suspicion $\\rightarrow$ Reveal $\\rightarrow$ Chase Climax $\\rightarrow$ Resolution.\n\n**Twist/Ending:** The mom inside was the imposter monster all along; the real mom was locke",
+   "* **Hook:** A high-concept premise opens immediately: lifting a wheel during a race transforms you into your favorite MotoGP rider.\n* **Pacing:** Rapid and energetic, averaging 1.5 to 3 seconds per cut to mirror racing momentum.\n* **Visual Style:** Roblox-inspired 3D animation featuring authentic MotoGP gear/liveries, vibrant lighting, bold captions, and cinematic track angles.\n* **Story Structure:** Classic underdog narrative\u2014establishing Noah\u2019s mock-worthy habit of braking early, the Town Grand Prix confrontation, and a climactic duel.\n* **Twist & Ending:** Extreme braking lifts Noah's *rear"
   ]
  }
 }
