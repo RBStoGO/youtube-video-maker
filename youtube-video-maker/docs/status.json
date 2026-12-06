@@ -197,6 +197,12 @@
    "ok": true,
    "time": "2026-12-05 21:38 UTC",
    "msg": "This Camera Swaps Your Age With Every Snap (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-06 03:44 UTC",
+   "msg": "What If Your Golden Camera Erased Reality? (private)"
   }
  ],
  "videos": [
@@ -1035,17 +1041,174 @@
     ],
     "score": 8.6,
     "approved": true
+   },
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "What If Your Golden Camera Erased Reality?",
+   "url": "https://youtube.com/shorts/zIUyhxqdmOc",
+   "privacy": "private",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T03:49:31.750249",
+   "id": "zIUyhxqdmOc",
+   "voice": "en-AU-WilliamNeural",
+   "style": {
+    "category": "rules or laws",
+    "hook": "countdown or rule",
+    "ending": "twist",
+    "mood": "chaotic",
+    "format": "survive"
+   },
+   "hook": "Survive twenty-four hours with the Golden Camera.",
+   "scenes": 16,
+   "thumb": "NEVER PRESS FLASH",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": true,
+   "desc1": "Leo must survive 24 hours holding a cursed Golden Camera. Every time he snaps a photo to erase a threat, a terrifying mo",
+   "hero": "camera",
+   "held": false,
+   "gate": {
+    "approved": true,
+    "reasons": [],
+    "warnings": [],
+    "vision": [
+     {
+      "match": 5,
+      "subject_visible": true,
+      "problems": [
+       "The camera shown is grey and black, not golden as described in the narration."
+      ]
+     },
+     {
+      "match": 2,
+      "subject_visible": true,
+      "problems": [
+       "The towering spiked iron monster is completely missing from the shot."
+      ]
+     },
+     {
+      "match": 2,
+      "subject_visible": true,
+      "problems": [
+       "No camera flash, monster, or boots are depicted in the frame."
+      ]
+     },
+     {
+      "match": 4,
+      "subject_visible": true,
+      "problems": [
+       "Leo is standing still rather than sprinting down the street."
+      ]
+     },
+     {
+      "match": 2,
+      "subject_visible": true,
+      "problems": [
+       "Leo is standing cheerfully on a bright street instead of leaping inside a dark space."
+      ]
+     },
+     {
+      "match": 5,
+      "subject_visible": true,
+      "problems": [
+       "Character pose is static and does not show him pressing the flash or facing imminent danger."
+      ]
+     }
+    ],
+    "metrics": {
+     "length_s": 38.1,
+     "freeze_s": 0.9,
+     "loudness": -15.7,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 5.8,
+      "decision": "revise",
+      "reason": "The draft fails the approval criteria with subject, alignment, and story scores falling below the required minimum threshold of 7.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 43,
+       "subject_visible": 0.62,
+       "cameras": 7,
+       "impacts": 1
+      }
+     },
+     {
+      "round": 2,
+      "score": 8.2,
+      "decision": "approve",
+      "reason": "The draft score improved significantly from 5.8 to 8.2 and meets all required metric thresholds with zero automatic blockers.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 37,
+       "subject_visible": 1.0,
+       "cameras": 12,
+       "impacts": 4
+      }
+     }
+    ],
+    "score": 8.2,
+    "approved": true
    }
   }
  ],
- "updated": "2026-12-05 21:38 UTC",
+ "updated": "2026-12-06 03:44 UTC",
  "quota": {
   "date": "2026-12-05",
-  "used": 1802
+  "used": 3604
  },
- "last_voice": "en-GB-SoniaNeural",
+ "last_voice": "en-AU-WilliamNeural",
  "learn": {
   "market": [
+   {
+    "t": "HUSS HUSS HUSS Meme - ROBLOX in this town meme 360\u00b0 Video | VR / 8K | (roblox fu",
+    "v": 760187,
+    "q": "2D animated story in this town"
+   },
+   {
+    "t": "In this town, you never open the door after dark\ud83d\udeaa #inthistown #roblox #animation",
+    "v": 117809,
+    "q": "2D animated story in this town"
+   },
+   {
+    "t": "In this town you have to wear your gifts \ud83c\udf81 | Roblox story",
+    "v": 52807,
+    "q": "2D animated story in this town"
+   },
+   {
+    "t": "What happens if you laugh too hard? \ud83c\udf88 #gravity #animation #shorts",
+    "v": 31891,
+    "q": "2D animated story in this town"
+   },
+   {
+    "t": "In This Town Roblox Video",
+    "v": 31504,
+    "q": "2D animated story in this town"
+   },
+   {
+    "t": "I Was the Rumor",
+    "v": 29783,
+    "q": "2D animated story in this town"
+   },
+   {
+    "t": "In This Town, Being Late Makes You Rich\ud83d\udcb0#roblox #animation #inthistown",
+    "v": 29029,
+    "q": "2D animated story in this town"
+   },
+   {
+    "t": "Wanting Something makes It Expensive #short #animation #roblox",
+    "v": 25730,
+    "q": "2D animated story in this town"
+   },
    {
     "t": "Help! The keys are chasing me... O algo! The 2011 Jupiter incident in classic 19",
     "v": 1448835,
@@ -1125,46 +1288,6 @@
     "t": "How to make Roblox story videos (\"i just type them\")",
     "v": 50359,
     "q": "roblox style story animation"
-   },
-   {
-    "t": "Growing Giant Bottle Gourds From Seed to Harvest \ud83c\udf31\ud83e\udd52 Satisfying Village Farming #",
-    "v": 13804659,
-    "q": "in this village animation"
-   },
-   {
-    "t": "He Built a Refrigerator Out of Clay for His Wife! #villagelife #yt #ghibli #shor",
-    "v": 10982782,
-    "q": "in this village animation"
-   },
-   {
-    "t": "\ud83c\udf33\ud83c\udf48 Growing a Guava Orchard & Selling Fresh Fruits! \u2764\ufe0f Village Life ASMR #Ghibli ",
-    "v": 8238004,
-    "q": "in this village animation"
-   },
-   {
-    "t": "\u00a1Las huellas de Pipo se adelantan solas! \ud83d\udc63\u2728 | Villa Arco\u00edris",
-    "v": 7492028,
-    "q": "in this village animation"
-   },
-   {
-    "t": "90s Indian Village Atta Chakki \ud83c\udf3e| Ghibli ASMR #shorts",
-    "v": 5221124,
-    "q": "in this village animation"
-   },
-   {
-    "t": "The Night Grandma\u2019s Little Food Stall Became Famous\u2764\ufe0f | 1990s Amritsari Aloo Kul",
-    "v": 5175262,
-    "q": "in this village animation"
-   },
-   {
-    "t": "6 Lost Strawberries Changed Their Village Life! \ud83c\udf53\u2764\ufe0f  1990s Village Life #ghibli ",
-    "v": 4915509,
-    "q": "in this village animation"
-   },
-   {
-    "t": "How a Well Becomes a Secret Bunker \ud83e\udd2b",
-    "v": 3992070,
-    "q": "in this village animation"
    }
   ],
   "rules": [
@@ -1175,12 +1298,12 @@
   ],
   "rules_ts": "2026-12-05T21:39:39.917108",
   "analyses": [
-   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** A parrot flies through the sky carrying a bottle gourd and drops it into a woman's courtyard basket.\n* **Pacing:** Fast-paced cuts averaging 1\u20132 seconds per shot to maintain viewer engagement.\n* **Visual Style:** Vibrant, warm-toned 2D storybook-style digital animation with smooth motion graphics.\n* **Story Structure:** Linear progression: initial discovery, seed processing, soil preparation/planting, trellis building, growth/harvest, and market sale.\n* **Ending/Twist:** The couple returns home with earned money and gratefully feeds the par",
-   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** A woman opens a pot, smells spoiled food, and reacts with dismay, immediately establishing a relatable problem.  \n* **Pacing:** Fast and dynamic (~1.5 seconds per cut), alternating seamlessly between crafting and cooking scenes.  \n* **Visual Style:** Warm, Ghibli-inspired 2D animation featuring rich, vibrant rural Indian aesthetics.  \n* **Story Structure:** A classic Problem\u2013Solution\u2013Reward narrative arc (spoiled food $\\rightarrow$ crafting solution $\\rightarrow$ joyful meal).  \n* **Ending:** The husband surprises his wife by bringing home ",
    "* **Hook (First 3s):** An astronaut frantically screams for help while being pursued across an alien landscape by a bizarre swarm of anthropomorphic keys.\n* **Pacing:** Fast and comedic, averaging ~2.5 seconds per cut.\n* **Visual Style:** Classic 1950s hand-drawn cel animation with a retro sci-fi space aesthetic.\n* **Story Structure:** High-stakes chase $\\rightarrow$ slapstick trip into a crater $\\rightarrow$ overwhelmed defeat.\n* **Twist/Ending:** He falls into a hole, gets instantly buried by the key horde, followed by a smug, winking key iris-out.\n* **Why It Holds Attention:** Absurd, surre",
    "* **Hook (0\u20133s):** Establishes an 18th-birthday ritual where an igniting lightsaber\u2019s color determines one's hero rank and destiny.\n* **Pacing:** Rapid and rhythmic, averaging 1\u20132 seconds per cut.\n* **Visual Style:** Blocky Roblox/Lego-style 3D animation featuring expressive lighting and glowing sabers.\n* **Story Structure:** A classic underdog arc: an outcast fails to ignite his blade, endures severe bullying, and experiences an emotional turning point.\n* **Twist/Ending:** Channelling rage rather than heroism, his lightsaber ignites dark red with glowing eyes, ending on a cliffhanger (\"Part 2",
    "Here is a breakdown of the video:\n\n* **Hook:** Instant high-energy absurdity\u2014a panicked astronaut screams for help as an army of golden keys chases him across space.\n* **Pacing:** Fast (~3.3 seconds per cut; 3 cuts over 10 seconds).\n* **Visual Style:** Classic 1950s retro hand-drawn cartoon animation.\n* **Story Structure:** Escalating chase $\\rightarrow$ sudden fall $\\rightarrow$ dramatic swarm $\\rightarrow$ comedic punchline.\n* **Twist/Ending:** The keys pile into the crater, completely burying the astronaut, ending with a mischievous key winking at the screen.\n* **Viewer Retention:** The sur",
-   "Here is a breakdown of the video:\n\n* **First-3-Seconds Hook:** Establishes an absurd, high-stakes premise: every laugh costs \u20b910, and the protagonist hasn\u2019t laughed in 3 years.\n* **Pacing:** Extremely rapid hyper-cutting, averaging 1 to 1.5 seconds per shot.\n* **Visual Style:** Roblox-inspired 3D blocky animation featuring dynamic chest counters, bold text overlays, and sound-effect pop-ups.\n* **Story Structure:** Problem setup $\\rightarrow$ discovering loopholes $\\rightarrow$ villain's counter-bans $\\rightarrow$ battery crash $\\rightarrow$ ironic revenge.\n* **Twist/Ending:** The hero buys all"
+   "Here is a breakdown of the video:\n\n* **First-3-Seconds Hook:** Establishes an absurd, high-stakes premise: every laugh costs \u20b910, and the protagonist hasn\u2019t laughed in 3 years.\n* **Pacing:** Extremely rapid hyper-cutting, averaging 1 to 1.5 seconds per shot.\n* **Visual Style:** Roblox-inspired 3D blocky animation featuring dynamic chest counters, bold text overlays, and sound-effect pop-ups.\n* **Story Structure:** Problem setup $\\rightarrow$ discovering loopholes $\\rightarrow$ villain's counter-bans $\\rightarrow$ battery crash $\\rightarrow$ ironic revenge.\n* **Twist/Ending:** The hero buys all",
+   "Here is a breakdown of the video:\n\n* **First-3-Seconds Hook:** Features a dramatic sound byte with a wolf logo intro before quickly launching into an immersive 360-degree animated environment.  \n* **Pacing:** High-energy and fast-paced, averaging 1 to 2 seconds per scene transition.  \n* **Visual Style:** 360-degree VR/equirectangular view featuring colorful, blocky Roblox-inspired 3D animations and expressive characters.  \n* **Story Structure:** Narrated by a basketball detailing its exhausting routine, escape to a party, retrieval, championship win, brief rest, and quick return to training.  ",
+   "**Hook (First 3s):** Establishes a chilling urban legend: *\"In this town, when someone knocks after dark, you never open the door.\"*\n\n**Pacing:** Fast-paced and urgent, averaging quick cuts every 1\u20132 seconds.\n\n**Visual Style:** 3D Roblox-style blocky animation combined with eerie lighting and body-horror distortions (stretched necks, sharp teeth).\n\n**Story Structure:** Standard short-form horror\u2014Rule Setup $\\rightarrow$ Suspicion $\\rightarrow$ Reveal $\\rightarrow$ Chase Climax $\\rightarrow$ Resolution.\n\n**Twist/Ending:** The mom inside was the imposter monster all along; the real mom was locke"
   ]
  }
 }
