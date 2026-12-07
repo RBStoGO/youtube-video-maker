@@ -215,6 +215,12 @@
    "ok": true,
    "time": "2026-12-06 22:10 UTC",
    "msg": "Channel: 2 subs, 18 views\nWhat If You Touched the Forbidden Soup M: 1 views\nWhat If Your Phone Camera Erased Mistake: 0 views\nThis Camera Swaps Your Age With Every Sn: 0 views\nWhat If Your Golden Camera Erased Realit: 0 views\nWhat If Your Camera Erased People?: 0 views\n\n\ud83d\udcc8 YouTube quota today: about 1,804 of 10,000 used.\nYou can post about 4 more video(s) today. Resets in 9h 49m (3:00 AM ET)."
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-07 04:06 UTC",
+   "msg": "What If Your Phone Camera Erased Solid Walls? (private)"
   }
  ],
  "videos": [
@@ -1303,17 +1309,166 @@
     "score": 9.0,
     "approved": false
    },
-   "views": 0
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "What If Your Phone Camera Erased Solid Walls?",
+   "url": "https://youtube.com/shorts/XdHP-cUJxBM",
+   "privacy": "private",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T04:16:57.567654",
+   "id": "XdHP-cUJxBM",
+   "voice": "en-GB-RyanNeural",
+   "style": {
+    "category": "technology",
+    "hook": "shocking event",
+    "ending": "twist",
+    "mood": "chaotic",
+    "format": "in this town"
+   },
+   "hook": "In this town, phone cameras erase solid walls.",
+   "scenes": 16,
+   "thumb": "DON'T TAKE THAT PICTURE",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": false,
+   "desc1": "What if your phone camera could erase solid walls? Watch what happens when one photo deletes a town.",
+   "hero": "phone",
+   "held": false,
+   "gate": {
+    "approved": true,
+    "reasons": [],
+    "warnings": [],
+    "vision": [
+     {
+      "match": 6,
+      "subject_visible": true,
+      "problems": [
+       "No visual effect showing walls actually being erased",
+       "Phone floats unnaturally in the background"
+      ]
+     },
+     {
+      "match": 2,
+      "subject_visible": true,
+      "problems": [
+       "No blinding white flash visual effect shown",
+       "Character's legs are unnaturally merged with a phone screen"
+      ]
+     },
+     {
+      "match": 7,
+      "subject_visible": true,
+      "problems": [
+       "Incomplete text overlay ('SNAPS THE')",
+       "No specific grocery store wall is clearly depicted being snapped"
+      ]
+     },
+     {
+      "match": 1,
+      "subject_visible": true,
+      "problems": [
+       "No beds or televisions hanging in mid-air visible in the frame",
+       "Character visual is static with generic expression",
+       "Unreadable cropped brown sign on the far left edge"
+      ]
+     },
+     {
+      "match": 1,
+      "subject_visible": true,
+      "problems": [
+       "No clock or crashing action depicted",
+       "Character model reused static pose without reaction"
+      ]
+     },
+     {
+      "match": 4,
+      "subject_visible": true,
+      "problems": [
+       "Scene is set on an outdoor street rather than a bedroom setting",
+       "No walls vanishing action rendered in background"
+      ]
+     }
+    ],
+    "metrics": {
+     "length_s": 54.4,
+     "freeze_s": 0,
+     "loudness": -16.3,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 8.0,
+      "decision": "approve",
+      "reason": "The draft meets all quality thresholds with no automatic blockers and all core scores at 7 or above.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 49,
+       "subject_visible": 0.62,
+       "cameras": 11,
+       "impacts": 4
+      }
+     }
+    ],
+    "score": 8.0,
+    "approved": true
+   }
   }
  ],
- "updated": "2026-12-06 22:10 UTC",
+ "updated": "2026-12-07 04:06 UTC",
  "quota": {
   "date": "2026-12-06",
-  "used": 1804
+  "used": 3606
  },
- "last_voice": "en-US-JennyNeural",
+ "last_voice": "en-GB-RyanNeural",
  "learn": {
   "market": [
+   {
+    "t": "\u0412 \u042d\u0442\u043e\u043c \u041c\u0438\u0440\u0435 \u0421\u0430\u043c\u044b\u0439 \u0411\u043e\u043b\u044c\u0448\u043e\u0439 \u0421\u0442\u0440\u0430\u0445 \u0420\u0415\u0410\u041b\u0415\u041d! \ud83d\ude28\ud83d\udc7b #shorts #\u0448\u043e\u0440\u0442\u0441 #roblox #\u0440\u043e\u0431\u043b\u043e\u043a\u0441 #\u043f\u0440\u0438\u043a",
+    "v": 968243,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "Your talent is not measured by your size #animatedshort",
+    "v": 603259,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "How A Tiny Cockroach Made Him King Of The Prison \ud83d\ude02\ud83d\udc51 #shorts #animation #funny #v",
+    "v": 340638,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "In This World, Men Get Pregnant (Part 2) \ud83d\udc80",
+    "v": 266169,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "He Hid His Parents Under the Floor \ud83d\ude33\ud83d\udc74 #history #shorts",
+    "v": 265591,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "Where did the day go?? \ud83d\udc80 #relatable #napping  #couples #storytime #funnyshorts #",
+    "v": 153327,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "O Duende que Aterrorizou a Escola! \ud83c\udf40\ud83d\ude31#shorts #stpatricksday #leprechaun",
+    "v": 107266,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "The Fridge Guy",
+    "v": 78251,
+    "q": "animated storytime funny shorts"
+   },
    {
     "t": "Pop A Wheelie \ud83d\ude2c",
     "v": 17147892,
@@ -1393,46 +1548,6 @@
     "t": "Wanting Something makes It Expensive #short #animation #roblox",
     "v": 25730,
     "q": "2D animated story in this town"
-   },
-   {
-    "t": "Help! The keys are chasing me... O algo! The 2011 Jupiter incident in classic 19",
-    "v": 1448835,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "Seth Gambhirmal ki ulti ginti shuru! \ud83d\ude02 #robloxshorts",
-    "v": 421853,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "In This Town... Roblox story #roblox #animation #robloxstory",
-    "v": 168891,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "Claude AI can create animations in 10 different styles\ud83e\udd2f But How??",
-    "v": 70496,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "Pink Roblox OR New Roblox: Choose Your Side!\ud83e\udd2f\ud83c\udf80 #roblox",
-    "v": 69265,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "In this town you have to wear your gifts \ud83c\udf81 | Roblox story",
-    "v": 52692,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "How to make viral Roblox story video for free (FULL GUIDE)",
-    "v": 52034,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "Bacon Thought T-Rex Was Real Admin, But..? \ud83d\ude02 #roblox #stealanegg",
-    "v": 43950,
-    "q": "roblox style story animation"
    }
   ],
   "rules": [
@@ -1443,12 +1558,12 @@
   ],
   "rules_ts": "2026-12-06T21:39:36.049635",
   "analyses": [
-   "* **Hook (0\u20133s):** Establishes an 18th-birthday ritual where an igniting lightsaber\u2019s color determines one's hero rank and destiny.\n* **Pacing:** Rapid and rhythmic, averaging 1\u20132 seconds per cut.\n* **Visual Style:** Blocky Roblox/Lego-style 3D animation featuring expressive lighting and glowing sabers.\n* **Story Structure:** A classic underdog arc: an outcast fails to ignite his blade, endures severe bullying, and experiences an emotional turning point.\n* **Twist/Ending:** Channelling rage rather than heroism, his lightsaber ignites dark red with glowing eyes, ending on a cliffhanger (\"Part 2",
-   "Here is a breakdown of the video:\n\n* **Hook:** Instant high-energy absurdity\u2014a panicked astronaut screams for help as an army of golden keys chases him across space.\n* **Pacing:** Fast (~3.3 seconds per cut; 3 cuts over 10 seconds).\n* **Visual Style:** Classic 1950s retro hand-drawn cartoon animation.\n* **Story Structure:** Escalating chase $\\rightarrow$ sudden fall $\\rightarrow$ dramatic swarm $\\rightarrow$ comedic punchline.\n* **Twist/Ending:** The keys pile into the crater, completely burying the astronaut, ending with a mischievous key winking at the screen.\n* **Viewer Retention:** The sur",
    "Here is a breakdown of the video:\n\n* **First-3-Seconds Hook:** Establishes an absurd, high-stakes premise: every laugh costs \u20b910, and the protagonist hasn\u2019t laughed in 3 years.\n* **Pacing:** Extremely rapid hyper-cutting, averaging 1 to 1.5 seconds per shot.\n* **Visual Style:** Roblox-inspired 3D blocky animation featuring dynamic chest counters, bold text overlays, and sound-effect pop-ups.\n* **Story Structure:** Problem setup $\\rightarrow$ discovering loopholes $\\rightarrow$ villain's counter-bans $\\rightarrow$ battery crash $\\rightarrow$ ironic revenge.\n* **Twist/Ending:** The hero buys all",
    "Here is a breakdown of the video:\n\n* **First-3-Seconds Hook:** Features a dramatic sound byte with a wolf logo intro before quickly launching into an immersive 360-degree animated environment.  \n* **Pacing:** High-energy and fast-paced, averaging 1 to 2 seconds per scene transition.  \n* **Visual Style:** 360-degree VR/equirectangular view featuring colorful, blocky Roblox-inspired 3D animations and expressive characters.  \n* **Story Structure:** Narrated by a basketball detailing its exhausting routine, escape to a party, retrieval, championship win, brief rest, and quick return to training.  ",
    "**Hook (First 3s):** Establishes a chilling urban legend: *\"In this town, when someone knocks after dark, you never open the door.\"*\n\n**Pacing:** Fast-paced and urgent, averaging quick cuts every 1\u20132 seconds.\n\n**Visual Style:** 3D Roblox-style blocky animation combined with eerie lighting and body-horror distortions (stretched necks, sharp teeth).\n\n**Story Structure:** Standard short-form horror\u2014Rule Setup $\\rightarrow$ Suspicion $\\rightarrow$ Reveal $\\rightarrow$ Chase Climax $\\rightarrow$ Resolution.\n\n**Twist/Ending:** The mom inside was the imposter monster all along; the real mom was locke",
-   "* **Hook:** A high-concept premise opens immediately: lifting a wheel during a race transforms you into your favorite MotoGP rider.\n* **Pacing:** Rapid and energetic, averaging 1.5 to 3 seconds per cut to mirror racing momentum.\n* **Visual Style:** Roblox-inspired 3D animation featuring authentic MotoGP gear/liveries, vibrant lighting, bold captions, and cinematic track angles.\n* **Story Structure:** Classic underdog narrative\u2014establishing Noah\u2019s mock-worthy habit of braking early, the Town Grand Prix confrontation, and a climactic duel.\n* **Twist & Ending:** Extreme braking lifts Noah's *rear"
+   "* **Hook:** A high-concept premise opens immediately: lifting a wheel during a race transforms you into your favorite MotoGP rider.\n* **Pacing:** Rapid and energetic, averaging 1.5 to 3 seconds per cut to mirror racing momentum.\n* **Visual Style:** Roblox-inspired 3D animation featuring authentic MotoGP gear/liveries, vibrant lighting, bold captions, and cinematic track angles.\n* **Story Structure:** Classic underdog narrative\u2014establishing Noah\u2019s mock-worthy habit of braking early, the Town Grand Prix confrontation, and a climactic duel.\n* **Twist & Ending:** Extreme braking lifts Noah's *rear",
+   "Here is a summary analysis of the video:\n\n* **First 3-Seconds Hook:** Establishes an intriguing fantasy premise instantly: *\"In this world, everyone\u2019s biggest fear physically follows right behind them.\"*\n* **Pacing:** Fast-paced, averaging **1\u20132 seconds per cut** to match the rapid narrative rhythm.\n* **Visual Style:** Vibrant 3D Roblox-style block animation with dynamic camera moves and prominent caption overlays.\n* **Story Structure:** Setup (world rules) $\\rightarrow$ Escalation (sister's growing fear) $\\rightarrow$ Climax (dark tunnel confrontation) $\\rightarrow$ Resolution.\n* **Twist/Endi",
+   "Here is the analysis:\n\n* **First-3-Seconds Hook:** A tiny knight tumbles off a giant horse, instantly setting up the humorous \"small hero\" theme.\n* **Pacing:** Fast and dynamic, averaging roughly 1.5 seconds per cut.\n* **Visual Style:** Expressive 2D cartoon animation with vibrant colors and classic fantasy storybook aesthetics.\n* **Story Structure:** Underdog arc: mock small size $\\rightarrow$ face challenge $\\rightarrow$ leverage small size $\\rightarrow$ hero\u2019s reward.\n* **Twist/Ending:** Giant knights fail to batter down the locked tower, but the tiny knight crawls through a stone crack to "
   ]
  }
 }
