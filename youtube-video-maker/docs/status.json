@@ -221,6 +221,12 @@
    "ok": true,
    "time": "2026-12-07 04:06 UTC",
    "msg": "What If Your Phone Camera Erased Solid Walls? (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-08 03:15 UTC",
+   "msg": "What If a Speed Camera Stole Your Motion? (private)"
   }
  ],
  "videos": [
@@ -1418,17 +1424,190 @@
     ],
     "score": 8.0,
     "approved": true
+   },
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "What If a Speed Camera Stole Your Motion?",
+   "url": "https://youtube.com/shorts/31kBvbk5jPw",
+   "privacy": "private",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T03:24:15.572340",
+   "id": "31kBvbk5jPw",
+   "voice": "en-US-AndrewNeural",
+   "style": {
+    "category": "everyday object",
+    "hook": "bold claim",
+    "ending": "twist",
+    "mood": "funny",
+    "format": "day in the life"
+   },
+   "hook": "This speed camera steals motion from drivers.",
+   "scenes": 16,
+   "thumb": "PULL OVER NOW",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": true,
+   "desc1": "A speed camera on Route 60 starts absorbing motion from passing drivers. Every fast car freezes in place after the pink ",
+   "hero": "camera",
+   "held": false,
+   "gate": {
+    "approved": true,
+    "reasons": [],
+    "warnings": [],
+    "vision": [
+     {
+      "match": 6,
+      "subject_visible": true,
+      "problems": [
+       "No drivers or speed camera visually depicted beyond a standard camera"
+      ]
+     },
+     {
+      "match": 1,
+      "subject_visible": false,
+      "problems": [
+       "Missing the red car mentioned in the narration"
+      ]
+     },
+     {
+      "match": 3,
+      "subject_visible": true,
+      "problems": [
+       "No long dark limo visible as mentioned in the narration"
+      ]
+     },
+     {
+      "match": 2,
+      "subject_visible": true,
+      "problems": [
+       "Sign text on the left is cropped and unreadable",
+       "Does not visually depict sprinting or a cheetah"
+      ]
+     },
+     {
+      "match": 3,
+      "subject_visible": true,
+      "problems": [
+       "Missing the giant turtle truck mentioned in the narration"
+      ]
+     },
+     {
+      "match": 4,
+      "subject_visible": false,
+      "problems": [
+       "Cropped sign on the left edge",
+       "No visual representation of outrunning or driving away"
+      ]
+     }
+    ],
+    "metrics": {
+     "length_s": 41.0,
+     "freeze_s": 0,
+     "loudness": -15.8,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 7.8,
+      "decision": "revise",
+      "reason": "The draft fails approval criteria because the alignment score is 6, driven by multiple scenes where the main subjects are missing from the screen.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 41,
+       "subject_visible": 0.62,
+       "cameras": 10,
+       "impacts": 4
+      }
+     },
+     {
+      "round": 2,
+      "score": 4.5,
+      "decision": "revise",
+      "reason": "The score dropped sharply from 7.8 to 4.5 due to a severe drop in word-picture alignment caused by missing visual descriptions across seven key scenes.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 41,
+       "subject_visible": 0.62,
+       "cameras": 6,
+       "impacts": 1
+      }
+     },
+     {
+      "round": 3,
+      "score": 6.6,
+      "decision": "revise",
+      "reason": "The score improved to 6.6, but alignment (5) and subject visibility (6) remain below the required threshold of 7.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 41,
+       "subject_visible": 0.75,
+       "cameras": 11,
+       "impacts": 3
+      }
+     }
+    ],
+    "score": 7.8,
+    "approved": false
    }
   }
  ],
- "updated": "2026-12-07 04:06 UTC",
+ "updated": "2026-12-08 03:15 UTC",
  "quota": {
-  "date": "2026-12-06",
-  "used": 3606
+  "date": "2026-12-07",
+  "used": 1802
  },
- "last_voice": "en-GB-RyanNeural",
+ "last_voice": "en-US-AndrewNeural",
  "learn": {
   "market": [
+   {
+    "t": "Okulun 4. Kat\u0131na Asla \u00c7\u0131kma \ud83d\ude31",
+    "v": 61926,
+    "q": "never touch the button animation"
+   },
+   {
+    "t": "NEVER Press THIS Button in a Helicopter in Chicken Gun... \ud83d\ude81\ud83d\udca5 #shorts #chickengun",
+    "v": 41836,
+    "q": "never touch the button animation"
+   },
+   {
+    "t": "Never press the BLUE button \ud83d\udd35 #shorts #animation",
+    "v": 36440,
+    "q": "never touch the button animation"
+   },
+   {
+    "t": "Don't Press the Red Button - Roblox Animation #shorts",
+    "v": 27423,
+    "q": "never touch the button animation"
+   },
+   {
+    "t": "NUNCA APERTE O BOT\u00c3O VERMELHO DESSA CIDADE!",
+    "v": 26321,
+    "q": "never touch the button animation"
+   },
+   {
+    "t": "Never press the \u22121000 button \ud83d\uded7 #shorts #funny",
+    "v": 24262,
+    "q": "never touch the button animation"
+   },
+   {
+    "t": "My Elevator Has a Floor 13 Button. Never Press It. #shorts",
+    "v": 19193,
+    "q": "never touch the button animation"
+   },
+   {
+    "t": "NEVER Press THIS Button in Chicken Gun Sandbox... \ud83c\udff0\u274c #shorts #chickengun",
+    "v": 13331,
+    "q": "never touch the button animation"
+   },
    {
     "t": "\u0412 \u042d\u0442\u043e\u043c \u041c\u0438\u0440\u0435 \u0421\u0430\u043c\u044b\u0439 \u0411\u043e\u043b\u044c\u0448\u043e\u0439 \u0421\u0442\u0440\u0430\u0445 \u0420\u0415\u0410\u041b\u0415\u041d! \ud83d\ude28\ud83d\udc7b #shorts #\u0448\u043e\u0440\u0442\u0441 #roblox #\u0440\u043e\u0431\u043b\u043e\u043a\u0441 #\u043f\u0440\u0438\u043a",
     "v": 968243,
@@ -1508,46 +1687,6 @@
     "t": "On Jupiter everyone is a kies key! #roblox #animation",
     "v": 622819,
     "q": "what if animation story"
-   },
-   {
-    "t": "HUSS HUSS HUSS Meme - ROBLOX in this town meme 360\u00b0 Video | VR / 8K | (roblox fu",
-    "v": 760187,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "In this town, you never open the door after dark\ud83d\udeaa #inthistown #roblox #animation",
-    "v": 117809,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "In this town you have to wear your gifts \ud83c\udf81 | Roblox story",
-    "v": 52807,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "What happens if you laugh too hard? \ud83c\udf88 #gravity #animation #shorts",
-    "v": 31891,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "In This Town Roblox Video",
-    "v": 31504,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "I Was the Rumor",
-    "v": 29783,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "In This Town, Being Late Makes You Rich\ud83d\udcb0#roblox #animation #inthistown",
-    "v": 29029,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "Wanting Something makes It Expensive #short #animation #roblox",
-    "v": 25730,
-    "q": "2D animated story in this town"
    }
   ],
   "rules": [
@@ -1556,14 +1695,14 @@
    "Start titles with 'What If' rather than 'This', because 'This' titles received zero views. (weak evidence)",
    "Avoid shadow, step, hiccup, or mirror concepts, as they yielded zero likes. (weak evidence)"
   ],
-  "rules_ts": "2026-12-06T21:39:36.049635",
+  "rules_ts": "2026-12-08T03:16:06.312268",
   "analyses": [
-   "Here is a breakdown of the video:\n\n* **First-3-Seconds Hook:** Establishes an absurd, high-stakes premise: every laugh costs \u20b910, and the protagonist hasn\u2019t laughed in 3 years.\n* **Pacing:** Extremely rapid hyper-cutting, averaging 1 to 1.5 seconds per shot.\n* **Visual Style:** Roblox-inspired 3D blocky animation featuring dynamic chest counters, bold text overlays, and sound-effect pop-ups.\n* **Story Structure:** Problem setup $\\rightarrow$ discovering loopholes $\\rightarrow$ villain's counter-bans $\\rightarrow$ battery crash $\\rightarrow$ ironic revenge.\n* **Twist/Ending:** The hero buys all",
-   "Here is a breakdown of the video:\n\n* **First-3-Seconds Hook:** Features a dramatic sound byte with a wolf logo intro before quickly launching into an immersive 360-degree animated environment.  \n* **Pacing:** High-energy and fast-paced, averaging 1 to 2 seconds per scene transition.  \n* **Visual Style:** 360-degree VR/equirectangular view featuring colorful, blocky Roblox-inspired 3D animations and expressive characters.  \n* **Story Structure:** Narrated by a basketball detailing its exhausting routine, escape to a party, retrieval, championship win, brief rest, and quick return to training.  ",
    "**Hook (First 3s):** Establishes a chilling urban legend: *\"In this town, when someone knocks after dark, you never open the door.\"*\n\n**Pacing:** Fast-paced and urgent, averaging quick cuts every 1\u20132 seconds.\n\n**Visual Style:** 3D Roblox-style blocky animation combined with eerie lighting and body-horror distortions (stretched necks, sharp teeth).\n\n**Story Structure:** Standard short-form horror\u2014Rule Setup $\\rightarrow$ Suspicion $\\rightarrow$ Reveal $\\rightarrow$ Chase Climax $\\rightarrow$ Resolution.\n\n**Twist/Ending:** The mom inside was the imposter monster all along; the real mom was locke",
    "* **Hook:** A high-concept premise opens immediately: lifting a wheel during a race transforms you into your favorite MotoGP rider.\n* **Pacing:** Rapid and energetic, averaging 1.5 to 3 seconds per cut to mirror racing momentum.\n* **Visual Style:** Roblox-inspired 3D animation featuring authentic MotoGP gear/liveries, vibrant lighting, bold captions, and cinematic track angles.\n* **Story Structure:** Classic underdog narrative\u2014establishing Noah\u2019s mock-worthy habit of braking early, the Town Grand Prix confrontation, and a climactic duel.\n* **Twist & Ending:** Extreme braking lifts Noah's *rear",
    "Here is a summary analysis of the video:\n\n* **First 3-Seconds Hook:** Establishes an intriguing fantasy premise instantly: *\"In this world, everyone\u2019s biggest fear physically follows right behind them.\"*\n* **Pacing:** Fast-paced, averaging **1\u20132 seconds per cut** to match the rapid narrative rhythm.\n* **Visual Style:** Vibrant 3D Roblox-style block animation with dynamic camera moves and prominent caption overlays.\n* **Story Structure:** Setup (world rules) $\\rightarrow$ Escalation (sister's growing fear) $\\rightarrow$ Climax (dark tunnel confrontation) $\\rightarrow$ Resolution.\n* **Twist/Endi",
-   "Here is the analysis:\n\n* **First-3-Seconds Hook:** A tiny knight tumbles off a giant horse, instantly setting up the humorous \"small hero\" theme.\n* **Pacing:** Fast and dynamic, averaging roughly 1.5 seconds per cut.\n* **Visual Style:** Expressive 2D cartoon animation with vibrant colors and classic fantasy storybook aesthetics.\n* **Story Structure:** Underdog arc: mock small size $\\rightarrow$ face challenge $\\rightarrow$ leverage small size $\\rightarrow$ hero\u2019s reward.\n* **Twist/Ending:** Giant knights fail to batter down the locked tower, but the tiny knight crawls through a stone crack to "
+   "Here is the analysis:\n\n* **First-3-Seconds Hook:** A tiny knight tumbles off a giant horse, instantly setting up the humorous \"small hero\" theme.\n* **Pacing:** Fast and dynamic, averaging roughly 1.5 seconds per cut.\n* **Visual Style:** Expressive 2D cartoon animation with vibrant colors and classic fantasy storybook aesthetics.\n* **Story Structure:** Underdog arc: mock small size $\\rightarrow$ face challenge $\\rightarrow$ leverage small size $\\rightarrow$ hero\u2019s reward.\n* **Twist/Ending:** Giant knights fail to batter down the locked tower, but the tiny knight crawls through a stone crack to ",
+   "Here is the breakdown of the video:\n\n* **First-3-Seconds Hook:** Starts with a mysterious premise\u2014a three-story school elevator featuring an impossible fourth-floor button.\n* **Pacing:** Fast and punchy, averaging 1\u20132 seconds per cut to maintain high tension.\n* **Visual Style:** Roblox-inspired 3D animation utilizing dramatic, dark lighting and creepy shadows.\n* **Story Structure:** Classic urban legend setup: rule established $\\rightarrow$ rule broken $\\rightarrow$ terrifying encounter $\\rightarrow$ eerie fallout.\n* **Twist / Ending:** A faceless teacher on the hidden floor writes the protago",
+   "**Hook (0\u20133s):** Starts instantly with dynamic game action and loud excitement: \"FINALLY BOUGHT A HELICOPTER!\" \n\n**Pacing:** Rapid, averaging ~3 seconds per scene cut to hold short-form attention across 16 seconds.\n\n**Visual Style:** Bright, cartoonish 3D mobile sandbox graphics featuring animated text overlays, expressive voiceovers, and a colorful avatar.\n\n**Story Structure:** Setup (purchasing helicopter) $\\rightarrow$ Flexing (\"King of the Sky\") $\\rightarrow$ Mistake (pressing eject) $\\rightarrow$ Safe landing $\\rightarrow$ Climax.\n\n**Twist/Ending:** Just after surviving the high fall, the"
   ]
  }
 }
