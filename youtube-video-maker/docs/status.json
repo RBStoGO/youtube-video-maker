@@ -227,6 +227,12 @@
    "ok": true,
    "time": "2026-12-08 03:15 UTC",
    "msg": "What If a Speed Camera Stole Your Motion? (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-08 08:04 UTC",
+   "msg": "The Camera That Erases Everything It Photographs (private)"
   }
  ],
  "videos": [
@@ -1557,17 +1563,172 @@
     ],
     "score": 7.8,
     "approved": false
+   },
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "The Camera That Erases Everything It Photographs",
+   "url": "https://youtube.com/shorts/GxUAi7zTgMk",
+   "privacy": "private",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T08:17:41.120307",
+   "id": "GxUAi7zTgMk",
+   "voice": "en-US-BrianNeural",
+   "style": {
+    "category": "technology",
+    "hook": "countdown or rule",
+    "ending": "twist",
+    "mood": "creepy",
+    "format": "in this village"
+   },
+   "hook": "In this village, a camera erases history.",
+   "scenes": 16,
+   "thumb": "HISTORY JUST VANISHED",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": false,
+   "desc1": "Leo finds a cursed village camera that erases history with a single click. Can he undo the damage before he disappears t",
+   "hero": "camera",
+   "held": false,
+   "gate": {
+    "approved": true,
+    "reasons": [],
+    "warnings": [],
+    "vision": [
+     {
+      "match": 8,
+      "subject_visible": true,
+      "problems": []
+     },
+     {
+      "match": 3,
+      "subject_visible": true,
+      "problems": [
+       "No arch crumbling into dust is depicted in the frame."
+      ]
+     },
+     {
+      "match": 2,
+      "subject_visible": true,
+      "problems": [
+       "No bread or wooden tables are visible.",
+       "The sign on the left is cropped."
+      ]
+     },
+     {
+      "match": 3,
+      "subject_visible": true,
+      "problems": [
+       "No mayor or vanishing effect is shown."
+      ]
+     },
+     {
+      "match": 4,
+      "subject_visible": true,
+      "problems": [
+       "Reflection concept is not visually clear.",
+       "Multiple camera assets are cluttering the frame."
+      ]
+     },
+     {
+      "match": 6,
+      "subject_visible": true,
+      "problems": []
+     }
+    ],
+    "metrics": {
+     "length_s": 39.9,
+     "freeze_s": 0.9,
+     "loudness": -16.2,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 5.5,
+      "decision": "revise",
+      "reason": "The draft fails to meet quality standards due to severe action tag mismatches, insufficient visual detail in prompts, and the camera subject disappearing in mid-script scenes.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 43,
+       "subject_visible": 1.0,
+       "cameras": 10,
+       "impacts": 5
+      }
+     },
+     {
+      "round": 2,
+      "score": 8.2,
+      "decision": "approve",
+      "reason": "Score increased from 5.5 to 8.2 and all key metrics meet thresholds.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 43,
+       "subject_visible": 1.0,
+       "cameras": 10,
+       "impacts": 5
+      }
+     }
+    ],
+    "score": 8.2,
+    "approved": true
    }
   }
  ],
- "updated": "2026-12-08 03:15 UTC",
+ "updated": "2026-12-08 08:04 UTC",
  "quota": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "used": 1802
  },
- "last_voice": "en-US-AndrewNeural",
+ "last_voice": "en-US-BrianNeural",
  "learn": {
   "market": [
+   {
+    "t": "From Tiny Seeds to a Bountiful Harvest! \ud83c\udf31\u2764\ufe0f | Manila Tamarind Farming | Village ",
+    "v": 67158753,
+    "q": "in this village animation"
+   },
+   {
+    "t": "\ud83c\udf33\ud83c\udf48 Growing a Guava Orchard & Selling Fresh Fruits! \u2764\ufe0f Village Life ASMR #Ghibli ",
+    "v": 9965084,
+    "q": "in this village animation"
+   },
+   {
+    "t": "90s Indian Village Atta Chakki \ud83c\udf3e| Ghibli ASMR #shorts",
+    "v": 8294714,
+    "q": "in this village animation"
+   },
+   {
+    "t": "The Night Grandma\u2019s Little Food Stall Became Famous\u2764\ufe0f | 1990s Amritsari Aloo Kul",
+    "v": 5182735,
+    "q": "in this village animation"
+   },
+   {
+    "t": "Indian Village Postman \ud83d\udeb2 |  \u091c\u092c \u0917\u093e\u0901\u0935 \u092e\u0947\u0902 \u091a\u093f\u091f\u094d\u0920\u093f\u092f\u093e\u0901 \u0939\u0940 \u0938\u092c \u0915\u0941\u091b \u0939\u0941\u0906 \u0915\u0930\u0924\u0940 \u0925\u0940\u0902 \ud83d\udcee90s no",
+    "v": 3629185,
+    "q": "in this village animation"
+   },
+   {
+    "t": "90s Indian Village \u092e\u0947\u0902 \u091a\u093e\u0915\u0942 \u091b\u0941\u0930\u0940 \u0924\u0947\u091c \u0915\u0930\u0928\u0947 \u0935\u093e\u0932\u093e \u0930\u093e\u092e\u0942 \ud83d\ude02 | Ghibli Nostalgia ASMR #s",
+    "v": 3199936,
+    "q": "in this village animation"
+   },
+   {
+    "t": "How Did We Spend Winter Days in the 80s? \ud83e\udd79 From Fog to Quilt #wintervibes #desil",
+    "v": 2533977,
+    "q": "in this village animation"
+   },
+   {
+    "t": "A Cozy Winter Morning & a Carpenter's Wooden Masterpiece! \u2744\ufe0f\u2764\ufe0f | 90s Village Lif",
+    "v": 2526646,
+    "q": "in this village animation"
+   },
    {
     "t": "Okulun 4. Kat\u0131na Asla \u00c7\u0131kma \ud83d\ude31",
     "v": 61926,
@@ -1647,46 +1808,6 @@
     "t": "The Fridge Guy",
     "v": 78251,
     "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "Pop A Wheelie \ud83d\ude2c",
-    "v": 17147892,
-    "q": "what if animation story"
-   },
-   {
-    "t": "Half Court Legend \ud83e\udd29",
-    "v": 9736512,
-    "q": "what if animation story"
-   },
-   {
-    "t": "Kumbhkarn Men Are Brave \ud83e\udd7a\ud83d\udd25 | Khumbkarn Story \u26a1 #kumbhkarn #ytshorts #hanuman",
-    "v": 2337207,
-    "q": "what if animation story"
-   },
-   {
-    "t": "Everytime You CRACK, You Get TALLER  #animation #animatry #3danimation #funny #c",
-    "v": 2201834,
-    "q": "what if animation story"
-   },
-   {
-    "t": "Cinderella is the REAL Evil Stepsister! #steps #fairytale #fairygodmother #disne",
-    "v": 1388549,
-    "q": "what if animation story"
-   },
-   {
-    "t": "The most painful game of Hikaru's life \ud83d\ude2d #chess #hikarunakamura #chessshorts #pa",
-    "v": 1271507,
-    "q": "what if animation story"
-   },
-   {
-    "t": "What If You Were Born in Bangladesh? \ud83c\udde7\ud83c\udde9 |#shorts #bangladesh #viral #animation",
-    "v": 902794,
-    "q": "what if animation story"
-   },
-   {
-    "t": "On Jupiter everyone is a kies key! #roblox #animation",
-    "v": 622819,
-    "q": "what if animation story"
    }
   ],
   "rules": [
@@ -1697,12 +1818,12 @@
   ],
   "rules_ts": "2026-12-08T03:16:06.312268",
   "analyses": [
-   "**Hook (First 3s):** Establishes a chilling urban legend: *\"In this town, when someone knocks after dark, you never open the door.\"*\n\n**Pacing:** Fast-paced and urgent, averaging quick cuts every 1\u20132 seconds.\n\n**Visual Style:** 3D Roblox-style blocky animation combined with eerie lighting and body-horror distortions (stretched necks, sharp teeth).\n\n**Story Structure:** Standard short-form horror\u2014Rule Setup $\\rightarrow$ Suspicion $\\rightarrow$ Reveal $\\rightarrow$ Chase Climax $\\rightarrow$ Resolution.\n\n**Twist/Ending:** The mom inside was the imposter monster all along; the real mom was locke",
    "* **Hook:** A high-concept premise opens immediately: lifting a wheel during a race transforms you into your favorite MotoGP rider.\n* **Pacing:** Rapid and energetic, averaging 1.5 to 3 seconds per cut to mirror racing momentum.\n* **Visual Style:** Roblox-inspired 3D animation featuring authentic MotoGP gear/liveries, vibrant lighting, bold captions, and cinematic track angles.\n* **Story Structure:** Classic underdog narrative\u2014establishing Noah\u2019s mock-worthy habit of braking early, the Town Grand Prix confrontation, and a climactic duel.\n* **Twist & Ending:** Extreme braking lifts Noah's *rear",
    "Here is a summary analysis of the video:\n\n* **First 3-Seconds Hook:** Establishes an intriguing fantasy premise instantly: *\"In this world, everyone\u2019s biggest fear physically follows right behind them.\"*\n* **Pacing:** Fast-paced, averaging **1\u20132 seconds per cut** to match the rapid narrative rhythm.\n* **Visual Style:** Vibrant 3D Roblox-style block animation with dynamic camera moves and prominent caption overlays.\n* **Story Structure:** Setup (world rules) $\\rightarrow$ Escalation (sister's growing fear) $\\rightarrow$ Climax (dark tunnel confrontation) $\\rightarrow$ Resolution.\n* **Twist/Endi",
    "Here is the analysis:\n\n* **First-3-Seconds Hook:** A tiny knight tumbles off a giant horse, instantly setting up the humorous \"small hero\" theme.\n* **Pacing:** Fast and dynamic, averaging roughly 1.5 seconds per cut.\n* **Visual Style:** Expressive 2D cartoon animation with vibrant colors and classic fantasy storybook aesthetics.\n* **Story Structure:** Underdog arc: mock small size $\\rightarrow$ face challenge $\\rightarrow$ leverage small size $\\rightarrow$ hero\u2019s reward.\n* **Twist/Ending:** Giant knights fail to batter down the locked tower, but the tiny knight crawls through a stone crack to ",
    "Here is the breakdown of the video:\n\n* **First-3-Seconds Hook:** Starts with a mysterious premise\u2014a three-story school elevator featuring an impossible fourth-floor button.\n* **Pacing:** Fast and punchy, averaging 1\u20132 seconds per cut to maintain high tension.\n* **Visual Style:** Roblox-inspired 3D animation utilizing dramatic, dark lighting and creepy shadows.\n* **Story Structure:** Classic urban legend setup: rule established $\\rightarrow$ rule broken $\\rightarrow$ terrifying encounter $\\rightarrow$ eerie fallout.\n* **Twist / Ending:** A faceless teacher on the hidden floor writes the protago",
-   "**Hook (0\u20133s):** Starts instantly with dynamic game action and loud excitement: \"FINALLY BOUGHT A HELICOPTER!\" \n\n**Pacing:** Rapid, averaging ~3 seconds per scene cut to hold short-form attention across 16 seconds.\n\n**Visual Style:** Bright, cartoonish 3D mobile sandbox graphics featuring animated text overlays, expressive voiceovers, and a colorful avatar.\n\n**Story Structure:** Setup (purchasing helicopter) $\\rightarrow$ Flexing (\"King of the Sky\") $\\rightarrow$ Mistake (pressing eject) $\\rightarrow$ Safe landing $\\rightarrow$ Climax.\n\n**Twist/Ending:** Just after surviving the high fall, the"
+   "**Hook (0\u20133s):** Starts instantly with dynamic game action and loud excitement: \"FINALLY BOUGHT A HELICOPTER!\" \n\n**Pacing:** Rapid, averaging ~3 seconds per scene cut to hold short-form attention across 16 seconds.\n\n**Visual Style:** Bright, cartoonish 3D mobile sandbox graphics featuring animated text overlays, expressive voiceovers, and a colorful avatar.\n\n**Story Structure:** Setup (purchasing helicopter) $\\rightarrow$ Flexing (\"King of the Sky\") $\\rightarrow$ Mistake (pressing eject) $\\rightarrow$ Safe landing $\\rightarrow$ Climax.\n\n**Twist/Ending:** Just after surviving the high fall, the",
+   "Here is a concise breakdown of the video:\n\n* **Hook (0\u20133s):** A parrot flies in holding Manila tamarind fruit and drops it near a woman sweeping outside her home.  \n* **Pacing:** Fast-paced montage averaging **1\u20132 seconds per cut**, quickly moving through a multi-year timeline.  \n* **Visual Style:** Warm, Ghibli-inspired 2D anime aesthetic showcasing vibrant rural Indian countryside life.  \n* **Story Structure:** Linear life-cycle arc\u2014discovery, seed planting, time-lapse growth, farming, harvest, market sale, and final rest.  \n* **Ending:** A heartwarming full-circle moment where the parrot re"
   ]
  }
 }
