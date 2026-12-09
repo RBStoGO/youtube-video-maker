@@ -233,6 +233,12 @@
    "ok": true,
    "time": "2026-12-08 08:04 UTC",
    "msg": "The Camera That Erases Everything It Photographs (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-09 00:26 UTC",
+   "msg": "What If a Golden Key Unlocked Dirty Secrets? (private)"
   }
  ],
  "videos": [
@@ -1679,16 +1685,170 @@
     "score": 8.2,
     "approved": true
    }
+  },
+  {
+   "title": "What If a Golden Key Unlocked Dirty Secrets?",
+   "url": "https://youtube.com/shorts/Y2K58UBFBn0",
+   "privacy": "private",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T00:38:23.225920",
+   "id": "Y2K58UBFBn0",
+   "voice": "en-GB-RyanNeural",
+   "style": {
+    "category": "school or work",
+    "hook": "countdown or rule",
+    "ending": "cliffhanger",
+    "mood": "chaotic",
+    "format": "in this world"
+   },
+   "hook": "In this world, a golden key unlocks secrets.",
+   "scenes": 16,
+   "thumb": "DO NOT TURN",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": true,
+   "desc1": "In this world, a golden key unlocks dangerous vault secrets. When Leo and Maya use it inside the bank, shocking truths r",
+   "hero": "golden key",
+   "held": false,
+   "gate": {
+    "approved": true,
+    "reasons": [],
+    "warnings": [],
+    "vision": [
+     {
+      "match": 8,
+      "subject_visible": true,
+      "problems": []
+     },
+     {
+      "match": 2,
+      "subject_visible": true,
+      "problems": [
+       "Visual does not show gold bars turning into trash",
+       "Sign text on the left is cropped and unreadable"
+      ]
+     },
+     {
+      "match": 3,
+      "subject_visible": true,
+      "problems": [
+       "No locker doors are shown in the frame",
+       "Green character is holding the key instead of Leo turning it in a lock"
+      ]
+     },
+     {
+      "match": 3,
+      "subject_visible": true,
+      "problems": [
+       "The folder held by the character is blue instead of red"
+      ]
+     },
+     {
+      "match": 5,
+      "subject_visible": true,
+      "problems": [
+       "Character is turned around facing backward, but no lock or turning action is shown"
+      ]
+     },
+     {
+      "match": 6,
+      "subject_visible": true,
+      "problems": [
+       "Visual does not clearly portray breaking free or staying trapped"
+      ]
+     }
+    ],
+    "metrics": {
+     "length_s": 46.7,
+     "freeze_s": 0.8,
+     "loudness": -16.4,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 7.4,
+      "decision": "revise",
+      "reason": "The subject score is below the required threshold of 7 due to visual mismatches and the main subject disappearing across multiple scenes.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 39,
+       "subject_visible": 1.0,
+       "cameras": 11,
+       "impacts": 4
+      }
+     },
+     {
+      "round": 2,
+      "score": 8.6,
+      "decision": "approve",
+      "reason": "The draft score improved from 7.4 to 8.6 with all core metrics scoring 8 or higher and no automatic blockers.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 39,
+       "subject_visible": 1.0,
+       "cameras": 11,
+       "impacts": 4
+      }
+     }
+    ],
+    "score": 8.6,
+    "approved": true
+   }
   }
  ],
- "updated": "2026-12-08 08:04 UTC",
+ "updated": "2026-12-09 00:26 UTC",
  "quota": {
   "date": "2026-12-08",
-  "used": 1802
+  "used": 3604
  },
- "last_voice": "en-US-BrianNeural",
+ "last_voice": "en-GB-RyanNeural",
  "learn": {
   "market": [
+   {
+    "t": "In This Town Huss Meme \ud83c\udf54 Roblox Animation",
+    "v": 324711,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "VNG vs New Roblox: Which One Wins? \ud83e\udd2f #roblox #animation",
+    "v": 107105,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "The Angel In My Class Slept Right Next To Me  #roblox #robloxstory #animation",
+    "v": 81667,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "The Jupiter Incident Was MY Fault \ud83d\udd11 #roblox #jupiter  #animation",
+    "v": 74167,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "How to Make Viral Roblox \"In This Town\" Shorts on Your Phone (100% Free)",
+    "v": 55222,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "2011 Jupiter Incident #robloxstory #shorts",
+    "v": 55165,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "Gojo...\ud83d\udfe3 #shorts #roblox #robloxanimation #inyourtown",
+    "v": 34667,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "1988 Roblox VS New Roblox, Ever Seen This?\ud83e\udd2f #roblox",
+    "v": 33441,
+    "q": "roblox style story animation"
+   },
    {
     "t": "From Tiny Seeds to a Bountiful Harvest! \ud83c\udf31\u2764\ufe0f | Manila Tamarind Farming | Village ",
     "v": 67158753,
@@ -1768,62 +1928,22 @@
     "t": "NEVER Press THIS Button in Chicken Gun Sandbox... \ud83c\udff0\u274c #shorts #chickengun",
     "v": 13331,
     "q": "never touch the button animation"
-   },
-   {
-    "t": "\u0412 \u042d\u0442\u043e\u043c \u041c\u0438\u0440\u0435 \u0421\u0430\u043c\u044b\u0439 \u0411\u043e\u043b\u044c\u0448\u043e\u0439 \u0421\u0442\u0440\u0430\u0445 \u0420\u0415\u0410\u041b\u0415\u041d! \ud83d\ude28\ud83d\udc7b #shorts #\u0448\u043e\u0440\u0442\u0441 #roblox #\u0440\u043e\u0431\u043b\u043e\u043a\u0441 #\u043f\u0440\u0438\u043a",
-    "v": 968243,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "Your talent is not measured by your size #animatedshort",
-    "v": 603259,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "How A Tiny Cockroach Made Him King Of The Prison \ud83d\ude02\ud83d\udc51 #shorts #animation #funny #v",
-    "v": 340638,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "In This World, Men Get Pregnant (Part 2) \ud83d\udc80",
-    "v": 266169,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "He Hid His Parents Under the Floor \ud83d\ude33\ud83d\udc74 #history #shorts",
-    "v": 265591,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "Where did the day go?? \ud83d\udc80 #relatable #napping  #couples #storytime #funnyshorts #",
-    "v": 153327,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "O Duende que Aterrorizou a Escola! \ud83c\udf40\ud83d\ude31#shorts #stpatricksday #leprechaun",
-    "v": 107266,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "The Fridge Guy",
-    "v": 78251,
-    "q": "animated storytime funny shorts"
    }
   ],
   "rules": [
-   "Focus on phone or camera concepts, as they generated the highest view and like counts. (weak evidence)",
-   "Incorporate erasing or deletion themes, as titles containing 'Erased' achieved the highest scores. (weak evidence)",
-   "Start titles with 'What If' rather than 'This', because 'This' titles received zero views. (weak evidence)",
-   "Avoid shadow, step, hiccup, or mirror concepts, as they yielded zero likes. (weak evidence)"
+   "Start titles with 'What If' rather than 'This', because all 'This' titles received zero views. (weak evidence)",
+   "Focus on phone, camera, and erasing concepts, as they generated all likes and the highest view counts. (weak evidence)",
+   "Avoid shadow, step, hiccup, or mirror concepts, as they yielded zero likes despite getting views. (weak evidence)",
+   "Avoid using 'never touch' or 'in this town' formats, as all tested instances resulted in 1 or 0 views. (weak evidence)"
   ],
-  "rules_ts": "2026-12-08T03:16:06.312268",
+  "rules_ts": "2026-12-09T00:27:25.861079",
   "analyses": [
-   "* **Hook:** A high-concept premise opens immediately: lifting a wheel during a race transforms you into your favorite MotoGP rider.\n* **Pacing:** Rapid and energetic, averaging 1.5 to 3 seconds per cut to mirror racing momentum.\n* **Visual Style:** Roblox-inspired 3D animation featuring authentic MotoGP gear/liveries, vibrant lighting, bold captions, and cinematic track angles.\n* **Story Structure:** Classic underdog narrative\u2014establishing Noah\u2019s mock-worthy habit of braking early, the Town Grand Prix confrontation, and a climactic duel.\n* **Twist & Ending:** Extreme braking lifts Noah's *rear",
-   "Here is a summary analysis of the video:\n\n* **First 3-Seconds Hook:** Establishes an intriguing fantasy premise instantly: *\"In this world, everyone\u2019s biggest fear physically follows right behind them.\"*\n* **Pacing:** Fast-paced, averaging **1\u20132 seconds per cut** to match the rapid narrative rhythm.\n* **Visual Style:** Vibrant 3D Roblox-style block animation with dynamic camera moves and prominent caption overlays.\n* **Story Structure:** Setup (world rules) $\\rightarrow$ Escalation (sister's growing fear) $\\rightarrow$ Climax (dark tunnel confrontation) $\\rightarrow$ Resolution.\n* **Twist/Endi",
    "Here is the analysis:\n\n* **First-3-Seconds Hook:** A tiny knight tumbles off a giant horse, instantly setting up the humorous \"small hero\" theme.\n* **Pacing:** Fast and dynamic, averaging roughly 1.5 seconds per cut.\n* **Visual Style:** Expressive 2D cartoon animation with vibrant colors and classic fantasy storybook aesthetics.\n* **Story Structure:** Underdog arc: mock small size $\\rightarrow$ face challenge $\\rightarrow$ leverage small size $\\rightarrow$ hero\u2019s reward.\n* **Twist/Ending:** Giant knights fail to batter down the locked tower, but the tiny knight crawls through a stone crack to ",
    "Here is the breakdown of the video:\n\n* **First-3-Seconds Hook:** Starts with a mysterious premise\u2014a three-story school elevator featuring an impossible fourth-floor button.\n* **Pacing:** Fast and punchy, averaging 1\u20132 seconds per cut to maintain high tension.\n* **Visual Style:** Roblox-inspired 3D animation utilizing dramatic, dark lighting and creepy shadows.\n* **Story Structure:** Classic urban legend setup: rule established $\\rightarrow$ rule broken $\\rightarrow$ terrifying encounter $\\rightarrow$ eerie fallout.\n* **Twist / Ending:** A faceless teacher on the hidden floor writes the protago",
    "**Hook (0\u20133s):** Starts instantly with dynamic game action and loud excitement: \"FINALLY BOUGHT A HELICOPTER!\" \n\n**Pacing:** Rapid, averaging ~3 seconds per scene cut to hold short-form attention across 16 seconds.\n\n**Visual Style:** Bright, cartoonish 3D mobile sandbox graphics featuring animated text overlays, expressive voiceovers, and a colorful avatar.\n\n**Story Structure:** Setup (purchasing helicopter) $\\rightarrow$ Flexing (\"King of the Sky\") $\\rightarrow$ Mistake (pressing eject) $\\rightarrow$ Safe landing $\\rightarrow$ Climax.\n\n**Twist/Ending:** Just after surviving the high fall, the",
-   "Here is a concise breakdown of the video:\n\n* **Hook (0\u20133s):** A parrot flies in holding Manila tamarind fruit and drops it near a woman sweeping outside her home.  \n* **Pacing:** Fast-paced montage averaging **1\u20132 seconds per cut**, quickly moving through a multi-year timeline.  \n* **Visual Style:** Warm, Ghibli-inspired 2D anime aesthetic showcasing vibrant rural Indian countryside life.  \n* **Story Structure:** Linear life-cycle arc\u2014discovery, seed planting, time-lapse growth, farming, harvest, market sale, and final rest.  \n* **Ending:** A heartwarming full-circle moment where the parrot re"
+   "Here is a concise breakdown of the video:\n\n* **Hook (0\u20133s):** A parrot flies in holding Manila tamarind fruit and drops it near a woman sweeping outside her home.  \n* **Pacing:** Fast-paced montage averaging **1\u20132 seconds per cut**, quickly moving through a multi-year timeline.  \n* **Visual Style:** Warm, Ghibli-inspired 2D anime aesthetic showcasing vibrant rural Indian countryside life.  \n* **Story Structure:** Linear life-cycle arc\u2014discovery, seed planting, time-lapse growth, farming, harvest, market sale, and final rest.  \n* **Ending:** A heartwarming full-circle moment where the parrot re",
+   "Here is the breakdown of the video:\n\n*   **Hook (0:00\u20130:03):** Contrasts carefree partygoers with the protagonist intensely grinding food-wrapping skills.\n*   **Pacing:** Rapid-fire cuts averaging **0.8 to 1.5 seconds per shot** to maintain high energy.\n*   **Visual Style:** Bright, blocky 3D Roblox-inspired aesthetic with dramatic, anime-style action framing.\n*   **Story Structure:** Anime training arc: intense prep \u2192 interview failure \u2192 retraining \u2192 epic rush-hour triumph.\n*   **Twist/Ending:** The final tossed meal lands cleanly in the Mayor\u2019s hands, capped by the protagonist\u2019s smug catchph",
+   "**Hook:** Prominently presents \"VNG ROBLOX vs NEW ROBLOX\" alongside a shocked classic Noob avatar.  \n\n**Pacing:** Ultra-fast, averaging 1\u20132 seconds per cut.  \n\n**Visual Style:** Simple 2D animated avatars on a 3D baseplate, using clean UI graphics, game thumbnails, and expressive faces.  \n\n**Story Structure:** A head-to-head feature comparison (game selection, voice chat, web browsing, time limits, logo design).  \n\n**Ending:** Asks \"WHO WINS?\" with a dynamic voting meter inviting likes and subscriptions.  \n\n**Viewer Retention:** Compares a highly debated community topic using fast visual payof"
   ]
  }
 }
