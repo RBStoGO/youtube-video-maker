@@ -245,6 +245,12 @@
    "ok": true,
    "time": "2026-12-09 07:32 UTC",
    "msg": "Never delete speed with this phone camera (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-10 04:48 UTC",
+   "msg": "What If This Chest Could Clone Living Animals? (private)"
   }
  ],
  "videos": [
@@ -1927,17 +1933,164 @@
     ],
     "score": 9.6,
     "approved": true
+   },
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "What If This Chest Could Clone Living Animals?",
+   "url": "https://youtube.com/shorts/UUsL7-PKiX0",
+   "privacy": "private",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T04:57:07.490112",
+   "id": "UUsL7-PKiX0",
+   "voice": "en-US-MichelleNeural",
+   "style": {
+    "category": "animals",
+    "hook": "bold claim",
+    "ending": "cliffhanger",
+    "mood": "funny",
+    "format": "this guy found"
+   },
+   "hook": "This iron chest duplicates any living animal.",
+   "scenes": 16,
+   "thumb": "TWO OF THEM?!",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": true,
+   "desc1": "A mysterious iron chest can clone any living animal put inside. After duplicating pets, Leo makes a risky decision to st",
+   "hero": "chest",
+   "held": false,
+   "gate": {
+    "approved": true,
+    "reasons": [],
+    "warnings": [],
+    "vision": [
+     {
+      "match": 7,
+      "subject_visible": true,
+      "problems": [
+       "The chest looks wooden rather than iron and is standing upright unnaturally."
+      ]
+     },
+     {
+      "match": 1,
+      "subject_visible": true,
+      "problems": [
+       "No cats are shown in the frame.",
+       "The character is standing on top of the chest instead of showing cats jumping."
+      ]
+     },
+     {
+      "match": 2,
+      "subject_visible": true,
+      "problems": [
+       "No turtles are visible in the image.",
+       "The character is not placing anything into the chest."
+      ]
+     },
+     {
+      "match": 2,
+      "subject_visible": true,
+      "problems": [
+       "The character is standing next to the chest instead of climbing inside to fix hinges."
+      ]
+     },
+     {
+      "match": 1,
+      "subject_visible": true,
+      "problems": [
+       "Only one character is visible instead of two matching Leos.",
+       "The setting is a green grid room rather than a sidewalk.",
+       "There is a visual rendering glitch on the character's face."
+      ]
+     },
+     {
+      "match": 6,
+      "subject_visible": true,
+      "problems": [
+       "No pet or cloned character is shown to illustrate the prompt choice."
+      ]
+     }
+    ],
+    "metrics": {
+     "length_s": 50.9,
+     "freeze_s": 0,
+     "loudness": -15.7,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 8.0,
+      "decision": "approve",
+      "reason": "The draft meets all metric thresholds with no automatic blockers and strong scores across hook, subject, alignment, and story.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 42,
+       "subject_visible": 1.0,
+       "cameras": 12,
+       "impacts": 3
+      }
+     }
+    ],
+    "score": 8.0,
+    "approved": true
    }
   }
  ],
- "updated": "2026-12-09 07:32 UTC",
+ "updated": "2026-12-10 04:48 UTC",
  "quota": {
-  "date": "2026-12-08",
-  "used": 5406
+  "date": "2026-12-09",
+  "used": 1802
  },
- "last_voice": "en-US-EricNeural",
+ "last_voice": "en-US-MichelleNeural",
  "learn": {
   "market": [
+   {
+    "t": "Half Court Legend \ud83e\udd29",
+    "v": 10135106,
+    "q": "what if animation story"
+   },
+   {
+    "t": "Everytime You CRACK, You Get TALLER  #animation #animatry #3danimation #funny #c",
+    "v": 2207974,
+    "q": "what if animation story"
+   },
+   {
+    "t": "What If You Were Born in Bangladesh? \ud83c\udde7\ud83c\udde9 |#shorts #bangladesh #viral #animation",
+    "v": 949499,
+    "q": "what if animation story"
+   },
+   {
+    "t": "If Your Dog Ever Hides Under Your Bed\u2026 GET UNDER THERE WITH HIM",
+    "v": 835757,
+    "q": "what if animation story"
+   },
+   {
+    "t": "On Jupiter everyone is a kies key! #roblox #animation",
+    "v": 703050,
+    "q": "what if animation story"
+   },
+   {
+    "t": "What If Yoriichi Killed Muzan?",
+    "v": 566978,
+    "q": "what if animation story"
+   },
+   {
+    "t": "Why Tal\u2019s kid is actually a genius \ud83e\udde0 #chess #shorts",
+    "v": 465029,
+    "q": "what if animation story"
+   },
+   {
+    "t": "What If Aliens Landed In Punjab? \ud83d\udc7d\ud83d\ude9c #whatif #animation",
+    "v": 382841,
+    "q": "what if animation story"
+   },
    {
     "t": "Nvidia ceo real story \ud83d\udc40",
     "v": 620368,
@@ -2017,62 +2170,22 @@
     "t": "1988 Roblox VS New Roblox, Ever Seen This?\ud83e\udd2f #roblox",
     "v": 33441,
     "q": "roblox style story animation"
-   },
-   {
-    "t": "From Tiny Seeds to a Bountiful Harvest! \ud83c\udf31\u2764\ufe0f | Manila Tamarind Farming | Village ",
-    "v": 67158753,
-    "q": "in this village animation"
-   },
-   {
-    "t": "\ud83c\udf33\ud83c\udf48 Growing a Guava Orchard & Selling Fresh Fruits! \u2764\ufe0f Village Life ASMR #Ghibli ",
-    "v": 9965084,
-    "q": "in this village animation"
-   },
-   {
-    "t": "90s Indian Village Atta Chakki \ud83c\udf3e| Ghibli ASMR #shorts",
-    "v": 8294714,
-    "q": "in this village animation"
-   },
-   {
-    "t": "The Night Grandma\u2019s Little Food Stall Became Famous\u2764\ufe0f | 1990s Amritsari Aloo Kul",
-    "v": 5182735,
-    "q": "in this village animation"
-   },
-   {
-    "t": "Indian Village Postman \ud83d\udeb2 |  \u091c\u092c \u0917\u093e\u0901\u0935 \u092e\u0947\u0902 \u091a\u093f\u091f\u094d\u0920\u093f\u092f\u093e\u0901 \u0939\u0940 \u0938\u092c \u0915\u0941\u091b \u0939\u0941\u0906 \u0915\u0930\u0924\u0940 \u0925\u0940\u0902 \ud83d\udcee90s no",
-    "v": 3629185,
-    "q": "in this village animation"
-   },
-   {
-    "t": "90s Indian Village \u092e\u0947\u0902 \u091a\u093e\u0915\u0942 \u091b\u0941\u0930\u0940 \u0924\u0947\u091c \u0915\u0930\u0928\u0947 \u0935\u093e\u0932\u093e \u0930\u093e\u092e\u0942 \ud83d\ude02 | Ghibli Nostalgia ASMR #s",
-    "v": 3199936,
-    "q": "in this village animation"
-   },
-   {
-    "t": "How Did We Spend Winter Days in the 80s? \ud83e\udd79 From Fog to Quilt #wintervibes #desil",
-    "v": 2533977,
-    "q": "in this village animation"
-   },
-   {
-    "t": "A Cozy Winter Morning & a Carpenter's Wooden Masterpiece! \u2744\ufe0f\u2764\ufe0f | 90s Village Lif",
-    "v": 2526646,
-    "q": "in this village animation"
    }
   ],
   "rules": [
-   "Start titles with 'What If' rather than 'This', because all 'This' titles received zero views. (weak evidence)",
-   "Focus on phone, camera, and erasing concepts, as they generated all likes and the highest view counts. (weak evidence)",
-   "Avoid shadow, step, hiccup, or mirror concepts, as they yielded zero likes despite getting views. (weak evidence)",
-   "Avoid using 'never touch' or 'in this town' formats, as all tested instances resulted in 1 or 0 views. (weak evidence)"
+   "Start titles with 'What If' instead of 'This', as all 'This' titles generated zero views. (weak evidence)",
+   "Focus on phone, camera, and erasing concepts, which generated all channel likes and highest view counts. (weak evidence)",
+   "Avoid shadow, step, hiccup, or mirror concepts, as they received zero likes despite getting views. (weak evidence)",
+   "Avoid using 'never touch' or 'in this town' formats, as all tested instances received one or zero views. (weak evidence)"
   ],
-  "rules_ts": "2026-12-09T00:27:25.861079",
+  "rules_ts": "2026-12-10T04:49:46.238312",
   "analyses": [
-   "**Hook (0\u20133s):** Starts instantly with dynamic game action and loud excitement: \"FINALLY BOUGHT A HELICOPTER!\" \n\n**Pacing:** Rapid, averaging ~3 seconds per scene cut to hold short-form attention across 16 seconds.\n\n**Visual Style:** Bright, cartoonish 3D mobile sandbox graphics featuring animated text overlays, expressive voiceovers, and a colorful avatar.\n\n**Story Structure:** Setup (purchasing helicopter) $\\rightarrow$ Flexing (\"King of the Sky\") $\\rightarrow$ Mistake (pressing eject) $\\rightarrow$ Safe landing $\\rightarrow$ Climax.\n\n**Twist/Ending:** Just after surviving the high fall, the",
-   "Here is a concise breakdown of the video:\n\n* **Hook (0\u20133s):** A parrot flies in holding Manila tamarind fruit and drops it near a woman sweeping outside her home.  \n* **Pacing:** Fast-paced montage averaging **1\u20132 seconds per cut**, quickly moving through a multi-year timeline.  \n* **Visual Style:** Warm, Ghibli-inspired 2D anime aesthetic showcasing vibrant rural Indian countryside life.  \n* **Story Structure:** Linear life-cycle arc\u2014discovery, seed planting, time-lapse growth, farming, harvest, market sale, and final rest.  \n* **Ending:** A heartwarming full-circle moment where the parrot re",
    "Here is the breakdown of the video:\n\n*   **Hook (0:00\u20130:03):** Contrasts carefree partygoers with the protagonist intensely grinding food-wrapping skills.\n*   **Pacing:** Rapid-fire cuts averaging **0.8 to 1.5 seconds per shot** to maintain high energy.\n*   **Visual Style:** Bright, blocky 3D Roblox-inspired aesthetic with dramatic, anime-style action framing.\n*   **Story Structure:** Anime training arc: intense prep \u2192 interview failure \u2192 retraining \u2192 epic rush-hour triumph.\n*   **Twist/Ending:** The final tossed meal lands cleanly in the Mayor\u2019s hands, capped by the protagonist\u2019s smug catchph",
    "**Hook:** Prominently presents \"VNG ROBLOX vs NEW ROBLOX\" alongside a shocked classic Noob avatar.  \n\n**Pacing:** Ultra-fast, averaging 1\u20132 seconds per cut.  \n\n**Visual Style:** Simple 2D animated avatars on a 3D baseplate, using clean UI graphics, game thumbnails, and expressive faces.  \n\n**Story Structure:** A head-to-head feature comparison (game selection, voice chat, web browsing, time limits, logo design).  \n\n**Ending:** Asks \"WHO WINS?\" with a dynamic voting meter inviting likes and subscriptions.  \n\n**Viewer Retention:** Compares a highly debated community topic using fast visual payof",
    "Here is a summary of the video's key elements:\n\n* **Hook (0:00\u20130:03):** Begins with an outrageous claim about defeating a spy, playing *GTA 6*, and saving a trillion-dollar company and marriage.\n* **Pacing:** Fast-paced, averaging 1\u20132 seconds per cut to maintain high energy.\n* **Visual Style:** Stick-figure animations featuring real-face cutouts (caricature/meme style) with dynamic, bold text overlays.\n* **Story Structure:** Problem (busy CEO wants to play *GTA 6*) \u2192 Scheme (feed fake secrets to a spy to get intentionally fired) \u2192 Climax (binge-game for 2 weeks) \u2192 Resolution (expose fake leak,",
-   "Here is a breakdown of the video:\n\n* **Hook:** A intriguing mystery\u2014a young engineer intentionally built a bridge 6 inches too short.\n* **Pacing:** Fast-paced and energetic, averaging 1.5 to 2.5 seconds per cut.\n* **Visual Style:** Vibrant 2D anime-style animation featuring expressive characters, motion effects, and clear technical diagrams.\n* **Story Structure:** Setup (bridge race & mysterious gap) $\\rightarrow$ Conflict (ridicule & rising summer heat) $\\rightarrow$ Climax (rival bridge failure) $\\rightarrow$ Educational resolution.\n* **Twist/Ending:** Rising heat expands the steel gap perfe"
+   "Here is a breakdown of the video:\n\n* **Hook:** A intriguing mystery\u2014a young engineer intentionally built a bridge 6 inches too short.\n* **Pacing:** Fast-paced and energetic, averaging 1.5 to 2.5 seconds per cut.\n* **Visual Style:** Vibrant 2D anime-style animation featuring expressive characters, motion effects, and clear technical diagrams.\n* **Story Structure:** Setup (bridge race & mysterious gap) $\\rightarrow$ Conflict (ridicule & rising summer heat) $\\rightarrow$ Climax (rival bridge failure) $\\rightarrow$ Educational resolution.\n* **Twist/Ending:** Rising heat expands the steel gap perfe",
+   "Here\u2019s a breakdown of the video:\n\n* **Hook:** Instantly introduces a high-concept premise: scoring from half-court transforms players into Steph Curry.\n* **Pacing:** Rapid-fire cuts every 1\u20132 seconds, driving the narrative forward without downtime.\n* **Visual Style:** Roblox 3D animation featuring custom NBA avatars, dynamic camera angles, and high-contrast onscreen captions.\n* **Story Structure:** Underdog sports arc\u2014small protagonist Noah struggles against a dunking rival (\u201cLeBron\u201d), applies a backward towel-toss technique, and hits a game-winning buzzer-beater.\n* **Twist/Ending:** Noah turn",
+   "Here is the breakdown of the video:\n\n* **First 3-Seconds Hook:** Poses a high-concept hypothetical premise (*\"What if every time you got cracked, you grew 1 inch taller?\"*) paired with loud audio effects to immediately grab attention.\n* **Pacing:** Extremely rapid, averaging 1\u20132 seconds per cut to maintain high energy.\n* **Visual Style:** Bright, minimalist 2D animation featuring simplified stick-figure characters, bold text graphics, and clear visual indicators (height markers).\n* **Story Structure:** Problem (short height) $\\rightarrow$ Discovery $\\rightarrow$ Escalation (queue of people, mo"
   ]
  }
 }
