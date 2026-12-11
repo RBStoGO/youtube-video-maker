@@ -257,6 +257,12 @@
    "ok": true,
    "time": "2026-12-11 06:53 UTC",
    "msg": "What If a Scanner Erased Every Crime? (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-11 11:57 UTC",
+   "msg": "What If Your Alarm Clock Punched You Awake? (private)"
   }
  ],
  "videos": [
@@ -2151,17 +2157,165 @@
     ],
     "score": 8.2,
     "approved": true
+   },
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "What If Your Alarm Clock Punched You Awake?",
+   "url": "https://youtube.com/shorts/KFMC13pB0YY",
+   "privacy": "private",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T12:02:28.743248",
+   "id": "KFMC13pB0YY",
+   "voice": "en-US-AriaNeural",
+   "style": {
+    "category": "school or work",
+    "hook": "shocking event",
+    "ending": "reset",
+    "mood": "funny",
+    "format": "day in the life"
+   },
+   "hook": "A living alarm clock attacks lazy sleepers.",
+   "scenes": 16,
+   "thumb": "NO MORE SNOOZE",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": true,
+   "desc1": "A living alarm clock attacks lazy sleepers every single morning. Follow its aggressive routine as it brews chaos at home",
+   "hero": "clock",
+   "held": false,
+   "gate": {
+    "approved": true,
+    "reasons": [],
+    "warnings": [],
+    "vision": [
+     {
+      "match": 5,
+      "subject_visible": true,
+      "problems": [
+       "No lazy sleepers visible being attacked",
+       "Giant clock is floating awkwardly in the middle of the room"
+      ]
+     },
+     {
+      "match": 6,
+      "subject_visible": true,
+      "problems": [
+       "Clock is severely cropped on the right edge of the frame",
+       "The blue character Bob on the floor is mostly cut off on the right",
+       "No actual punching motion shown"
+      ]
+     },
+     {
+      "match": 4,
+      "subject_visible": true,
+      "problems": [
+       "Character is hovering inside the room rather than running out a front door",
+       "Text sign on the left wall is partially cut off"
+      ]
+     },
+     {
+      "match": 6,
+      "subject_visible": true,
+      "problems": [
+       "Character is standing still rather than marching",
+       "No sleepy office workers are shown in the room"
+      ]
+     },
+     {
+      "match": 3,
+      "subject_visible": true,
+      "problems": [
+       "There is no flying furniture anywhere in the frame"
+      ]
+     },
+     {
+      "match": 5,
+      "subject_visible": true,
+      "problems": [
+       "Clock is cropped at the bottom edge of the frame"
+      ]
+     }
+    ],
+    "metrics": {
+     "length_s": 48.5,
+     "freeze_s": 0,
+     "loudness": -16.6,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 7.6,
+      "decision": "approve",
+      "reason": "The draft passes all threshold requirements with no automatic blockers and all core scores at 7 or higher.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 42,
+       "subject_visible": 0.94,
+       "cameras": 12,
+       "impacts": 2
+      }
+     }
+    ],
+    "score": 7.6,
+    "approved": true
    }
   }
  ],
- "updated": "2026-12-11 06:53 UTC",
+ "updated": "2026-12-11 11:57 UTC",
  "quota": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "used": 1802
  },
- "last_voice": "en-AU-WilliamNeural",
+ "last_voice": "en-US-AriaNeural",
  "learn": {
   "market": [
+   {
+    "t": "90s Indian Village Atta Chakki \ud83c\udf3e| Ghibli ASMR #shorts",
+    "v": 9285624,
+    "q": "in this village animation"
+   },
+   {
+    "t": "Peaceful 90s Indian Village Evening \ud83c\udf05 Falling Ripe Mangoes & Riverside Train\ud83e\udd6d\ud83d\ude82#S",
+    "v": 5651627,
+    "q": "in this village animation"
+   },
+   {
+    "t": "One Man's Brilliant Idea Saved an Entire Village \u2764\ufe0f | Traditional Bamboo Water W",
+    "v": 5072246,
+    "q": "in this village animation"
+   },
+   {
+    "t": "\ud83d\udc09 From One Dragon Fruit to a Huge Harvest! \ud83e\uddfa\ud83c\udf31 | Village Farming 4K | Dragon Frui",
+    "v": 4286759,
+    "q": "in this village animation"
+   },
+   {
+    "t": "Indian Village Postman \ud83d\udeb2 |  \u091c\u092c \u0917\u093e\u0901\u0935 \u092e\u0947\u0902 \u091a\u093f\u091f\u094d\u0920\u093f\u092f\u093e\u0901 \u0939\u0940 \u0938\u092c \u0915\u0941\u091b \u0939\u0941\u0906 \u0915\u0930\u0924\u0940 \u0925\u0940\u0902 \ud83d\udcee90s no",
+    "v": 3761920,
+    "q": "in this village animation"
+   },
+   {
+    "t": "90s Indian Village \u092e\u0947\u0902 \u091a\u093e\u0915\u0942 \u091b\u0941\u0930\u0940 \u0924\u0947\u091c \u0915\u0930\u0928\u0947 \u0935\u093e\u0932\u093e \u0930\u093e\u092e\u0942 \ud83d\ude02 | Ghibli Nostalgia ASMR #s",
+    "v": 3727342,
+    "q": "in this village animation"
+   },
+   {
+    "t": "Elephants Destroyed Their Farm, So They Built a Beehive Fence \ud83d\udc1d\ud83d\udc18 #GhibliStyle #a",
+    "v": 3586441,
+    "q": "in this village animation"
+   },
+   {
+    "t": "Homemade Kaju Paneer & Laccha Paratha | Beautiful Ghibli Village Cooking \ud83c\udf38 | Tin",
+    "v": 3485708,
+    "q": "in this village animation"
+   },
    {
     "t": "Half Court Legend \ud83e\udd29",
     "v": 10215897,
@@ -2241,46 +2395,6 @@
     "t": "What If Aliens Landed In Punjab? \ud83d\udc7d\ud83d\ude9c #whatif #animation",
     "v": 382841,
     "q": "what if animation story"
-   },
-   {
-    "t": "Nvidia ceo real story \ud83d\udc40",
-    "v": 620368,
-    "q": "stickman animation story"
-   },
-   {
-    "t": "Engineer Ne Pull 6 Inch Chhota Kyun Banaya? \ud83d\ude31\ud83d\udd25#stickman #animation #shorts",
-    "v": 60219,
-    "q": "stickman animation story"
-   },
-   {
-    "t": "Why Roman Soldiers Stood on Their Shields #animation #stickman #funny #history #",
-    "v": 57354,
-    "q": "stickman animation story"
-   },
-   {
-    "t": "Old Parents (90s) vs Modern Parents \ud83e\ude9f\u26bd The Broken Window Story",
-    "v": 49851,
-    "q": "stickman animation story"
-   },
-   {
-    "t": "One Dashcam stopped his Money Glitch \ud83d\udcb0\ud83e\udd11 #3danimation #animation #stickman #plott",
-    "v": 45054,
-    "q": "stickman animation story"
-   },
-   {
-    "t": "The Stickman Friends\u2019 Emotional Story \u2764\ufe0f\ud83e\udd7a#Stickman #StickmanAnimation #Emotional",
-    "v": 36855,
-    "q": "stickman animation story"
-   },
-   {
-    "t": "Mosquitoes Attack at Night \ud83d\ude02\ud83e\udd9f | Funny Stickman Cartoon Story \ud83e\udd23",
-    "v": 33633,
-    "q": "stickman animation story"
-   },
-   {
-    "t": "\ud83d\ude31 Clever Prisoner Escapes from Jail by Helicopter! \ud83d\ude81 | Stickman Cartoon Story #s",
-    "v": 31248,
-    "q": "stickman animation story"
    }
   ],
   "rules": [
@@ -2291,12 +2405,12 @@
   ],
   "rules_ts": "2026-12-11T06:53:58.274392",
   "analyses": [
-   "Here is a summary of the video's key elements:\n\n* **Hook (0:00\u20130:03):** Begins with an outrageous claim about defeating a spy, playing *GTA 6*, and saving a trillion-dollar company and marriage.\n* **Pacing:** Fast-paced, averaging 1\u20132 seconds per cut to maintain high energy.\n* **Visual Style:** Stick-figure animations featuring real-face cutouts (caricature/meme style) with dynamic, bold text overlays.\n* **Story Structure:** Problem (busy CEO wants to play *GTA 6*) \u2192 Scheme (feed fake secrets to a spy to get intentionally fired) \u2192 Climax (binge-game for 2 weeks) \u2192 Resolution (expose fake leak,",
-   "Here is a breakdown of the video:\n\n* **Hook:** A intriguing mystery\u2014a young engineer intentionally built a bridge 6 inches too short.\n* **Pacing:** Fast-paced and energetic, averaging 1.5 to 2.5 seconds per cut.\n* **Visual Style:** Vibrant 2D anime-style animation featuring expressive characters, motion effects, and clear technical diagrams.\n* **Story Structure:** Setup (bridge race & mysterious gap) $\\rightarrow$ Conflict (ridicule & rising summer heat) $\\rightarrow$ Climax (rival bridge failure) $\\rightarrow$ Educational resolution.\n* **Twist/Ending:** Rising heat expands the steel gap perfe",
    "Here\u2019s a breakdown of the video:\n\n* **Hook:** Instantly introduces a high-concept premise: scoring from half-court transforms players into Steph Curry.\n* **Pacing:** Rapid-fire cuts every 1\u20132 seconds, driving the narrative forward without downtime.\n* **Visual Style:** Roblox 3D animation featuring custom NBA avatars, dynamic camera angles, and high-contrast onscreen captions.\n* **Story Structure:** Underdog sports arc\u2014small protagonist Noah struggles against a dunking rival (\u201cLeBron\u201d), applies a backward towel-toss technique, and hits a game-winning buzzer-beater.\n* **Twist/Ending:** Noah turn",
    "Here is the breakdown of the video:\n\n* **First 3-Seconds Hook:** Poses a high-concept hypothetical premise (*\"What if every time you got cracked, you grew 1 inch taller?\"*) paired with loud audio effects to immediately grab attention.\n* **Pacing:** Extremely rapid, averaging 1\u20132 seconds per cut to maintain high energy.\n* **Visual Style:** Bright, minimalist 2D animation featuring simplified stick-figure characters, bold text graphics, and clear visual indicators (height markers).\n* **Story Structure:** Problem (short height) $\\rightarrow$ Discovery $\\rightarrow$ Escalation (queue of people, mo",
    "Here is the breakdown of the video:\n\n* **First 3-Seconds Hook:** Establishes a high-stakes fantasy rule: scoring from half-court turns you into Steph Curry.\n* **Pacing:** Rapid-fire cuts averaging 0.8\u20131.2 seconds per clip, perfectly synced to the fast voiceover.\n* **Visual Style:** 3D Roblox character animation featuring dynamic court cameras, vibrant colors, and bold, word-by-word caption overlays.\n* **Story Structure:** A classic underdog arc: world setup, struggle against an elite rival (LeBron), benching, epiphany, clutch game-winner, and aftermath.\n* **Twist/Ending:** Despite becoming Ste",
-   "Here is a breakdown of the video:\n\n* **First-3-seconds hook:** Poses a high-concept mystery prompt: *\"What if every time you got cracked, you grew 1 inch taller?\"* next to a locked \"KEEP OUT\" door.\n* **Pacing:** Ultra-fast, averaging **1.5 to 2 seconds per cut** to keep momentum high.\n* **Visual style:** Bright, colorful 2D stick-figure animation featuring bold text pop-ups and cartoonish sound effects.\n* **Story structure:** Progressive escalation\u2014from Jimmy's height insecurity, to local fame and monetization, to attempting a world record.\n* **Twist/Ending:** The secret inside was just Big Mi"
+   "Here is a breakdown of the video:\n\n* **First-3-seconds hook:** Poses a high-concept mystery prompt: *\"What if every time you got cracked, you grew 1 inch taller?\"* next to a locked \"KEEP OUT\" door.\n* **Pacing:** Ultra-fast, averaging **1.5 to 2 seconds per cut** to keep momentum high.\n* **Visual style:** Bright, colorful 2D stick-figure animation featuring bold text pop-ups and cartoonish sound effects.\n* **Story structure:** Progressive escalation\u2014from Jimmy's height insecurity, to local fame and monetization, to attempting a world record.\n* **Twist/Ending:** The secret inside was just Big Mi",
+   "Here is a breakdown of the video:\n\n* **Hook (0:00\u20130:03):** The mill owner opens his shop with a witty rhyming dialogue, instantly establishing a lighthearted, comedic tone.  \n* **Pacing:** Fast-paced cuts (roughly 1\u20132 seconds per shot), maintaining quick dynamic momentum between dialogue beats.  \n* **Visual Style:** Studio Ghibli-inspired 2D animation rich with warm colors, expressive character reactions, and authentic Indian village details.  \n* **Story Structure:** An episodic \"day-in-the-life\" narrative following the shopkeeper\u2019s humorous interactions with various eccentric villagers.  \n* *",
+   "Here is a concise breakdown of the video:\n\n* **First-3-Seconds Hook:** A serene twilight village scene instantly grabs attention when a giant mango suddenly snaps off a tree and plunges toward sleeping villagers.\n* **Pacing:** Fast, rhythmic jump cuts every 3 to 4 seconds, synced to sudden snap-and-thud audio cues.\n* **Visual Style:** 2D lo-fi digital illustration featuring cozy nostalgic lighting, detailed countryside elements, and warm lantern glows.\n* **Story Structure:** A repetitive, rhythmic loop building a gentle comic pattern.\n* **Twist / Ending:** Mangoes continuously drop right besid"
   ]
  }
 }
