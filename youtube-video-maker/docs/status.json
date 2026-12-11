@@ -251,6 +251,12 @@
    "ok": true,
    "time": "2026-12-10 04:48 UTC",
    "msg": "What If This Chest Could Clone Living Animals? (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-11 06:53 UTC",
+   "msg": "What If a Scanner Erased Every Crime? (private)"
   }
  ],
  "videos": [
@@ -2040,17 +2046,162 @@
     ],
     "score": 8.0,
     "approved": true
+   },
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "What If a Scanner Erased Every Crime?",
+   "url": "https://youtube.com/shorts/Ji2ZJQ4teL4",
+   "privacy": "private",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T07:00:23.346596",
+   "id": "Ji2ZJQ4teL4",
+   "voice": "en-AU-WilliamNeural",
+   "style": {
+    "category": "technology",
+    "hook": "bold claim",
+    "ending": "cliffhanger",
+    "mood": "chaotic",
+    "format": "in this town"
+   },
+   "hook": "In this town, a scanner erases crimes.",
+   "scenes": 16,
+   "thumb": "WHERE DOES IT GO",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": false,
+   "desc1": "In this town, a pocket scanner erases crimes for instant cash. Leo makes a fortune deleting stolen loot for criminals. B",
+   "hero": "pocket scanner",
+   "held": false,
+   "gate": {
+    "approved": true,
+    "reasons": [],
+    "warnings": [],
+    "vision": [
+     {
+      "match": 6,
+      "subject_visible": true,
+      "problems": [
+       "No visual representation of crime being erased"
+      ]
+     },
+     {
+      "match": 3,
+      "subject_visible": true,
+      "problems": [
+       "No green receipt or money visible"
+      ]
+     },
+     {
+      "match": 2,
+      "subject_visible": true,
+      "problems": [
+       "No car or blue pixels shown",
+       "Sign text on the left is cropped ('ME ZONE')"
+      ]
+     },
+     {
+      "match": 4,
+      "subject_visible": true,
+      "problems": [
+       "No bank vault door visible in frame"
+      ]
+     },
+     {
+      "match": 3,
+      "subject_visible": true,
+      "problems": [
+       "No loot or stomach rematerialization visual effect shown",
+       "Background sign text is cropped ('ISSION')"
+      ]
+     },
+     {
+      "match": 4,
+      "subject_visible": true,
+      "problems": [
+       "No cash dropping or vaporization effect visible"
+      ]
+     }
+    ],
+    "metrics": {
+     "length_s": 44.0,
+     "freeze_s": 0,
+     "loudness": -15.9,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 8.2,
+      "decision": "approve",
+      "reason": "First round score of 8.2 meets all quality standards with no blockers and core scores at 7 or higher.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 42,
+       "subject_visible": 0.94,
+       "cameras": 12,
+       "impacts": 3
+      }
+     }
+    ],
+    "score": 8.2,
+    "approved": true
    }
   }
  ],
- "updated": "2026-12-10 04:48 UTC",
+ "updated": "2026-12-11 06:53 UTC",
  "quota": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "used": 1802
  },
- "last_voice": "en-US-MichelleNeural",
+ "last_voice": "en-AU-WilliamNeural",
  "learn": {
   "market": [
+   {
+    "t": "Half Court Legend \ud83e\udd29",
+    "v": 10215897,
+    "q": "what if animation story"
+   },
+   {
+    "t": "Everytime You CRACK, You Get TALLER  #animation #animatry #3danimation #funny #c",
+    "v": 2208634,
+    "q": "what if animation story"
+   },
+   {
+    "t": "What If You Were Born in Bangladesh? \ud83c\udde7\ud83c\udde9 |#shorts #bangladesh #viral #animation",
+    "v": 966090,
+    "q": "what if animation story"
+   },
+   {
+    "t": "If Your Dog Ever Hides Under Your Bed\u2026 GET UNDER THERE WITH HIM",
+    "v": 839581,
+    "q": "what if animation story"
+   },
+   {
+    "t": "On Jupiter everyone is a kies key! #roblox #animation",
+    "v": 728650,
+    "q": "what if animation story"
+   },
+   {
+    "t": "Why Tal\u2019s kid is actually a genius \ud83e\udde0 #chess #shorts",
+    "v": 479696,
+    "q": "what if animation story"
+   },
+   {
+    "t": "What If Aliens Landed In Punjab? \ud83d\udc7d\ud83d\ude9c #whatif #animation",
+    "v": 392041,
+    "q": "what if animation story"
+   },
+   {
+    "t": "What If You Were Born in Morocco? \ud83c\uddf2\ud83c\udde6 #shorts  #animation #viral #morocco #funny",
+    "v": 368666,
+    "q": "what if animation story"
+   },
    {
     "t": "Half Court Legend \ud83e\udd29",
     "v": 10135106,
@@ -2130,62 +2281,22 @@
     "t": "\ud83d\ude31 Clever Prisoner Escapes from Jail by Helicopter! \ud83d\ude81 | Stickman Cartoon Story #s",
     "v": 31248,
     "q": "stickman animation story"
-   },
-   {
-    "t": "In This Town Huss Meme \ud83c\udf54 Roblox Animation",
-    "v": 324711,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "VNG vs New Roblox: Which One Wins? \ud83e\udd2f #roblox #animation",
-    "v": 107105,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "The Angel In My Class Slept Right Next To Me  #roblox #robloxstory #animation",
-    "v": 81667,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "The Jupiter Incident Was MY Fault \ud83d\udd11 #roblox #jupiter  #animation",
-    "v": 74167,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "How to Make Viral Roblox \"In This Town\" Shorts on Your Phone (100% Free)",
-    "v": 55222,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "2011 Jupiter Incident #robloxstory #shorts",
-    "v": 55165,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "Gojo...\ud83d\udfe3 #shorts #roblox #robloxanimation #inyourtown",
-    "v": 34667,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "1988 Roblox VS New Roblox, Ever Seen This?\ud83e\udd2f #roblox",
-    "v": 33441,
-    "q": "roblox style story animation"
    }
   ],
   "rules": [
-   "Start titles with 'What If' instead of 'This', as all 'This' titles generated zero views. (weak evidence)",
-   "Focus on phone, camera, and erasing concepts, which generated all channel likes and highest view counts. (weak evidence)",
-   "Avoid shadow, step, hiccup, or mirror concepts, as they received zero likes despite getting views. (weak evidence)",
-   "Avoid using 'never touch' or 'in this town' formats, as all tested instances received one or zero views. (weak evidence)"
+   "Start titles with 'What If' instead of 'This' or 'Never', as non-'What If' titles generated zero views. (weak evidence)",
+   "Focus on camera, phone, and erasing concepts, which generated all channel likes and highest views. (weak evidence)",
+   "Avoid shadow, step, hiccup, or mirror concepts, which received zero likes despite gaining views. (weak evidence)",
+   "Avoid 'never touch' and 'in this town' formats, as all tested instances got one or zero views. (weak evidence)"
   ],
-  "rules_ts": "2026-12-10T04:49:46.238312",
+  "rules_ts": "2026-12-11T06:53:58.274392",
   "analyses": [
-   "Here is the breakdown of the video:\n\n*   **Hook (0:00\u20130:03):** Contrasts carefree partygoers with the protagonist intensely grinding food-wrapping skills.\n*   **Pacing:** Rapid-fire cuts averaging **0.8 to 1.5 seconds per shot** to maintain high energy.\n*   **Visual Style:** Bright, blocky 3D Roblox-inspired aesthetic with dramatic, anime-style action framing.\n*   **Story Structure:** Anime training arc: intense prep \u2192 interview failure \u2192 retraining \u2192 epic rush-hour triumph.\n*   **Twist/Ending:** The final tossed meal lands cleanly in the Mayor\u2019s hands, capped by the protagonist\u2019s smug catchph",
-   "**Hook:** Prominently presents \"VNG ROBLOX vs NEW ROBLOX\" alongside a shocked classic Noob avatar.  \n\n**Pacing:** Ultra-fast, averaging 1\u20132 seconds per cut.  \n\n**Visual Style:** Simple 2D animated avatars on a 3D baseplate, using clean UI graphics, game thumbnails, and expressive faces.  \n\n**Story Structure:** A head-to-head feature comparison (game selection, voice chat, web browsing, time limits, logo design).  \n\n**Ending:** Asks \"WHO WINS?\" with a dynamic voting meter inviting likes and subscriptions.  \n\n**Viewer Retention:** Compares a highly debated community topic using fast visual payof",
    "Here is a summary of the video's key elements:\n\n* **Hook (0:00\u20130:03):** Begins with an outrageous claim about defeating a spy, playing *GTA 6*, and saving a trillion-dollar company and marriage.\n* **Pacing:** Fast-paced, averaging 1\u20132 seconds per cut to maintain high energy.\n* **Visual Style:** Stick-figure animations featuring real-face cutouts (caricature/meme style) with dynamic, bold text overlays.\n* **Story Structure:** Problem (busy CEO wants to play *GTA 6*) \u2192 Scheme (feed fake secrets to a spy to get intentionally fired) \u2192 Climax (binge-game for 2 weeks) \u2192 Resolution (expose fake leak,",
    "Here is a breakdown of the video:\n\n* **Hook:** A intriguing mystery\u2014a young engineer intentionally built a bridge 6 inches too short.\n* **Pacing:** Fast-paced and energetic, averaging 1.5 to 2.5 seconds per cut.\n* **Visual Style:** Vibrant 2D anime-style animation featuring expressive characters, motion effects, and clear technical diagrams.\n* **Story Structure:** Setup (bridge race & mysterious gap) $\\rightarrow$ Conflict (ridicule & rising summer heat) $\\rightarrow$ Climax (rival bridge failure) $\\rightarrow$ Educational resolution.\n* **Twist/Ending:** Rising heat expands the steel gap perfe",
    "Here\u2019s a breakdown of the video:\n\n* **Hook:** Instantly introduces a high-concept premise: scoring from half-court transforms players into Steph Curry.\n* **Pacing:** Rapid-fire cuts every 1\u20132 seconds, driving the narrative forward without downtime.\n* **Visual Style:** Roblox 3D animation featuring custom NBA avatars, dynamic camera angles, and high-contrast onscreen captions.\n* **Story Structure:** Underdog sports arc\u2014small protagonist Noah struggles against a dunking rival (\u201cLeBron\u201d), applies a backward towel-toss technique, and hits a game-winning buzzer-beater.\n* **Twist/Ending:** Noah turn",
-   "Here is the breakdown of the video:\n\n* **First 3-Seconds Hook:** Poses a high-concept hypothetical premise (*\"What if every time you got cracked, you grew 1 inch taller?\"*) paired with loud audio effects to immediately grab attention.\n* **Pacing:** Extremely rapid, averaging 1\u20132 seconds per cut to maintain high energy.\n* **Visual Style:** Bright, minimalist 2D animation featuring simplified stick-figure characters, bold text graphics, and clear visual indicators (height markers).\n* **Story Structure:** Problem (short height) $\\rightarrow$ Discovery $\\rightarrow$ Escalation (queue of people, mo"
+   "Here is the breakdown of the video:\n\n* **First 3-Seconds Hook:** Poses a high-concept hypothetical premise (*\"What if every time you got cracked, you grew 1 inch taller?\"*) paired with loud audio effects to immediately grab attention.\n* **Pacing:** Extremely rapid, averaging 1\u20132 seconds per cut to maintain high energy.\n* **Visual Style:** Bright, minimalist 2D animation featuring simplified stick-figure characters, bold text graphics, and clear visual indicators (height markers).\n* **Story Structure:** Problem (short height) $\\rightarrow$ Discovery $\\rightarrow$ Escalation (queue of people, mo",
+   "Here is the breakdown of the video:\n\n* **First 3-Seconds Hook:** Establishes a high-stakes fantasy rule: scoring from half-court turns you into Steph Curry.\n* **Pacing:** Rapid-fire cuts averaging 0.8\u20131.2 seconds per clip, perfectly synced to the fast voiceover.\n* **Visual Style:** 3D Roblox character animation featuring dynamic court cameras, vibrant colors, and bold, word-by-word caption overlays.\n* **Story Structure:** A classic underdog arc: world setup, struggle against an elite rival (LeBron), benching, epiphany, clutch game-winner, and aftermath.\n* **Twist/Ending:** Despite becoming Ste",
+   "Here is a breakdown of the video:\n\n* **First-3-seconds hook:** Poses a high-concept mystery prompt: *\"What if every time you got cracked, you grew 1 inch taller?\"* next to a locked \"KEEP OUT\" door.\n* **Pacing:** Ultra-fast, averaging **1.5 to 2 seconds per cut** to keep momentum high.\n* **Visual style:** Bright, colorful 2D stick-figure animation featuring bold text pop-ups and cartoonish sound effects.\n* **Story structure:** Progressive escalation\u2014from Jimmy's height insecurity, to local fame and monetization, to attempting a world record.\n* **Twist/Ending:** The secret inside was just Big Mi"
   ]
  }
 }
