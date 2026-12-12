@@ -269,6 +269,12 @@
    "ok": true,
    "time": "2026-12-12 06:51 UTC",
    "msg": "What If an Antique Clock Ate Stolen Art? (held back)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-12 12:13 UTC",
+   "msg": "What If a Glass Orb Stole Your Secrets? (private)"
   }
  ],
  "videos": [
@@ -2389,16 +2395,164 @@
     "score": 8.0,
     "approved": true
    }
+  },
+  {
+   "title": "What If a Glass Orb Stole Your Secrets?",
+   "url": "https://youtube.com/shorts/2E7ptBNaSX4",
+   "privacy": "private",
+   "date": "2026-12-12",
+   "ts": "2026-12-12T12:21:10.853782",
+   "id": "2E7ptBNaSX4",
+   "voice": "en-US-JennyNeural",
+   "style": {
+    "category": "rules or laws",
+    "hook": "countdown or rule",
+    "ending": "twist",
+    "mood": "chaotic",
+    "format": "in this village"
+   },
+   "hook": "In this village, a glass orb absorbs secrets.",
+   "scenes": 16,
+   "thumb": "WHOSE VOICE VANISHED?",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": true,
+   "desc1": "In a mysterious village, a glass orb steals your voice if you lie. When Leo's hidden truth gets broadcast to the entire ",
+   "hero": "orb",
+   "held": false,
+   "gate": {
+    "approved": true,
+    "reasons": [],
+    "warnings": [],
+    "vision": [
+     {
+      "match": 8,
+      "subject_visible": true,
+      "problems": []
+     },
+     {
+      "match": 8,
+      "subject_visible": true,
+      "problems": []
+     },
+     {
+      "match": 5,
+      "subject_visible": true,
+      "problems": [
+       "The town sign displaying the secret is missing from the visual."
+      ]
+     },
+     {
+      "match": 9,
+      "subject_visible": true,
+      "problems": [
+       "Text on the sign at the left edge is cropped."
+      ]
+     },
+     {
+      "match": 7,
+      "subject_visible": true,
+      "problems": [
+       "The red character looks calm rather than panicked."
+      ]
+     },
+     {
+      "match": 8,
+      "subject_visible": true,
+      "problems": []
+     }
+    ],
+    "metrics": {
+     "length_s": 53.0,
+     "freeze_s": 0,
+     "loudness": -16.5,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 7.5,
+      "decision": "revise",
+      "reason": "While core scores meet the baseline, alignment mismatches, missing subject continuity, and low detail keep this short from meeting our high production standard.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 47,
+       "subject_visible": 0.81,
+       "cameras": 12,
+       "impacts": 4
+      }
+     },
+     {
+      "round": 2,
+      "score": 8.5,
+      "decision": "approve",
+      "reason": "The score improved from 7.5 to 8.5 with zero automatic blockers and all core metrics exceeding the required threshold of 7.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 47,
+       "subject_visible": 1.0,
+       "cameras": 12,
+       "impacts": 4
+      }
+     }
+    ],
+    "score": 8.5,
+    "approved": true
+   }
   }
  ],
- "updated": "2026-12-12 06:51 UTC",
+ "updated": "2026-12-12 12:13 UTC",
  "quota": {
-  "date": "2026-12-11",
-  "used": 1904
+  "date": "2026-12-12",
+  "used": 1802
  },
- "last_voice": "en-GB-SoniaNeural",
+ "last_voice": "en-US-JennyNeural",
  "learn": {
   "market": [
+   {
+    "t": "QUERIA TODO EL PARQUE PARA ELLA... #roblox",
+    "v": 1618479,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "\u0d2a\u0d42\u0d1a\u0d4d\u0d1a \u0d38\u0d3e\u0d31\u0d3f\u0d28\u0d4d\u0d31\u0d46 \u0d15\u0d25 #viral #shortsvideo #trendingshorts #comedyvideo #videos #vira",
+    "v": 613943,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "In This Town Huss Meme \ud83c\udf54 Roblox Animation",
+    "v": 471227,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "Ranking The Best Bacon x Slender Animations",
+    "v": 450016,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "The Breathing Style World - Roblox Animation",
+    "v": 385870,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "Everyone Laughed at the Kid Who Thought He Was Gojo \ud83d\ude2d #gojo #gojoedit #jjk #robl",
+    "v": 213957,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "VNG vs New Roblox: Which One Wins? \ud83e\udd2f #roblox #animation",
+    "v": 125587,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "The Angel In My Class Slept Right Next To Me  #roblox #robloxstory #animation",
+    "v": 105237,
+    "q": "roblox style story animation"
+   },
    {
     "t": "QUERIA TODO EL PARQUE PARA ELLA... #roblox",
     "v": 1613667,
@@ -2478,46 +2632,6 @@
     "t": "Homemade Kaju Paneer & Laccha Paratha | Beautiful Ghibli Village Cooking \ud83c\udf38 | Tin",
     "v": 3485708,
     "q": "in this village animation"
-   },
-   {
-    "t": "Half Court Legend \ud83e\udd29",
-    "v": 10215897,
-    "q": "what if animation story"
-   },
-   {
-    "t": "Everytime You CRACK, You Get TALLER  #animation #animatry #3danimation #funny #c",
-    "v": 2208634,
-    "q": "what if animation story"
-   },
-   {
-    "t": "What If You Were Born in Bangladesh? \ud83c\udde7\ud83c\udde9 |#shorts #bangladesh #viral #animation",
-    "v": 966090,
-    "q": "what if animation story"
-   },
-   {
-    "t": "If Your Dog Ever Hides Under Your Bed\u2026 GET UNDER THERE WITH HIM",
-    "v": 839581,
-    "q": "what if animation story"
-   },
-   {
-    "t": "On Jupiter everyone is a kies key! #roblox #animation",
-    "v": 728650,
-    "q": "what if animation story"
-   },
-   {
-    "t": "Why Tal\u2019s kid is actually a genius \ud83e\udde0 #chess #shorts",
-    "v": 479696,
-    "q": "what if animation story"
-   },
-   {
-    "t": "What If Aliens Landed In Punjab? \ud83d\udc7d\ud83d\ude9c #whatif #animation",
-    "v": 392041,
-    "q": "what if animation story"
-   },
-   {
-    "t": "What If You Were Born in Morocco? \ud83c\uddf2\ud83c\udde6 #shorts  #animation #viral #morocco #funny",
-    "v": 368666,
-    "q": "what if animation story"
    }
   ],
   "rules": [
@@ -2529,12 +2643,12 @@
   ],
   "rules_ts": "2026-12-12T06:51:33.923254",
   "analyses": [
-   "Here is the breakdown of the video:\n\n* **First 3-Seconds Hook:** Establishes a high-stakes fantasy rule: scoring from half-court turns you into Steph Curry.\n* **Pacing:** Rapid-fire cuts averaging 0.8\u20131.2 seconds per clip, perfectly synced to the fast voiceover.\n* **Visual Style:** 3D Roblox character animation featuring dynamic court cameras, vibrant colors, and bold, word-by-word caption overlays.\n* **Story Structure:** A classic underdog arc: world setup, struggle against an elite rival (LeBron), benching, epiphany, clutch game-winner, and aftermath.\n* **Twist/Ending:** Despite becoming Ste",
-   "Here is a breakdown of the video:\n\n* **First-3-seconds hook:** Poses a high-concept mystery prompt: *\"What if every time you got cracked, you grew 1 inch taller?\"* next to a locked \"KEEP OUT\" door.\n* **Pacing:** Ultra-fast, averaging **1.5 to 2 seconds per cut** to keep momentum high.\n* **Visual style:** Bright, colorful 2D stick-figure animation featuring bold text pop-ups and cartoonish sound effects.\n* **Story structure:** Progressive escalation\u2014from Jimmy's height insecurity, to local fame and monetization, to attempting a world record.\n* **Twist/Ending:** The secret inside was just Big Mi",
    "Here is a breakdown of the video:\n\n* **Hook (0:00\u20130:03):** The mill owner opens his shop with a witty rhyming dialogue, instantly establishing a lighthearted, comedic tone.  \n* **Pacing:** Fast-paced cuts (roughly 1\u20132 seconds per shot), maintaining quick dynamic momentum between dialogue beats.  \n* **Visual Style:** Studio Ghibli-inspired 2D animation rich with warm colors, expressive character reactions, and authentic Indian village details.  \n* **Story Structure:** An episodic \"day-in-the-life\" narrative following the shopkeeper\u2019s humorous interactions with various eccentric villagers.  \n* *",
    "Here is a concise breakdown of the video:\n\n* **First-3-Seconds Hook:** A serene twilight village scene instantly grabs attention when a giant mango suddenly snaps off a tree and plunges toward sleeping villagers.\n* **Pacing:** Fast, rhythmic jump cuts every 3 to 4 seconds, synced to sudden snap-and-thud audio cues.\n* **Visual Style:** 2D lo-fi digital illustration featuring cozy nostalgic lighting, detailed countryside elements, and warm lantern glows.\n* **Story Structure:** A repetitive, rhythmic loop building a gentle comic pattern.\n* **Twist / Ending:** Mangoes continuously drop right besid",
    "Here is the breakdown of the video:\n\n* **First 3 Seconds Hook:** An entitled \"Karen\" character abruptly blocks a public park slide, instantly hooking viewers with mid-conflict drama.  \n* **Pacing:** Ultra-fast cut rate (averaging 1\u20132 seconds per cut) designed for short-form retention.  \n* **Visual Style:** 3D Roblox-style blocky animation featuring meme-inspired expressions, dynamic camera angles, and bold Spanish subtitles.  \n* **Story Structure:** Setup (playground confrontation) $\\rightarrow$ Escalation (argument over bad parenting and public rules) $\\rightarrow$ Climax (savage roasts).  \n*",
-   "Here is a breakdown of the video:\n\n* **3-Second Hook:** A fishmonger honks a bicycle horn, instantly transforming a street full of villagers into cats.\n* **Pacing:** Fast-paced, averaging **1.5 to 2 seconds per cut**, keeping narrative momentum high.\n* **Visual Style:** Vibrant, blocky 3D animation (Roblox aesthetic) set in a tropical Kerala village with dynamic Malayalam text overlays.\n* **Story Structure:** Establishes a magical world rule, introduces a thief conflict, escalates to a climax, and resolves with community triumph.\n* **Twist:** The mysterious mustache-man who bought fish was act"
+   "Here is a breakdown of the video:\n\n* **3-Second Hook:** A fishmonger honks a bicycle horn, instantly transforming a street full of villagers into cats.\n* **Pacing:** Fast-paced, averaging **1.5 to 2 seconds per cut**, keeping narrative momentum high.\n* **Visual Style:** Vibrant, blocky 3D animation (Roblox aesthetic) set in a tropical Kerala village with dynamic Malayalam text overlays.\n* **Story Structure:** Establishes a magical world rule, introduces a thief conflict, escalates to a climax, and resolves with community triumph.\n* **Twist:** The mysterious mustache-man who bought fish was act",
+   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** An entitled \"Karen\" character blocks a public slide claiming ownership, instantly introducing high-conflict comedy.\n* **Pacing:** Fast-paced, averaging cuts every **1 to 1.5 seconds** to match the energetic narration.\n* **Visual Style:** 3D Roblox-style animation featuring exaggerated character expressions, dynamic camera angles, and bold text captions.\n* **Story Structure:** Setup (park confrontation), Escalation (arguing over public rules and entitled parenting), and Climax/Punchline.\n* **Twist/Ending:** The young nephew delivers a ruthle",
+   "Here is a breakdown of the video:\n\n* **First-3-Seconds Hook:** Establishes an absurd premise\u2014whenever a fishmonger honks his bicycle horn, the entire town transforms into cats for five minutes.\n* **Pacing:** Fast-paced cuts every **1.5 to 2 seconds**, keeping visual energy high.\n* **Visual Style:** Bright, blocky, Roblox-inspired 3D animation set in a tropical coastal village.\n* **Story Structure:** Setup (magic horn rules) $\\rightarrow$ Conflict (a thief steals the horn to rob gold) $\\rightarrow$ Climax (a kitten stops the thief) $\\rightarrow$ Resolution. \n* **Twist/Ending:** The mysterious m"
   ]
  }
 }
