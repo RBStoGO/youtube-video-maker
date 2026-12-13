@@ -281,6 +281,12 @@
    "ok": true,
    "time": "2026-12-13 05:27 UTC",
    "msg": "What If Your Phone Camera Stole Every Color? (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-13 09:56 UTC",
+   "msg": "This lens erases everything it captures (held back)"
   }
  ],
  "videos": [
@@ -2639,17 +2645,180 @@
     ],
     "score": 8.5,
     "approved": false
+   },
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "This lens erases everything it captures",
+   "url": "",
+   "privacy": "held back",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T10:10:48.651582",
+   "id": null,
+   "voice": "en-GB-RyanNeural",
+   "style": {
+    "category": "technology",
+    "hook": "bold claim",
+    "ending": "cliffhanger",
+    "mood": "chaotic",
+    "format": "never touch"
+   },
+   "hook": "Touching this brass lens erases solid matter.",
+   "scenes": 16,
+   "thumb": "INSTANTLY GONE",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": false,
+   "desc1": "A man tests a forbidden brass camera lens that dissolves solid matter into thin air. See how fast an entire city vanishe",
+   "hero": "camera lens",
+   "held": true,
+   "gate": {
+    "approved": false,
+    "reasons": [
+     "2.2s of frozen, non-moving frames"
+    ],
+    "warnings": [],
+    "vision": [
+     {
+      "frame": 1,
+      "match": 9,
+      "subject_visible": true,
+      "problems": [
+       "The text says 'BRASS LENS' but shows a full camera with a lens."
+      ]
+     },
+     {
+      "frame": 2,
+      "match": 8,
+      "subject_visible": true,
+      "problems": [
+       "Narration mentions a brick museum vanishing, but the museum is still fully visible with a sign."
+      ]
+     },
+     {
+      "frame": 3,
+      "match": 7,
+      "subject_visible": true,
+      "problems": [
+       "Narration mentions a skyscraper dissolving into sparks, but no skyscraper or sparks are shown."
+      ]
+     },
+     {
+      "frame": 4,
+      "match": 8,
+      "subject_visible": true,
+      "problems": [
+       "Character Vance is present instead of being erased into thin air as narrated."
+      ]
+     },
+     {
+      "frame": 5,
+      "match": 7,
+      "subject_visible": true,
+      "problems": [
+       "City is still visible in the background, not blinked out of existence."
+      ]
+     },
+     {
+      "frame": 6,
+      "match": 9,
+      "subject_visible": true,
+      "problems": []
+     }
+    ],
+    "metrics": {
+     "length_s": 47.2,
+     "freeze_s": 2.2,
+     "loudness": -16.1,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 8.0,
+      "decision": "revise",
+      "reason": "Despite passing the minimum score threshold, there are unresolved logic gaps about the lens vs. camera and specific visual mismatches that must be fixed before rendering.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 42,
+       "subject_visible": 1.0,
+       "cameras": 12,
+       "impacts": 4
+      }
+     },
+     {
+      "round": 2,
+      "score": 9.0,
+      "decision": "approve",
+      "reason": "The script score improved from 8.0 to 9.0 with all core metrics scoring well above the required threshold of 7 and zero blockers.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 42,
+       "subject_visible": 1.0,
+       "cameras": 12,
+       "impacts": 5
+      }
+     }
+    ],
+    "score": 9.0,
+    "approved": true
    }
   }
  ],
- "updated": "2026-12-13 05:27 UTC",
+ "updated": "2026-12-13 09:56 UTC",
  "quota": {
-  "date": "2026-12-12",
-  "used": 3604
+  "date": "2026-12-13",
+  "used": 102
  },
- "last_voice": "en-US-EricNeural",
+ "last_voice": "en-GB-RyanNeural",
  "learn": {
   "market": [
+   {
+    "t": "NEVER Press THIS Button in a Helicopter in Chicken Gun... \ud83d\ude81\ud83d\udca5 #shorts #chickengun",
+    "v": 54369,
+    "q": "never touch the button animation"
+   },
+   {
+    "t": "Never Press the Close-Door Button",
+    "v": 29467,
+    "q": "never touch the button animation"
+   },
+   {
+    "t": "Never press the secret button on her chair \ud83d\ude02\ud83e\ude91 #shorts",
+    "v": 28207,
+    "q": "never touch the button animation"
+   },
+   {
+    "t": "NUNCA APERTE O BOT\u00c3O VERMELHO DESSA CIDADE!",
+    "v": 26996,
+    "q": "never touch the button animation"
+   },
+   {
+    "t": "Never Press the Sicnorp Button \ud83d\udfe3 (Third Option Theory)",
+    "v": 26468,
+    "q": "never touch the button animation"
+   },
+   {
+    "t": "Never press the \u22121000 button \ud83d\uded7 #shorts #funny",
+    "v": 24371,
+    "q": "never touch the button animation"
+   },
+   {
+    "t": "NEVER PRESS THE RED BUTTON! \ud83d\ude02\ud83d\udd34 Sonic vs SpongeBob vs Patrick! \ud83d\ude31#shorts #sonicau ",
+    "v": 22424,
+    "q": "never touch the button animation"
+   },
+   {
+    "t": "NEVER Press THIS Button in Chicken Gun Sandbox... \ud83c\udff0\u274c #shorts #chickengun",
+    "v": 20049,
+    "q": "never touch the button animation"
+   },
    {
     "t": "In this town, every Friday, the ground sings. #shorts",
     "v": 1453917,
@@ -2729,46 +2898,6 @@
     "t": "The Angel In My Class Slept Right Next To Me  #roblox #robloxstory #animation",
     "v": 105237,
     "q": "roblox style story animation"
-   },
-   {
-    "t": "QUERIA TODO EL PARQUE PARA ELLA... #roblox",
-    "v": 1613667,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "\u0d2a\u0d42\u0d1a\u0d4d\u0d1a \u0d38\u0d3e\u0d31\u0d3f\u0d28\u0d4d\u0d31\u0d46 \u0d15\u0d25 #viral #shortsvideo #trendingshorts #comedyvideo #videos #vira",
-    "v": 583394,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "In This Town Huss Meme \ud83c\udf54 Roblox Animation",
-    "v": 460597,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "Ranking The Best Bacon x Slender Animations",
-    "v": 440009,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "VNG vs New Roblox: Which One Wins? \ud83e\udd2f #roblox #animation",
-    "v": 124977,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "The Angel In My Class Slept Right Next To Me  #roblox #robloxstory #animation",
-    "v": 104736,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "Monster ka Game\ud83d\udc79 | Roblox Hindi Story #roblox #verity  #montagem",
-    "v": 90038,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "How to make \"In this town\" videos (from a story you wrote)",
-    "v": 72239,
-    "q": "roblox style story animation"
    }
   ],
   "rules": [
@@ -2780,12 +2909,12 @@
   ],
   "rules_ts": "2026-12-13T05:31:11.862161",
   "analyses": [
-   "Here is the breakdown of the video:\n\n* **First 3 Seconds Hook:** An entitled \"Karen\" character abruptly blocks a public park slide, instantly hooking viewers with mid-conflict drama.  \n* **Pacing:** Ultra-fast cut rate (averaging 1\u20132 seconds per cut) designed for short-form retention.  \n* **Visual Style:** 3D Roblox-style blocky animation featuring meme-inspired expressions, dynamic camera angles, and bold Spanish subtitles.  \n* **Story Structure:** Setup (playground confrontation) $\\rightarrow$ Escalation (argument over bad parenting and public rules) $\\rightarrow$ Climax (savage roasts).  \n*",
-   "Here is a breakdown of the video:\n\n* **3-Second Hook:** A fishmonger honks a bicycle horn, instantly transforming a street full of villagers into cats.\n* **Pacing:** Fast-paced, averaging **1.5 to 2 seconds per cut**, keeping narrative momentum high.\n* **Visual Style:** Vibrant, blocky 3D animation (Roblox aesthetic) set in a tropical Kerala village with dynamic Malayalam text overlays.\n* **Story Structure:** Establishes a magical world rule, introduces a thief conflict, escalates to a climax, and resolves with community triumph.\n* **Twist:** The mysterious mustache-man who bought fish was act",
    "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** An entitled \"Karen\" character blocks a public slide claiming ownership, instantly introducing high-conflict comedy.\n* **Pacing:** Fast-paced, averaging cuts every **1 to 1.5 seconds** to match the energetic narration.\n* **Visual Style:** 3D Roblox-style animation featuring exaggerated character expressions, dynamic camera angles, and bold text captions.\n* **Story Structure:** Setup (park confrontation), Escalation (arguing over public rules and entitled parenting), and Climax/Punchline.\n* **Twist/Ending:** The young nephew delivers a ruthle",
    "Here is a breakdown of the video:\n\n* **First-3-Seconds Hook:** Establishes an absurd premise\u2014whenever a fishmonger honks his bicycle horn, the entire town transforms into cats for five minutes.\n* **Pacing:** Fast-paced cuts every **1.5 to 2 seconds**, keeping visual energy high.\n* **Visual Style:** Bright, blocky, Roblox-inspired 3D animation set in a tropical coastal village.\n* **Story Structure:** Setup (magic horn rules) $\\rightarrow$ Conflict (a thief steals the horn to rob gold) $\\rightarrow$ Climax (a kitten stops the thief) $\\rightarrow$ Resolution. \n* **Twist/Ending:** The mysterious m",
    "- **Hook (0-3s):** Characters listen in panic as a glowing crack opens in the street and the ground starts singing.\n- **Pacing:** Fast-paced comedic rhythm averaging roughly 1.5\u20132 seconds per cut.\n- **Visual Style:** Playful, blocky 3D animation (Roblox/Lego aesthetic) with vibrant, cartoonish colors.\n- **Story Structure:** \n  - *Setup:* A lucrative singing golden potato hides underground every Friday.\n  - *Escalation:* The town furiously digs up everywhere they hear the tune, destroying buildings.\n  - *Climax:* The boy realizes the song is coming directly from his glowing stomach after he swa",
-   "- **Hook (first 3s):** Molten metal poured into a mold alongside a comedic dating greentext instantly captures attention.\n- **Pacing:** Relaxed at ~9 seconds per cut (two clips total).\n- **Visual Style:** Oddly satisfying ASMR B-roll (metal casting, bike chain cleaning) underneath a narration-synced 4chan screenshot overlay.\n- **Story Structure:** A three-part escalating timeline of romantic failures across high school, university, and adulthood.\n- **Twist/Ending:** Every woman he pursues rejects him to become a nun, sparking the punchline: *\"How am I supposed to compete with Jesus?\"*\n- **View"
+   "- **Hook (first 3s):** Molten metal poured into a mold alongside a comedic dating greentext instantly captures attention.\n- **Pacing:** Relaxed at ~9 seconds per cut (two clips total).\n- **Visual Style:** Oddly satisfying ASMR B-roll (metal casting, bike chain cleaning) underneath a narration-synced 4chan screenshot overlay.\n- **Story Structure:** A three-part escalating timeline of romantic failures across high school, university, and adulthood.\n- **Twist/Ending:** Every woman he pursues rejects him to become a nun, sparking the punchline: *\"How am I supposed to compete with Jesus?\"*\n- **View",
+   "* **First 3 Seconds Hook:** The character joyfully buys an expensive helicopter, boasting, \u201cI\u2019m the king of the sky!\u201d\n* **Pacing:** Rapid, averaging 2\u20133 seconds per cut.\n* **Visual Style:** 3D low-poly mobile game environment overlaid with animated 2D cartoon avatars, bold subtitles, and vibrant UI icons.\n* **Story Structure:** Setup (buying vehicle), conflict (pressing the wrong eject button and freefalling), false relief (surviving landing), and climax.\n* **Twist Ending:** He survives the giant fall with 1 HP, only to be instantly squashed by his falling helicopter.\n* **Viewer Retention:** R",
+   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** Relatable micro-dilemma (\"someone running for your elevator\") followed by a bold premise (\"that's a mistake\") instantly sparks curiosity.\n* **Pacing:** Fast-paced cuts (~1.5 to 2 seconds per shot) keep energy high and narrative moving rapidly.\n* **Visual Style:** Minimalist 2D line-art animation featuring bold outlines, vibrant colors, and exaggerated facial expressions.\n* **Story Structure:** Relatable scenario \u2192 absurd secret premise (wire to Dave) \u2192 tragicomedy backstory \u2192 absurd climax & resolution.\n* **Twist/Ending:** Spamming the butt"
   ]
  }
 }
