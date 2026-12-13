@@ -275,6 +275,12 @@
    "ok": true,
    "time": "2026-12-12 12:13 UTC",
    "msg": "What If a Glass Orb Stole Your Secrets? (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-13 05:27 UTC",
+   "msg": "What If Your Phone Camera Stole Every Color? (private)"
   }
  ],
  "videos": [
@@ -2502,17 +2508,188 @@
     ],
     "score": 8.5,
     "approved": true
+   },
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "What If Your Phone Camera Stole Every Color?",
+   "url": "https://youtube.com/shorts/DPhLQQNM2X4",
+   "privacy": "private",
+   "date": "2026-12-13",
+   "ts": "2026-12-13T05:39:33.202334",
+   "id": "DPhLQQNM2X4",
+   "voice": "en-US-EricNeural",
+   "style": {
+    "category": "technology",
+    "hook": "question",
+    "ending": "twist",
+    "mood": "chaotic",
+    "format": "what if"
+   },
+   "hook": "What if your phone camera erased all color?",
+   "scenes": 16,
+   "thumb": "STOP TAKING PICTURES",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": false,
+   "desc1": "What if your phone camera erased every color in the real world? One boy tests a strange lens and accidentally drains all",
+   "hero": "phone",
+   "held": false,
+   "gate": {
+    "approved": true,
+    "reasons": [],
+    "warnings": [],
+    "vision": [
+     {
+      "frame": 1,
+      "match": 4,
+      "subject_visible": true,
+      "problems": [
+       "The phone in the background is bizarrely stretched into a tall pole and floating unnaturally.",
+       "No camera lens or color-erasing effect is depicted."
+      ]
+     },
+     {
+      "frame": 2,
+      "match": 2,
+      "subject_visible": true,
+      "problems": [
+       "There is no yellow taxi anywhere in the frame.",
+       "The lens is not glowing and the character is simply holding the phone upright rather than pointing it at a subject."
+      ]
+     },
+     {
+      "frame": 3,
+      "match": 1,
+      "subject_visible": false,
+      "problems": [
+       "The main subject (the phone) has completely vanished from the character's hand.",
+       "No leaves or branches are losing pigment; the background trees remain static red blocks.",
+       "Character stands completely idle with no action."
+      ]
+     },
+     {
+      "frame": 4,
+      "match": 1,
+      "subject_visible": false,
+      "problems": [
+       "The phone is still missing.",
+       "No storefront signs are visible or losing pink and orange colors.",
+       "Identical static pose recycled from the previous frame."
+      ]
+     },
+     {
+      "frame": 5,
+      "match": 6,
+      "subject_visible": true,
+      "problems": [
+       "Character is holding the phone outward to the side instead of aiming the camera at himself to snap a selfie.",
+       "Cropped wooden sign on the far left edge."
+      ]
+     },
+     {
+      "frame": 6,
+      "match": 3,
+      "subject_visible": true,
+      "problems": [
+       "The character is still fully visible and unchanged, contradicting the implication that he disappeared and needs to be brought back.",
+       "Duplicate phones present: one floating and vertically stretched, and another standing upright on the road."
+      ]
+     }
+    ],
+    "metrics": {
+     "length_s": 54.8,
+     "freeze_s": 1.2,
+     "loudness": -16.2,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 8.5,
+      "decision": "revise",
+      "reason": "Scores meet the threshold but mismatches and missing visual details must be fixed",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 49,
+       "subject_visible": 0.75,
+       "cameras": 12,
+       "impacts": 5
+      }
+     },
+     {
+      "round": 2,
+      "score": 8.4,
+      "decision": "approve",
+      "reason": "The score dropped slightly from 8.5 to 8.4, but with zero automatic blockers and all core categories scoring 7 or higher, the draft meets the criteria for approval.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 45,
+       "subject_visible": 0.75,
+       "cameras": 12,
+       "impacts": 5
+      }
+     }
+    ],
+    "score": 8.5,
+    "approved": false
    }
   }
  ],
- "updated": "2026-12-12 12:13 UTC",
+ "updated": "2026-12-13 05:27 UTC",
  "quota": {
   "date": "2026-12-12",
-  "used": 1802
+  "used": 3604
  },
- "last_voice": "en-US-JennyNeural",
+ "last_voice": "en-US-EricNeural",
  "learn": {
   "market": [
+   {
+    "t": "In this town, every Friday, the ground sings. #shorts",
+    "v": 1453917,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "#foryou\u00a0#funny\u00a0#lifeisbutadream\u00a0#storytime\u00a0#youtubeshorts\u00a0#memes\u00a0#viralvideo\u00a0#fu",
+    "v": 800853,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "What Happens When a Yandere Dates a Deredere? \ud83d\udc97 (Yuri)",
+    "v": 699958,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "What Happens When a Deredere Dates a Dandere? \ud83d\udc97 (Yuri)",
+    "v": 527689,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "In this town, everybody gets one hit on the No Pain Feeler Guy. #shorts",
+    "v": 472846,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "I can NEVER Adopt a Hamster AGAIN. #shorts",
+    "v": 360284,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "Jonas ist der CEO?! \ud83c\udf4a\ud83d\ude02#comedy #humor #lustig #deutschcomedy #shorts #deutsch #an",
+    "v": 286966,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "In My Town, They Turn You Into a Femboy at 20 \ud83d\ude33",
+    "v": 271232,
+    "q": "animated storytime funny shorts"
+   },
    {
     "t": "QUERIA TODO EL PARQUE PARA ELLA... #roblox",
     "v": 1618479,
@@ -2592,63 +2769,23 @@
     "t": "How to make \"In this town\" videos (from a story you wrote)",
     "v": 72239,
     "q": "roblox style story animation"
-   },
-   {
-    "t": "90s Indian Village Atta Chakki \ud83c\udf3e| Ghibli ASMR #shorts",
-    "v": 9285624,
-    "q": "in this village animation"
-   },
-   {
-    "t": "Peaceful 90s Indian Village Evening \ud83c\udf05 Falling Ripe Mangoes & Riverside Train\ud83e\udd6d\ud83d\ude82#S",
-    "v": 5651627,
-    "q": "in this village animation"
-   },
-   {
-    "t": "One Man's Brilliant Idea Saved an Entire Village \u2764\ufe0f | Traditional Bamboo Water W",
-    "v": 5072246,
-    "q": "in this village animation"
-   },
-   {
-    "t": "\ud83d\udc09 From One Dragon Fruit to a Huge Harvest! \ud83e\uddfa\ud83c\udf31 | Village Farming 4K | Dragon Frui",
-    "v": 4286759,
-    "q": "in this village animation"
-   },
-   {
-    "t": "Indian Village Postman \ud83d\udeb2 |  \u091c\u092c \u0917\u093e\u0901\u0935 \u092e\u0947\u0902 \u091a\u093f\u091f\u094d\u0920\u093f\u092f\u093e\u0901 \u0939\u0940 \u0938\u092c \u0915\u0941\u091b \u0939\u0941\u0906 \u0915\u0930\u0924\u0940 \u0925\u0940\u0902 \ud83d\udcee90s no",
-    "v": 3761920,
-    "q": "in this village animation"
-   },
-   {
-    "t": "90s Indian Village \u092e\u0947\u0902 \u091a\u093e\u0915\u0942 \u091b\u0941\u0930\u0940 \u0924\u0947\u091c \u0915\u0930\u0928\u0947 \u0935\u093e\u0932\u093e \u0930\u093e\u092e\u0942 \ud83d\ude02 | Ghibli Nostalgia ASMR #s",
-    "v": 3727342,
-    "q": "in this village animation"
-   },
-   {
-    "t": "Elephants Destroyed Their Farm, So They Built a Beehive Fence \ud83d\udc1d\ud83d\udc18 #GhibliStyle #a",
-    "v": 3586441,
-    "q": "in this village animation"
-   },
-   {
-    "t": "Homemade Kaju Paneer & Laccha Paratha | Beautiful Ghibli Village Cooking \ud83c\udf38 | Tin",
-    "v": 3485708,
-    "q": "in this village animation"
    }
   ],
   "rules": [
-   "Start titles with 'What If', as all videos getting likes and highest views used 'What If' phrasing. (weak evidence)",
-   "Focus on camera, phone, and erasing themes, which produced all 3 channel likes and top view counts. (weak evidence)",
-   "Avoid starting titles with 'This' or 'Never', which all generated zero views. (weak evidence)",
-   "Avoid shadow, step, hiccup, and mirror themes, as they got views but zero likes. (weak evidence)",
-   "Avoid 'never touch' and 'in this town' formats, which resulted in at most one view. (weak evidence)"
+   "Start titles with 'What If', as videos using this phrasing generated the only channel views and likes. (weak evidence)",
+   "Focus on camera, phone, and erasing themes, which produced all current channel likes and top view counts. (weak evidence)",
+   "Avoid starting titles with 'This' or 'Never', as those videos generated zero views. (weak evidence)",
+   "Avoid shadow, step, hiccup, and mirror themes, as they underperformed with zero likes. (weak evidence)",
+   "Avoid 'never touch' and 'in this town' formats, which resulted in minimal views. (weak evidence)"
   ],
-  "rules_ts": "2026-12-12T06:51:33.923254",
+  "rules_ts": "2026-12-13T05:31:11.862161",
   "analyses": [
-   "Here is a breakdown of the video:\n\n* **Hook (0:00\u20130:03):** The mill owner opens his shop with a witty rhyming dialogue, instantly establishing a lighthearted, comedic tone.  \n* **Pacing:** Fast-paced cuts (roughly 1\u20132 seconds per shot), maintaining quick dynamic momentum between dialogue beats.  \n* **Visual Style:** Studio Ghibli-inspired 2D animation rich with warm colors, expressive character reactions, and authentic Indian village details.  \n* **Story Structure:** An episodic \"day-in-the-life\" narrative following the shopkeeper\u2019s humorous interactions with various eccentric villagers.  \n* *",
-   "Here is a concise breakdown of the video:\n\n* **First-3-Seconds Hook:** A serene twilight village scene instantly grabs attention when a giant mango suddenly snaps off a tree and plunges toward sleeping villagers.\n* **Pacing:** Fast, rhythmic jump cuts every 3 to 4 seconds, synced to sudden snap-and-thud audio cues.\n* **Visual Style:** 2D lo-fi digital illustration featuring cozy nostalgic lighting, detailed countryside elements, and warm lantern glows.\n* **Story Structure:** A repetitive, rhythmic loop building a gentle comic pattern.\n* **Twist / Ending:** Mangoes continuously drop right besid",
    "Here is the breakdown of the video:\n\n* **First 3 Seconds Hook:** An entitled \"Karen\" character abruptly blocks a public park slide, instantly hooking viewers with mid-conflict drama.  \n* **Pacing:** Ultra-fast cut rate (averaging 1\u20132 seconds per cut) designed for short-form retention.  \n* **Visual Style:** 3D Roblox-style blocky animation featuring meme-inspired expressions, dynamic camera angles, and bold Spanish subtitles.  \n* **Story Structure:** Setup (playground confrontation) $\\rightarrow$ Escalation (argument over bad parenting and public rules) $\\rightarrow$ Climax (savage roasts).  \n*",
    "Here is a breakdown of the video:\n\n* **3-Second Hook:** A fishmonger honks a bicycle horn, instantly transforming a street full of villagers into cats.\n* **Pacing:** Fast-paced, averaging **1.5 to 2 seconds per cut**, keeping narrative momentum high.\n* **Visual Style:** Vibrant, blocky 3D animation (Roblox aesthetic) set in a tropical Kerala village with dynamic Malayalam text overlays.\n* **Story Structure:** Establishes a magical world rule, introduces a thief conflict, escalates to a climax, and resolves with community triumph.\n* **Twist:** The mysterious mustache-man who bought fish was act",
    "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** An entitled \"Karen\" character blocks a public slide claiming ownership, instantly introducing high-conflict comedy.\n* **Pacing:** Fast-paced, averaging cuts every **1 to 1.5 seconds** to match the energetic narration.\n* **Visual Style:** 3D Roblox-style animation featuring exaggerated character expressions, dynamic camera angles, and bold text captions.\n* **Story Structure:** Setup (park confrontation), Escalation (arguing over public rules and entitled parenting), and Climax/Punchline.\n* **Twist/Ending:** The young nephew delivers a ruthle",
-   "Here is a breakdown of the video:\n\n* **First-3-Seconds Hook:** Establishes an absurd premise\u2014whenever a fishmonger honks his bicycle horn, the entire town transforms into cats for five minutes.\n* **Pacing:** Fast-paced cuts every **1.5 to 2 seconds**, keeping visual energy high.\n* **Visual Style:** Bright, blocky, Roblox-inspired 3D animation set in a tropical coastal village.\n* **Story Structure:** Setup (magic horn rules) $\\rightarrow$ Conflict (a thief steals the horn to rob gold) $\\rightarrow$ Climax (a kitten stops the thief) $\\rightarrow$ Resolution. \n* **Twist/Ending:** The mysterious m"
+   "Here is a breakdown of the video:\n\n* **First-3-Seconds Hook:** Establishes an absurd premise\u2014whenever a fishmonger honks his bicycle horn, the entire town transforms into cats for five minutes.\n* **Pacing:** Fast-paced cuts every **1.5 to 2 seconds**, keeping visual energy high.\n* **Visual Style:** Bright, blocky, Roblox-inspired 3D animation set in a tropical coastal village.\n* **Story Structure:** Setup (magic horn rules) $\\rightarrow$ Conflict (a thief steals the horn to rob gold) $\\rightarrow$ Climax (a kitten stops the thief) $\\rightarrow$ Resolution. \n* **Twist/Ending:** The mysterious m",
+   "- **Hook (0-3s):** Characters listen in panic as a glowing crack opens in the street and the ground starts singing.\n- **Pacing:** Fast-paced comedic rhythm averaging roughly 1.5\u20132 seconds per cut.\n- **Visual Style:** Playful, blocky 3D animation (Roblox/Lego aesthetic) with vibrant, cartoonish colors.\n- **Story Structure:** \n  - *Setup:* A lucrative singing golden potato hides underground every Friday.\n  - *Escalation:* The town furiously digs up everywhere they hear the tune, destroying buildings.\n  - *Climax:* The boy realizes the song is coming directly from his glowing stomach after he swa",
+   "- **Hook (first 3s):** Molten metal poured into a mold alongside a comedic dating greentext instantly captures attention.\n- **Pacing:** Relaxed at ~9 seconds per cut (two clips total).\n- **Visual Style:** Oddly satisfying ASMR B-roll (metal casting, bike chain cleaning) underneath a narration-synced 4chan screenshot overlay.\n- **Story Structure:** A three-part escalating timeline of romantic failures across high school, university, and adulthood.\n- **Twist/Ending:** Every woman he pursues rejects him to become a nun, sparking the punchline: *\"How am I supposed to compete with Jesus?\"*\n- **View"
   ]
  }
 }
