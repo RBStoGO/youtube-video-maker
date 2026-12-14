@@ -287,6 +287,12 @@
    "ok": true,
    "time": "2026-12-13 09:56 UTC",
    "msg": "This lens erases everything it captures (held back)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-14 04:44 UTC",
+   "msg": "What If an Erasing Lens Started Deleting You? (private)"
   }
  ],
  "videos": [
@@ -2769,16 +2775,154 @@
     "score": 9.0,
     "approved": true
    }
+  },
+  {
+   "title": "What If an Erasing Lens Started Deleting You?",
+   "url": "https://youtube.com/shorts/EvLAUJxJkL4",
+   "privacy": "private",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T04:50:17.214977",
+   "id": "EvLAUJxJkL4",
+   "voice": "en-US-RogerNeural",
+   "style": {
+    "category": "technology",
+    "hook": "bold claim",
+    "ending": "cliffhanger",
+    "mood": "chaotic",
+    "format": "in this town"
+   },
+   "hook": "In this town, an erasing lens removes dirt.",
+   "scenes": 16,
+   "thumb": "IT CANNOT STOP",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": false,
+   "desc1": "In this town, a magical erasing lens wipes away every stain and ruined building. But when Leo accidentally shines the be",
+   "hero": "erasing lens",
+   "held": false,
+   "gate": {
+    "approved": true,
+    "reasons": [],
+    "warnings": [],
+    "vision": [
+     {
+      "match": 9,
+      "subject_visible": true,
+      "problems": []
+     },
+     {
+      "match": 8,
+      "subject_visible": true,
+      "problems": [
+       "Sign text is partially cut off on the left"
+      ]
+     },
+     {
+      "match": 9,
+      "subject_visible": true,
+      "problems": [
+       "Sign text on the left is slightly cut off"
+      ]
+     },
+     {
+      "match": 8,
+      "subject_visible": true,
+      "problems": [
+       "Character is showing surprise, but boots are not visible"
+      ]
+     },
+     {
+      "match": 7,
+      "subject_visible": true,
+      "problems": [
+       "Character is lying down instead of dropping the lens"
+      ]
+     },
+     {
+      "match": 7,
+      "subject_visible": true,
+      "problems": [
+       "Lens is underneath the character instead of being held or dropped"
+      ]
+     }
+    ],
+    "metrics": {
+     "length_s": 52.0,
+     "freeze_s": 1.0,
+     "loudness": -17.2,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 7.8,
+      "decision": "approve",
+      "reason": "All core metrics meet or exceed the minimum threshold of 7 with zero blockers, a fully visible subject, and solid pacing.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 44,
+       "subject_visible": 1.0,
+       "cameras": 11,
+       "impacts": 5
+      }
+     }
+    ],
+    "score": 7.8,
+    "approved": true
+   }
   }
  ],
- "updated": "2026-12-13 09:56 UTC",
+ "updated": "2026-12-14 04:44 UTC",
  "quota": {
   "date": "2026-12-13",
-  "used": 102
+  "used": 1904
  },
- "last_voice": "en-GB-RyanNeural",
+ "last_voice": "en-US-RogerNeural",
  "learn": {
   "market": [
+   {
+    "t": "In this town, you never open the door after dark\ud83d\udeaa #inthistown #roblox #animation",
+    "v": 291760,
+    "q": "2D animated story in this town"
+   },
+   {
+    "t": "The Statue That Kept Moving",
+    "v": 25744,
+    "q": "2D animated story in this town"
+   },
+   {
+    "t": "Would you pay 1 hour for a kiss? \ud83d\udc8b\u23f3 #roblox #animation #shorts",
+    "v": 20933,
+    "q": "2D animated story in this town"
+   },
+   {
+    "t": "In this town everyone goes to school...except me #shorts #inthisworld #animation",
+    "v": 20766,
+    "q": "2D animated story in this town"
+   },
+   {
+    "t": "\u0b87\u0bb0\u0bb5\u0bbf\u0bb2\u0bcd \u0bb5\u0ba8\u0bcd\u0ba4 \u0b85\u0bb4\u0b95\u0bbf \u0b95\u0b9f\u0bc8\u0b9a\u0bbf\u0baf\u0bbf\u0bb2\u0bcd \u0baa\u0bc7\u0baf\u0bbe\u0b95 \u0bae\u0bbe\u0bb1\u0bbf\u0ba9\u0bbe\u0bb3\u0bcd! \ud83d\ude31\ud83d\udc7b | Tamil 2D Horror Story",
+    "v": 19232,
+    "q": "2D animated story in this town"
+   },
+   {
+    "t": "Har Town ka Monster Hota Hai, Hamara Sirf Jelly! \ud83d\ude33#bts",
+    "v": 8886,
+    "q": "2D animated story in this town"
+   },
+   {
+    "t": "The STRANGEST Rule in This Town! \ud83d\ude02\ud83d\ude31 | Roblox Story #montagem",
+    "v": 3505,
+    "q": "2D animated story in this town"
+   },
+   {
+    "t": "\u0b95\u0bbf\u0bb0\u0bbe\u0bae\u0ba4\u0bcd\u0ba4\u0bc1 \u0ba4\u0bc6\u0bb0\u0bc1\u0bb5\u0bbf\u0bb3\u0b95\u0bcd\u0b95\u0bc1\u0b95\u0bb3\u0bcd \u0bb0\u0bbe\u0ba4\u0bcd\u0ba4\u0bbf\u0bb0\u0bbf\u0baf\u0bbf\u0bb2\u0bcd \u0ba4\u0bbe\u0ba9\u0bbe\u0b95 \u0b85\u0ba3\u0bc8\u0bb5\u0ba4\u0bc1 \u0b8f\u0ba9\u0bcd? \ud83d\ude31 | Tamil Horror Story |",
+    "v": 3119,
+    "q": "2D animated story in this town"
+   },
    {
     "t": "NEVER Press THIS Button in a Helicopter in Chicken Gun... \ud83d\ude81\ud83d\udca5 #shorts #chickengun",
     "v": 54369,
@@ -2858,63 +3002,23 @@
     "t": "In My Town, They Turn You Into a Femboy at 20 \ud83d\ude33",
     "v": 271232,
     "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "QUERIA TODO EL PARQUE PARA ELLA... #roblox",
-    "v": 1618479,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "\u0d2a\u0d42\u0d1a\u0d4d\u0d1a \u0d38\u0d3e\u0d31\u0d3f\u0d28\u0d4d\u0d31\u0d46 \u0d15\u0d25 #viral #shortsvideo #trendingshorts #comedyvideo #videos #vira",
-    "v": 613943,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "In This Town Huss Meme \ud83c\udf54 Roblox Animation",
-    "v": 471227,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "Ranking The Best Bacon x Slender Animations",
-    "v": 450016,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "The Breathing Style World - Roblox Animation",
-    "v": 385870,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "Everyone Laughed at the Kid Who Thought He Was Gojo \ud83d\ude2d #gojo #gojoedit #jjk #robl",
-    "v": 213957,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "VNG vs New Roblox: Which One Wins? \ud83e\udd2f #roblox #animation",
-    "v": 125587,
-    "q": "roblox style story animation"
-   },
-   {
-    "t": "The Angel In My Class Slept Right Next To Me  #roblox #robloxstory #animation",
-    "v": 105237,
-    "q": "roblox style story animation"
    }
   ],
   "rules": [
-   "Start titles with 'What If', as videos using this phrasing generated the only channel views and likes. (weak evidence)",
-   "Focus on camera, phone, and erasing themes, which produced all current channel likes and top view counts. (weak evidence)",
-   "Avoid starting titles with 'This' or 'Never', as those videos generated zero views. (weak evidence)",
-   "Avoid shadow, step, hiccup, and mirror themes, as they underperformed with zero likes. (weak evidence)",
-   "Avoid 'never touch' and 'in this town' formats, which resulted in minimal views. (weak evidence)"
+   "Start titles with 'What If', as titles starting with 'This' or 'Never' received zero views. (weak evidence)",
+   "Focus on themes centered on 'erasing', which drove all channel likes and the top view counts. (weak evidence)",
+   "Include phone camera concepts, which produced the top video with 9 views and 2 likes. (weak evidence)",
+   "Avoid formats like 'never touch', 'in this town', and 'day in the life', as they got minimal or zero views. (weak evidence)",
+   "Avoid shadow, step, hiccup, and mirror topics, as none of those videos received any likes. (weak evidence)"
   ],
-  "rules_ts": "2026-12-13T05:31:11.862161",
+  "rules_ts": "2026-12-14T04:45:14.472229",
   "analyses": [
-   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** An entitled \"Karen\" character blocks a public slide claiming ownership, instantly introducing high-conflict comedy.\n* **Pacing:** Fast-paced, averaging cuts every **1 to 1.5 seconds** to match the energetic narration.\n* **Visual Style:** 3D Roblox-style animation featuring exaggerated character expressions, dynamic camera angles, and bold text captions.\n* **Story Structure:** Setup (park confrontation), Escalation (arguing over public rules and entitled parenting), and Climax/Punchline.\n* **Twist/Ending:** The young nephew delivers a ruthle",
-   "Here is a breakdown of the video:\n\n* **First-3-Seconds Hook:** Establishes an absurd premise\u2014whenever a fishmonger honks his bicycle horn, the entire town transforms into cats for five minutes.\n* **Pacing:** Fast-paced cuts every **1.5 to 2 seconds**, keeping visual energy high.\n* **Visual Style:** Bright, blocky, Roblox-inspired 3D animation set in a tropical coastal village.\n* **Story Structure:** Setup (magic horn rules) $\\rightarrow$ Conflict (a thief steals the horn to rob gold) $\\rightarrow$ Climax (a kitten stops the thief) $\\rightarrow$ Resolution. \n* **Twist/Ending:** The mysterious m",
    "- **Hook (0-3s):** Characters listen in panic as a glowing crack opens in the street and the ground starts singing.\n- **Pacing:** Fast-paced comedic rhythm averaging roughly 1.5\u20132 seconds per cut.\n- **Visual Style:** Playful, blocky 3D animation (Roblox/Lego aesthetic) with vibrant, cartoonish colors.\n- **Story Structure:** \n  - *Setup:* A lucrative singing golden potato hides underground every Friday.\n  - *Escalation:* The town furiously digs up everywhere they hear the tune, destroying buildings.\n  - *Climax:* The boy realizes the song is coming directly from his glowing stomach after he swa",
    "- **Hook (first 3s):** Molten metal poured into a mold alongside a comedic dating greentext instantly captures attention.\n- **Pacing:** Relaxed at ~9 seconds per cut (two clips total).\n- **Visual Style:** Oddly satisfying ASMR B-roll (metal casting, bike chain cleaning) underneath a narration-synced 4chan screenshot overlay.\n- **Story Structure:** A three-part escalating timeline of romantic failures across high school, university, and adulthood.\n- **Twist/Ending:** Every woman he pursues rejects him to become a nun, sparking the punchline: *\"How am I supposed to compete with Jesus?\"*\n- **View",
    "* **First 3 Seconds Hook:** The character joyfully buys an expensive helicopter, boasting, \u201cI\u2019m the king of the sky!\u201d\n* **Pacing:** Rapid, averaging 2\u20133 seconds per cut.\n* **Visual Style:** 3D low-poly mobile game environment overlaid with animated 2D cartoon avatars, bold subtitles, and vibrant UI icons.\n* **Story Structure:** Setup (buying vehicle), conflict (pressing the wrong eject button and freefalling), false relief (surviving landing), and climax.\n* **Twist Ending:** He survives the giant fall with 1 HP, only to be instantly squashed by his falling helicopter.\n* **Viewer Retention:** R",
-   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** Relatable micro-dilemma (\"someone running for your elevator\") followed by a bold premise (\"that's a mistake\") instantly sparks curiosity.\n* **Pacing:** Fast-paced cuts (~1.5 to 2 seconds per shot) keep energy high and narrative moving rapidly.\n* **Visual Style:** Minimalist 2D line-art animation featuring bold outlines, vibrant colors, and exaggerated facial expressions.\n* **Story Structure:** Relatable scenario \u2192 absurd secret premise (wire to Dave) \u2192 tragicomedy backstory \u2192 absurd climax & resolution.\n* **Twist/Ending:** Spamming the butt"
+   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** Relatable micro-dilemma (\"someone running for your elevator\") followed by a bold premise (\"that's a mistake\") instantly sparks curiosity.\n* **Pacing:** Fast-paced cuts (~1.5 to 2 seconds per shot) keep energy high and narrative moving rapidly.\n* **Visual Style:** Minimalist 2D line-art animation featuring bold outlines, vibrant colors, and exaggerated facial expressions.\n* **Story Structure:** Relatable scenario \u2192 absurd secret premise (wire to Dave) \u2192 tragicomedy backstory \u2192 absurd climax & resolution.\n* **Twist/Ending:** Spamming the butt",
+   "Here is a concise breakdown of the video:\n\n* **Hook:** Establishes a chilling rule immediately: *\"Don't open the door after dark.\"*\n* **Pacing:** Fast-paced (~1\u20132 seconds per cut), maintaining continuous tension and urgency.\n* **Visual Style:** Roblox-inspired 3D blocky animation featuring eerie horror lighting, scary facial transformations, and dramatic black-and-white flashback scenes.\n* **Story Structure:** Rule setup \u2192 Doppelg\u00e4nger mystery \u2192 Monster reveal \u2192 High-stakes chase \u2192 Triumphant resolution.\n* **Twist & Ending:** The real mom was outside\u2014the monster was inside for three days. The ",
+   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** A compelling mystery\u2014a two-ton bronze statue mysteriously rotates to face a new direction every single morning.\n* **Pacing:** Rapid and dynamic, averaging **1\u20132 seconds per cut** to sustain continuous viewer engagement.\n* **Visual Style:** 3D animated town environments paired with stylized, 2D stick-figure characters and embedded text captions.\n* **Story Structure:** Mystery setup $\\rightarrow$ failed official investigation $\\rightarrow$ night guard clue $\\rightarrow$ emotional reveal.\n* **Twist / Ending:** The statue is a tribute to an old"
   ]
  }
 }
