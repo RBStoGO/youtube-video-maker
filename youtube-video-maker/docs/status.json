@@ -3,12 +3,6 @@
   {
    "mode": "make",
    "ok": true,
-   "time": "2026-11-29 01:53 UTC",
-   "msg": "What If Your Phone Camera Erased Everything It Captured? (private)"
-  },
-  {
-   "mode": "make",
-   "ok": true,
    "time": "2026-11-29 04:54 UTC",
    "msg": "What If Your Mirror Showed Who Was Thinking of You? (private)"
   },
@@ -299,6 +293,12 @@
    "ok": true,
    "time": "2026-12-15 11:04 UTC",
    "msg": "What If Your Phone Camera Erased Sound? (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-15 16:29 UTC",
+   "msg": "What If a Door Duplicated Everything You Threw? (held back)"
   }
  ],
  "videos": [
@@ -3099,17 +3099,147 @@
     ],
     "score": 8.6,
     "approved": true
+   },
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "What If a Door Duplicated Everything You Threw?",
+   "url": "",
+   "privacy": "held back",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T16:52:32.360683",
+   "id": null,
+   "voice": "en-US-BrianNeural",
+   "style": {
+    "category": "everyday object",
+    "hook": "countdown or rule",
+    "ending": "cliffhanger",
+    "mood": "chaotic",
+    "format": "in this world"
+   },
+   "hook": "In this world, this door duplicates hit objects.",
+   "scenes": 16,
+   "thumb": "DON'T THROW THAT!",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": true,
+   "desc1": "Discover what happens when a mysterious duplicating door traps a man with his own double trouble.",
+   "hero": "duplicating door",
+   "held": true,
+   "gate": {
+    "approved": false,
+    "reasons": [
+     "the crew never got the script above 6.5/10 (best 5.8)"
+    ],
+    "warnings": [],
+    "vision": null,
+    "metrics": {
+     "length_s": 38.7,
+     "freeze_s": 0,
+     "loudness": -16.1,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 5.5,
+      "decision": "revise",
+      "reason": "The draft fails quality checks because subject and alignment scores are below 7, caused by completely blank visual descriptions in scenes 9 through 16.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 47,
+       "subject_visible": 0.62,
+       "cameras": 9,
+       "impacts": 2
+      }
+     },
+     {
+      "round": 2,
+      "score": 5.8,
+      "decision": "revise",
+      "reason": "Score improved but subject and alignment are below the required 7.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 42,
+       "subject_visible": 0.62,
+       "cameras": 11,
+       "impacts": 5
+      }
+     },
+     {
+      "round": 3,
+      "score": 2.5,
+      "decision": "revise",
+      "reason": "The draft regressed drastically from 5.8 to 2.5 because visual prompts are completely missing for scenes 4 through 16 and the story logic jumps erratically.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 38,
+       "subject_visible": 0.62,
+       "cameras": 6,
+       "impacts": 1
+      }
+     }
+    ],
+    "score": 5.8,
+    "approved": false
    }
   }
  ],
- "updated": "2026-12-15 11:04 UTC",
+ "updated": "2026-12-15 16:29 UTC",
  "quota": {
   "date": "2026-12-15",
-  "used": 1802
+  "used": 1904
  },
- "last_voice": "en-US-SteffanNeural",
+ "last_voice": "en-US-BrianNeural",
  "learn": {
   "market": [
+   {
+    "t": "Take the Risk, Not the Crowd \ud83d\udeaa | Stickman Story #motivation #masteringdiscipline",
+    "v": 1176244,
+    "q": "stickman animation story"
+   },
+   {
+    "t": "Three Mindsets, one rope, one safe zone. #stickman #motivation #motivational #an",
+    "v": 752635,
+    "q": "stickman animation story"
+   },
+   {
+    "t": "\u0c15\u0c42\u0c24\u0c41\u0c30\u0c3f \u0c2a\u0c46\u0c33\u0c4d\u0c33\u0c3f\u0c15\u0c3f \u0c38\u0c47\u0c28\u0c41 \u0c05\u0c2e\u0c4d\u0c2e\u0c47\u0c38\u0c3f\u0c28 \u0c28\u0c3e\u0c2f\u0c28\u2026 \u0c06\u0c16\u0c30\u0c3f\u0c15\u0c3f \u0c0a\u0c30\u0c41 \u0c0f\u0c2e\u0c28\u0c4d\u0c28\u0c26\u0c4b \u0c24\u0c46\u0c32\u0c41\u0c38\u0c3e? \ud83d\udc94 | \u0c15\u0c4a\u0c38\u0c2e\u0c46\u0c30\u0c41\u0c2a\u0c41 \u0c15\u0c25\u0c32",
+    "v": 702986,
+    "q": "stickman animation story"
+   },
+   {
+    "t": "HELP! THE KEYS ARE CHASING ME!",
+    "v": 407994,
+    "q": "stickman animation story"
+   },
+   {
+    "t": "What If You Were Born in India? \ud83c\uddee\ud83c\uddf3 (Your Life From 0 to 75)",
+    "v": 370899,
+    "q": "stickman animation story"
+   },
+   {
+    "t": "Three different mindsets. One elevator challenge.#stickman #motivation#motivatio",
+    "v": 368853,
+    "q": "stickman animation story"
+   },
+   {
+    "t": "Engineer Ne Pull 6 Inch Chhota Kyun Banaya? \ud83d\ude31\ud83d\udd25#stickman #animation #shorts",
+    "v": 188389,
+    "q": "stickman animation story"
+   },
+   {
+    "t": "Anger vs Obsession \ud83d\udd25 Who Beats Anger? #shorts #stickman #discipline #motivation ",
+    "v": 166215,
+    "q": "stickman animation story"
+   },
    {
     "t": "Death World 2...\ud83e\udea6 #shorts #roblox #viral",
     "v": 16707991,
@@ -3189,46 +3319,6 @@
     "t": "The STRANGEST Rule in This Town! \ud83d\ude02\ud83d\ude31 | Roblox Story #montagem",
     "v": 3505,
     "q": "2D animated story in this town"
-   },
-   {
-    "t": "In this town, you never open the door after dark\ud83d\udeaa #inthistown #roblox #animation",
-    "v": 291760,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "The Statue That Kept Moving",
-    "v": 25744,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "Would you pay 1 hour for a kiss? \ud83d\udc8b\u23f3 #roblox #animation #shorts",
-    "v": 20933,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "In this town everyone goes to school...except me #shorts #inthisworld #animation",
-    "v": 20766,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "\u0b87\u0bb0\u0bb5\u0bbf\u0bb2\u0bcd \u0bb5\u0ba8\u0bcd\u0ba4 \u0b85\u0bb4\u0b95\u0bbf \u0b95\u0b9f\u0bc8\u0b9a\u0bbf\u0baf\u0bbf\u0bb2\u0bcd \u0baa\u0bc7\u0baf\u0bbe\u0b95 \u0bae\u0bbe\u0bb1\u0bbf\u0ba9\u0bbe\u0bb3\u0bcd! \ud83d\ude31\ud83d\udc7b | Tamil 2D Horror Story",
-    "v": 19232,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "Har Town ka Monster Hota Hai, Hamara Sirf Jelly! \ud83d\ude33#bts",
-    "v": 8886,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "The STRANGEST Rule in This Town! \ud83d\ude02\ud83d\ude31 | Roblox Story #montagem",
-    "v": 3505,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "\u0b95\u0bbf\u0bb0\u0bbe\u0bae\u0ba4\u0bcd\u0ba4\u0bc1 \u0ba4\u0bc6\u0bb0\u0bc1\u0bb5\u0bbf\u0bb3\u0b95\u0bcd\u0b95\u0bc1\u0b95\u0bb3\u0bcd \u0bb0\u0bbe\u0ba4\u0bcd\u0ba4\u0bbf\u0bb0\u0bbf\u0baf\u0bbf\u0bb2\u0bcd \u0ba4\u0bbe\u0ba9\u0bbe\u0b95 \u0b85\u0ba3\u0bc8\u0bb5\u0ba4\u0bc1 \u0b8f\u0ba9\u0bcd? \ud83d\ude31 | Tamil Horror Story |",
-    "v": 3119,
-    "q": "2D animated story in this town"
    }
   ],
   "rules": [
@@ -3240,12 +3330,12 @@
   ],
   "rules_ts": "2026-12-15T11:07:08.328149",
   "analyses": [
-   "Here is a concise breakdown of the video:\n\n* **Hook:** Establishes a chilling rule immediately: *\"Don't open the door after dark.\"*\n* **Pacing:** Fast-paced (~1\u20132 seconds per cut), maintaining continuous tension and urgency.\n* **Visual Style:** Roblox-inspired 3D blocky animation featuring eerie horror lighting, scary facial transformations, and dramatic black-and-white flashback scenes.\n* **Story Structure:** Rule setup \u2192 Doppelg\u00e4nger mystery \u2192 Monster reveal \u2192 High-stakes chase \u2192 Triumphant resolution.\n* **Twist & Ending:** The real mom was outside\u2014the monster was inside for three days. The ",
    "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** A compelling mystery\u2014a two-ton bronze statue mysteriously rotates to face a new direction every single morning.\n* **Pacing:** Rapid and dynamic, averaging **1\u20132 seconds per cut** to sustain continuous viewer engagement.\n* **Visual Style:** 3D animated town environments paired with stylized, 2D stick-figure characters and embedded text captions.\n* **Story Structure:** Mystery setup $\\rightarrow$ failed official investigation $\\rightarrow$ night guard clue $\\rightarrow$ emotional reveal.\n* **Twist / Ending:** The statue is a tribute to an old",
    "* **Hook (0\u20133s):** Introduces a chilling urban legend: never open your door when someone knocks after dark.\n* **Pacing:** Fast and intense, averaging 1\u20132 seconds per cut to maintain momentum.\n* **Visual Style:** Blocky, low-poly Roblox-esque 3D animation juxtaposed with grotesque body-horror distortions.\n* **Story Structure:** Clear narrative arc: eerie premise $\\rightarrow$ uncanny discovery $\\rightarrow$ monster chase climax $\\rightarrow$ community resolution.\n* **Twist/Ending:** The creature was already inside for three days masquerading as Mom; united neighbors incinerate it with porch lig",
    "- **Hook:** Flaunts viral view counts (millions of views) on trending \u201cIn this Town\u201d videos, sparking immediate creator FOMO.\n- **Pacing:** Fast-paced, averaging 1\u20132 seconds per cut to sustain momentum.\n- **Visual Style:** Low-poly, Roblox/Minecraft-style 3D blocky animation with vibrant festival lighting and dynamic captions.\n- **Story Structure:** Problem/opportunity intro \u2192 software reveal (no Blender/Roblox needed) \u2192 quick step-by-step workflow \u2192 call to action.\n- **Ending/Twist:** Reveals AI generates the entire story, voice, and animation automatically, urging quick action before feed sa",
    "**Hook (0\u20133s):** Instantly grabs attention with a high-concept world rule: *\"Whatever kills you is what you become.\"*\n\n**Pacing:** Extremely rapid, averaging 1\u20132 seconds per cut to maintain constant visual interest alongside the voiceover narrative.\n\n**Visual Style:** Roblox-style 3D blocky animation featuring custom character models, glowing magical effects, and cinematic camera angles.\n\n**Story Structure:** Introduces world rules -> Inciting incident (Cinder King arrives) -> Imprisonment -> Lore revelation -> Climax/Cliffhanger.\n\n**Twist/Ending:** The protagonist isn't just a captive; he's b",
-   "Here is a brief breakdown of the video:\n\n* **Hook (0\u20133s):** High-stakes premise introduced immediately\u2014a tall, painless entity visits doors, giving everyone one hit; if he doesn't feel pain, you die.\n* **Pacing:** Fast-paced, averaging 1\u20132 seconds per cut to maintain intense narrative momentum.\n* **Visual Style:** Blocky, Roblox-inspired 3D animation contrasted with a tall, stylized animated protagonist.\n* **Story Structure:** Escalating montage of failed attacks (boxer, piano drop, nurse, parents) leading to the child protagonist\u2019s turn.\n* **Twist/Ending:** The entity steps on a Lego and winc"
+   "Here is a brief breakdown of the video:\n\n* **Hook (0\u20133s):** High-stakes premise introduced immediately\u2014a tall, painless entity visits doors, giving everyone one hit; if he doesn't feel pain, you die.\n* **Pacing:** Fast-paced, averaging 1\u20132 seconds per cut to maintain intense narrative momentum.\n* **Visual Style:** Blocky, Roblox-inspired 3D animation contrasted with a tall, stylized animated protagonist.\n* **Story Structure:** Escalating montage of failed attacks (boxer, piano drop, nurse, parents) leading to the child protagonist\u2019s turn.\n* **Twist/Ending:** The entity steps on a Lego and winc",
+   "Here is a breakdown of the video:\n\n* **Hook:** A 24-second countdown asks *\"WHO PULLS THE PLANE?\"*, showing three stickmen labeled **Ego**, **Lazy**, and **Discipline** pulling massive planes.\n* **Pacing & Visual Style:** Clean 2D split-screen animation running a continuous, fast-paced 25-second countdown with three synchronized vertical panels.\n* **Story Structure:** A competitive race against time contrasting three mindsets: Ego rushes recklessly, Lazy quits instantly, and Discipline moves steadily.\n* **Twist/Ending:** Discipline easily clears the runway (\"SAFE\"), Ego barely makes it (\"SAFE."
   ]
  }
 }
