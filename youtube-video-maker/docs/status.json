@@ -3,12 +3,6 @@
   {
    "mode": "make",
    "ok": true,
-   "time": "2026-11-29 00:57 UTC",
-   "msg": "What If Your Shadow Lived 10 Seconds in the Future? (private)"
-  },
-  {
-   "mode": "make",
-   "ok": true,
    "time": "2026-11-29 01:53 UTC",
    "msg": "What If Your Phone Camera Erased Everything It Captured? (private)"
   },
@@ -299,6 +293,12 @@
    "ok": true,
    "time": "2026-12-14 10:33 UTC",
    "msg": "What If a Camera Erased You? (held back)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-15 11:04 UTC",
+   "msg": "What If Your Phone Camera Erased Sound? (private)"
   }
  ],
  "videos": [
@@ -3018,16 +3018,138 @@
     "score": 8.6,
     "approved": true
    }
+  },
+  {
+   "title": "What If Your Phone Camera Erased Sound?",
+   "url": "https://youtube.com/shorts/4jos46pfV4k",
+   "privacy": "private",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T11:20:24.241792",
+   "id": "4jos46pfV4k",
+   "voice": "en-US-SteffanNeural",
+   "style": {
+    "category": "technology",
+    "hook": "question",
+    "ending": "twist",
+    "mood": "chaotic",
+    "format": "what if"
+   },
+   "hook": "What if your phone camera erased sound?",
+   "scenes": 16,
+   "thumb": "MUTED REALITY",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": false,
+   "desc1": "What if your phone camera erased sound? Leo finds out when his photos leave the world totally silent.",
+   "hero": "phone camera",
+   "held": false,
+   "gate": {
+    "approved": true,
+    "reasons": [],
+    "warnings": [
+     "Frame 3 shows narration 'with twenty' but no money or crowd is visible.; Frame 4 shows narration 'into pure' but the scene is inside a room instead of depicting"
+    ],
+    "vision": {
+     "match": 7,
+     "subject_visible": true,
+     "problems": [
+      "Frame 3 shows narration 'with twenty' but no money or crowd is visible.",
+      "Frame 4 shows narration 'into pure' but the scene is inside a room instead of depicting pure quiet bliss conceptually.",
+      "Frame 5 shows narration 'across the hot' but there are no cracks spiderwebbing across the screen yet.",
+      "Frame 6 shows narration 'or cover your' with the character just looking surprised instead of covering ears."
+     ]
+    },
+    "metrics": {
+     "length_s": 46.0,
+     "freeze_s": 0,
+     "loudness": -16.2,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 4.5,
+      "decision": "revise",
+      "reason": "The video fails approval because subject (4) and alignment (3) scores are well below the required threshold of 7 due to missing visual prompts in scenes 12 through 16.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 42,
+       "subject_visible": 0.69,
+       "cameras": 10,
+       "impacts": 1
+      }
+     },
+     {
+      "round": 2,
+      "score": 8.6,
+      "decision": "approve",
+      "reason": "The score improved significantly from 4.5 to 8.6 with strong narrative pacing, high alignment, and no automatic blockers.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 42,
+       "subject_visible": 1.0,
+       "cameras": 12,
+       "impacts": 1
+      }
+     }
+    ],
+    "score": 8.6,
+    "approved": true
+   }
   }
  ],
- "updated": "2026-12-14 10:33 UTC",
+ "updated": "2026-12-15 11:04 UTC",
  "quota": {
-  "date": "2026-12-14",
-  "used": 102
+  "date": "2026-12-15",
+  "used": 1802
  },
- "last_voice": "en-US-AriaNeural",
+ "last_voice": "en-US-SteffanNeural",
  "learn": {
   "market": [
+   {
+    "t": "Death World 2...\ud83e\udea6 #shorts #roblox #viral",
+    "v": 16707991,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "In this town, everybody gets one hit on the No Pain Feeler Guy. #shorts",
+    "v": 2126380,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "In this town, every Friday, the ground sings. #shorts",
+    "v": 1727258,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "#foryou\u00a0#funny\u00a0#lifeisbutadream\u00a0#storytime\u00a0#youtubeshorts\u00a0#memes\u00a0#viralvideo\u00a0#fu",
+    "v": 958519,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "Er soll ein kleines Kind operieren \ud83d\ude30\ud83d\ude22 #deutschecomedy #emotionalstory #story #co",
+    "v": 775449,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "Fourteen \u2744\ufe0f #roblox #viral #shorts #entertainment #relatable",
+    "v": 547408,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "What Happens When a Deredere Dates a Dandere? \ud83d\udc97 (Yuri)",
+    "v": 532048,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "I can NEVER Adopt a Hamster AGAIN. #shorts",
+    "v": 385073,
+    "q": "animated storytime funny shorts"
+   },
    {
     "t": "In this town, you never open the door after dark\ud83d\udeaa #inthistown #roblox #animation",
     "v": 295628,
@@ -3107,63 +3229,23 @@
     "t": "\u0b95\u0bbf\u0bb0\u0bbe\u0bae\u0ba4\u0bcd\u0ba4\u0bc1 \u0ba4\u0bc6\u0bb0\u0bc1\u0bb5\u0bbf\u0bb3\u0b95\u0bcd\u0b95\u0bc1\u0b95\u0bb3\u0bcd \u0bb0\u0bbe\u0ba4\u0bcd\u0ba4\u0bbf\u0bb0\u0bbf\u0baf\u0bbf\u0bb2\u0bcd \u0ba4\u0bbe\u0ba9\u0bbe\u0b95 \u0b85\u0ba3\u0bc8\u0bb5\u0ba4\u0bc1 \u0b8f\u0ba9\u0bcd? \ud83d\ude31 | Tamil Horror Story |",
     "v": 3119,
     "q": "2D animated story in this town"
-   },
-   {
-    "t": "NEVER Press THIS Button in a Helicopter in Chicken Gun... \ud83d\ude81\ud83d\udca5 #shorts #chickengun",
-    "v": 54369,
-    "q": "never touch the button animation"
-   },
-   {
-    "t": "Never Press the Close-Door Button",
-    "v": 29467,
-    "q": "never touch the button animation"
-   },
-   {
-    "t": "Never press the secret button on her chair \ud83d\ude02\ud83e\ude91 #shorts",
-    "v": 28207,
-    "q": "never touch the button animation"
-   },
-   {
-    "t": "NUNCA APERTE O BOT\u00c3O VERMELHO DESSA CIDADE!",
-    "v": 26996,
-    "q": "never touch the button animation"
-   },
-   {
-    "t": "Never Press the Sicnorp Button \ud83d\udfe3 (Third Option Theory)",
-    "v": 26468,
-    "q": "never touch the button animation"
-   },
-   {
-    "t": "Never press the \u22121000 button \ud83d\uded7 #shorts #funny",
-    "v": 24371,
-    "q": "never touch the button animation"
-   },
-   {
-    "t": "NEVER PRESS THE RED BUTTON! \ud83d\ude02\ud83d\udd34 Sonic vs SpongeBob vs Patrick! \ud83d\ude31#shorts #sonicau ",
-    "v": 22424,
-    "q": "never touch the button animation"
-   },
-   {
-    "t": "NEVER Press THIS Button in Chicken Gun Sandbox... \ud83c\udff0\u274c #shorts #chickengun",
-    "v": 20049,
-    "q": "never touch the button animation"
    }
   ],
   "rules": [
    "Start titles with 'What If', as titles starting with 'This' or 'Never' received zero views. (weak evidence)",
-   "Focus on themes centered on 'erasing', which drove all channel likes and the top view counts. (weak evidence)",
+   "Focus on themes centered on 'erasing', which drove all channel likes and top views. (weak evidence)",
    "Include phone camera concepts, which produced the top video with 9 views and 2 likes. (weak evidence)",
-   "Avoid formats like 'never touch', 'in this town', and 'day in the life', as they got minimal or zero views. (weak evidence)",
-   "Avoid shadow, step, hiccup, and mirror topics, as none of those videos received any likes. (weak evidence)"
+   "Avoid formats like 'never touch', 'in this town', and 'day in the life', which received zero likes. (weak evidence)",
+   "Avoid shadow, step, hiccup, and mirror topics, as none of these videos received any likes. (weak evidence)"
   ],
-  "rules_ts": "2026-12-14T04:45:14.472229",
+  "rules_ts": "2026-12-15T11:07:08.328149",
   "analyses": [
-   "* **First 3 Seconds Hook:** The character joyfully buys an expensive helicopter, boasting, \u201cI\u2019m the king of the sky!\u201d\n* **Pacing:** Rapid, averaging 2\u20133 seconds per cut.\n* **Visual Style:** 3D low-poly mobile game environment overlaid with animated 2D cartoon avatars, bold subtitles, and vibrant UI icons.\n* **Story Structure:** Setup (buying vehicle), conflict (pressing the wrong eject button and freefalling), false relief (surviving landing), and climax.\n* **Twist Ending:** He survives the giant fall with 1 HP, only to be instantly squashed by his falling helicopter.\n* **Viewer Retention:** R",
-   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** Relatable micro-dilemma (\"someone running for your elevator\") followed by a bold premise (\"that's a mistake\") instantly sparks curiosity.\n* **Pacing:** Fast-paced cuts (~1.5 to 2 seconds per shot) keep energy high and narrative moving rapidly.\n* **Visual Style:** Minimalist 2D line-art animation featuring bold outlines, vibrant colors, and exaggerated facial expressions.\n* **Story Structure:** Relatable scenario \u2192 absurd secret premise (wire to Dave) \u2192 tragicomedy backstory \u2192 absurd climax & resolution.\n* **Twist/Ending:** Spamming the butt",
    "Here is a concise breakdown of the video:\n\n* **Hook:** Establishes a chilling rule immediately: *\"Don't open the door after dark.\"*\n* **Pacing:** Fast-paced (~1\u20132 seconds per cut), maintaining continuous tension and urgency.\n* **Visual Style:** Roblox-inspired 3D blocky animation featuring eerie horror lighting, scary facial transformations, and dramatic black-and-white flashback scenes.\n* **Story Structure:** Rule setup \u2192 Doppelg\u00e4nger mystery \u2192 Monster reveal \u2192 High-stakes chase \u2192 Triumphant resolution.\n* **Twist & Ending:** The real mom was outside\u2014the monster was inside for three days. The ",
    "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** A compelling mystery\u2014a two-ton bronze statue mysteriously rotates to face a new direction every single morning.\n* **Pacing:** Rapid and dynamic, averaging **1\u20132 seconds per cut** to sustain continuous viewer engagement.\n* **Visual Style:** 3D animated town environments paired with stylized, 2D stick-figure characters and embedded text captions.\n* **Story Structure:** Mystery setup $\\rightarrow$ failed official investigation $\\rightarrow$ night guard clue $\\rightarrow$ emotional reveal.\n* **Twist / Ending:** The statue is a tribute to an old",
    "* **Hook (0\u20133s):** Introduces a chilling urban legend: never open your door when someone knocks after dark.\n* **Pacing:** Fast and intense, averaging 1\u20132 seconds per cut to maintain momentum.\n* **Visual Style:** Blocky, low-poly Roblox-esque 3D animation juxtaposed with grotesque body-horror distortions.\n* **Story Structure:** Clear narrative arc: eerie premise $\\rightarrow$ uncanny discovery $\\rightarrow$ monster chase climax $\\rightarrow$ community resolution.\n* **Twist/Ending:** The creature was already inside for three days masquerading as Mom; united neighbors incinerate it with porch lig",
-   "- **Hook:** Flaunts viral view counts (millions of views) on trending \u201cIn this Town\u201d videos, sparking immediate creator FOMO.\n- **Pacing:** Fast-paced, averaging 1\u20132 seconds per cut to sustain momentum.\n- **Visual Style:** Low-poly, Roblox/Minecraft-style 3D blocky animation with vibrant festival lighting and dynamic captions.\n- **Story Structure:** Problem/opportunity intro \u2192 software reveal (no Blender/Roblox needed) \u2192 quick step-by-step workflow \u2192 call to action.\n- **Ending/Twist:** Reveals AI generates the entire story, voice, and animation automatically, urging quick action before feed sa"
+   "- **Hook:** Flaunts viral view counts (millions of views) on trending \u201cIn this Town\u201d videos, sparking immediate creator FOMO.\n- **Pacing:** Fast-paced, averaging 1\u20132 seconds per cut to sustain momentum.\n- **Visual Style:** Low-poly, Roblox/Minecraft-style 3D blocky animation with vibrant festival lighting and dynamic captions.\n- **Story Structure:** Problem/opportunity intro \u2192 software reveal (no Blender/Roblox needed) \u2192 quick step-by-step workflow \u2192 call to action.\n- **Ending/Twist:** Reveals AI generates the entire story, voice, and animation automatically, urging quick action before feed sa",
+   "**Hook (0\u20133s):** Instantly grabs attention with a high-concept world rule: *\"Whatever kills you is what you become.\"*\n\n**Pacing:** Extremely rapid, averaging 1\u20132 seconds per cut to maintain constant visual interest alongside the voiceover narrative.\n\n**Visual Style:** Roblox-style 3D blocky animation featuring custom character models, glowing magical effects, and cinematic camera angles.\n\n**Story Structure:** Introduces world rules -> Inciting incident (Cinder King arrives) -> Imprisonment -> Lore revelation -> Climax/Cliffhanger.\n\n**Twist/Ending:** The protagonist isn't just a captive; he's b",
+   "Here is a brief breakdown of the video:\n\n* **Hook (0\u20133s):** High-stakes premise introduced immediately\u2014a tall, painless entity visits doors, giving everyone one hit; if he doesn't feel pain, you die.\n* **Pacing:** Fast-paced, averaging 1\u20132 seconds per cut to maintain intense narrative momentum.\n* **Visual Style:** Blocky, Roblox-inspired 3D animation contrasted with a tall, stylized animated protagonist.\n* **Story Structure:** Escalating montage of failed attacks (boxer, piano drop, nurse, parents) leading to the child protagonist\u2019s turn.\n* **Twist/Ending:** The entity steps on a Lego and winc"
   ]
  }
 }
