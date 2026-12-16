@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "mode": "make",
-   "ok": true,
-   "time": "2026-11-29 04:54 UTC",
-   "msg": "What If Your Mirror Showed Who Was Thinking of You? (private)"
-  },
-  {
    "mode": "checkup",
    "ok": true,
    "time": "2026-11-29 05:36 UTC",
@@ -299,6 +293,12 @@
    "ok": true,
    "time": "2026-12-15 16:29 UTC",
    "msg": "What If a Door Duplicated Everything You Threw? (held back)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-16 06:51 UTC",
+   "msg": "What If Your Phone Camera Erased the Floor? (private)"
   }
  ],
  "videos": [
@@ -3190,16 +3190,185 @@
     "score": 5.8,
     "approved": false
    }
+  },
+  {
+   "title": "What If Your Phone Camera Erased the Floor?",
+   "url": "https://youtube.com/shorts/wPmFU7EYaEM",
+   "privacy": "private",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T07:06:44.050313",
+   "id": "wPmFU7EYaEM",
+   "voice": "en-US-JennyNeural",
+   "style": {
+    "category": "technology",
+    "hook": "shocking event",
+    "ending": "twist",
+    "mood": "creepy",
+    "format": "in this town"
+   },
+   "hook": "In this town, every photo erases a floor.",
+   "scenes": 16,
+   "thumb": "DON'T LOOK DOWN!",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": false,
+   "desc1": "Taking a photo with this phone camera erases the floor beneath your feet. Leo snaps the pavement, causing the whole bloc",
+   "hero": "phone camera",
+   "held": false,
+   "gate": {
+    "approved": true,
+    "reasons": [],
+    "warnings": [],
+    "vision": [
+     {
+      "match": 9,
+      "subject_visible": true,
+      "problems": []
+     },
+     {
+      "match": 6,
+      "subject_visible": true,
+      "problems": [
+       "Text on the left sign is cut off"
+      ]
+     },
+     {
+      "match": 5,
+      "subject_visible": true,
+      "problems": [
+       "Sign on the left is heavily cropped",
+       "Action does not clearly match 'basement levels spill upward across the entire shattered block'"
+      ]
+     },
+     {
+      "match": 4,
+      "subject_visible": true,
+      "problems": [
+       "No wooden frame visible, despite the narration"
+      ]
+     },
+     {
+      "match": 5,
+      "subject_visible": true,
+      "problems": [
+       "Screen is not cracked in the visuals despite the narration saying 'screen cracks into a spiderweb pattern'"
+      ]
+     },
+     {
+      "match": 7,
+      "subject_visible": true,
+      "problems": [
+       "Phone is overlaid directly over the character awkwardly"
+      ]
+     }
+    ],
+    "metrics": {
+     "length_s": 55.5,
+     "freeze_s": 1.4,
+     "loudness": -16.4,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 6.5,
+      "decision": "revise",
+      "reason": "The subject score is 6, which fails the requirement of 7 or higher due to the phone camera dropping off screen in 7 scenes.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 48,
+       "subject_visible": 0.62,
+       "cameras": 11,
+       "impacts": 5
+      }
+     },
+     {
+      "round": 2,
+      "score": 2.7,
+      "decision": "revise",
+      "reason": "The score dropped heavily from 6.5 to 2.7 because visual descriptions are missing for scenes 4 through 16, breaking visual alignment and failing key quality metrics.",
+      "blockers": [
+       "vary the character actions more (use at least 4 different actions)"
+      ],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 52,
+       "subject_visible": 0.62,
+       "cameras": 6,
+       "impacts": 1
+      }
+     },
+     {
+      "round": 3,
+      "score": 8.0,
+      "decision": "revise",
+      "reason": "The score improved significantly to 8.0, but multiple scenes still violate the strict rule of keeping the subject visible on screen.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 51,
+       "subject_visible": 0.69,
+       "cameras": 11,
+       "impacts": 5
+      }
+     }
+    ],
+    "score": 8.0,
+    "approved": false
+   }
   }
  ],
- "updated": "2026-12-15 16:29 UTC",
+ "updated": "2026-12-16 06:51 UTC",
  "quota": {
   "date": "2026-12-15",
-  "used": 1904
+  "used": 3706
  },
- "last_voice": "en-US-BrianNeural",
+ "last_voice": "en-US-JennyNeural",
  "learn": {
   "market": [
+   {
+    "t": "Death World 2...\ud83e\udea6 #shorts #roblox #viral",
+    "v": 16892679,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "In this town, everybody gets one hit on the No Pain Feeler Guy. #shorts",
+    "v": 2355283,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "In this town, every Friday, the ground sings. #shorts",
+    "v": 1799039,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "Er soll ein kleines Kind operieren \ud83d\ude30\ud83d\ude22 #deutschecomedy #emotionalstory #story #co",
+    "v": 776098,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "Fourteen \u2744\ufe0f #roblox #viral #shorts #entertainment #relatable",
+    "v": 557183,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "What Happens When a Deredere Dates a Dandere? \ud83d\udc97 (Yuri)",
+    "v": 532919,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "Jonas ist der CEO?! \ud83c\udf4a\ud83d\ude02#comedy #humor #lustig #deutschcomedy #shorts #deutsch #an",
+    "v": 295579,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "LA PRIMERA CARICATURA DE PELUSAESTRELLA \ud83d\ude28\u2665\ufe0f #humor #storytime #historias #shorts",
+    "v": 253360,
+    "q": "animated storytime funny shorts"
+   },
    {
     "t": "Take the Risk, Not the Crowd \ud83d\udeaa | Stickman Story #motivation #masteringdiscipline",
     "v": 1176244,
@@ -3279,46 +3448,6 @@
     "t": "I can NEVER Adopt a Hamster AGAIN. #shorts",
     "v": 385073,
     "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "In this town, you never open the door after dark\ud83d\udeaa #inthistown #roblox #animation",
-    "v": 295628,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "How To Make In This Town Videos (Roblox Animation)",
-    "v": 41693,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "The Statue That Kept Moving",
-    "v": 25745,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "Would you pay 1 hour for a kiss? \ud83d\udc8b\u23f3 #roblox #animation #shorts",
-    "v": 20933,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "In this town everyone goes to school...except me #shorts #inthisworld #animation",
-    "v": 20766,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "\u0b87\u0bb0\u0bb5\u0bbf\u0bb2\u0bcd \u0bb5\u0ba8\u0bcd\u0ba4 \u0b85\u0bb4\u0b95\u0bbf \u0b95\u0b9f\u0bc8\u0b9a\u0bbf\u0baf\u0bbf\u0bb2\u0bcd \u0baa\u0bc7\u0baf\u0bbe\u0b95 \u0bae\u0bbe\u0bb1\u0bbf\u0ba9\u0bbe\u0bb3\u0bcd! \ud83d\ude31\ud83d\udc7b | Tamil 2D Horror Story",
-    "v": 19235,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "Har Town ka Monster Hota Hai, Hamara Sirf Jelly! \ud83d\ude33#bts",
-    "v": 8886,
-    "q": "2D animated story in this town"
-   },
-   {
-    "t": "The STRANGEST Rule in This Town! \ud83d\ude02\ud83d\ude31 | Roblox Story #montagem",
-    "v": 3505,
-    "q": "2D animated story in this town"
    }
   ],
   "rules": [
@@ -3330,12 +3459,12 @@
   ],
   "rules_ts": "2026-12-15T11:07:08.328149",
   "analyses": [
-   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** A compelling mystery\u2014a two-ton bronze statue mysteriously rotates to face a new direction every single morning.\n* **Pacing:** Rapid and dynamic, averaging **1\u20132 seconds per cut** to sustain continuous viewer engagement.\n* **Visual Style:** 3D animated town environments paired with stylized, 2D stick-figure characters and embedded text captions.\n* **Story Structure:** Mystery setup $\\rightarrow$ failed official investigation $\\rightarrow$ night guard clue $\\rightarrow$ emotional reveal.\n* **Twist / Ending:** The statue is a tribute to an old",
-   "* **Hook (0\u20133s):** Introduces a chilling urban legend: never open your door when someone knocks after dark.\n* **Pacing:** Fast and intense, averaging 1\u20132 seconds per cut to maintain momentum.\n* **Visual Style:** Blocky, low-poly Roblox-esque 3D animation juxtaposed with grotesque body-horror distortions.\n* **Story Structure:** Clear narrative arc: eerie premise $\\rightarrow$ uncanny discovery $\\rightarrow$ monster chase climax $\\rightarrow$ community resolution.\n* **Twist/Ending:** The creature was already inside for three days masquerading as Mom; united neighbors incinerate it with porch lig",
    "- **Hook:** Flaunts viral view counts (millions of views) on trending \u201cIn this Town\u201d videos, sparking immediate creator FOMO.\n- **Pacing:** Fast-paced, averaging 1\u20132 seconds per cut to sustain momentum.\n- **Visual Style:** Low-poly, Roblox/Minecraft-style 3D blocky animation with vibrant festival lighting and dynamic captions.\n- **Story Structure:** Problem/opportunity intro \u2192 software reveal (no Blender/Roblox needed) \u2192 quick step-by-step workflow \u2192 call to action.\n- **Ending/Twist:** Reveals AI generates the entire story, voice, and animation automatically, urging quick action before feed sa",
    "**Hook (0\u20133s):** Instantly grabs attention with a high-concept world rule: *\"Whatever kills you is what you become.\"*\n\n**Pacing:** Extremely rapid, averaging 1\u20132 seconds per cut to maintain constant visual interest alongside the voiceover narrative.\n\n**Visual Style:** Roblox-style 3D blocky animation featuring custom character models, glowing magical effects, and cinematic camera angles.\n\n**Story Structure:** Introduces world rules -> Inciting incident (Cinder King arrives) -> Imprisonment -> Lore revelation -> Climax/Cliffhanger.\n\n**Twist/Ending:** The protagonist isn't just a captive; he's b",
    "Here is a brief breakdown of the video:\n\n* **Hook (0\u20133s):** High-stakes premise introduced immediately\u2014a tall, painless entity visits doors, giving everyone one hit; if he doesn't feel pain, you die.\n* **Pacing:** Fast-paced, averaging 1\u20132 seconds per cut to maintain intense narrative momentum.\n* **Visual Style:** Blocky, Roblox-inspired 3D animation contrasted with a tall, stylized animated protagonist.\n* **Story Structure:** Escalating montage of failed attacks (boxer, piano drop, nurse, parents) leading to the child protagonist\u2019s turn.\n* **Twist/Ending:** The entity steps on a Lego and winc",
-   "Here is a breakdown of the video:\n\n* **Hook:** A 24-second countdown asks *\"WHO PULLS THE PLANE?\"*, showing three stickmen labeled **Ego**, **Lazy**, and **Discipline** pulling massive planes.\n* **Pacing & Visual Style:** Clean 2D split-screen animation running a continuous, fast-paced 25-second countdown with three synchronized vertical panels.\n* **Story Structure:** A competitive race against time contrasting three mindsets: Ego rushes recklessly, Lazy quits instantly, and Discipline moves steadily.\n* **Twist/Ending:** Discipline easily clears the runway (\"SAFE\"), Ego barely makes it (\"SAFE."
+   "Here is a breakdown of the video:\n\n* **Hook:** A 24-second countdown asks *\"WHO PULLS THE PLANE?\"*, showing three stickmen labeled **Ego**, **Lazy**, and **Discipline** pulling massive planes.\n* **Pacing & Visual Style:** Clean 2D split-screen animation running a continuous, fast-paced 25-second countdown with three synchronized vertical panels.\n* **Story Structure:** A competitive race against time contrasting three mindsets: Ego rushes recklessly, Lazy quits instantly, and Discipline moves steadily.\n* **Twist/Ending:** Discipline easily clears the runway (\"SAFE\"), Ego barely makes it (\"SAFE.",
+   "Here is a concise breakdown of the video:\n\n* **First-3-Seconds Hook:** Establishes an intriguing world rule: dying turns you into whatever killed you.\n* **Pacing:** Rapid narrative transitions with cuts occurring every 1.5 to 2 seconds.\n* **Visual Style:** 3D Roblox-style blocky animation featuring dynamic lighting, stylized characters, and prominent caption overlays.\n* **Story Structure:** Classic three-act flow: lore setup/world-building, capture by the Cinder King, and a prison revelation triggering the climax.\n* **Twist/Ending:** The old man reveals the lake monster is using the protagonis",
+   "Here is a summary of the video:\n\n* **Hook:** Establishes a high-stakes premise: every resident gets one hit on an unfeeling, giant stranger\u2014or they die.\n* **Pacing:** Fast-paced and energetic, averaging 0.8 to 1.2 seconds per cut.\n* **Visual Style:** Blocky, *Roblox*-inspired character animation contrasted with a tall, stylized anime-like figure.\n* **Story Structure:** Escalating montage showing townspeople's failed attacks, culminating in the child narrator's turn.\n* **Twist/Ending:** The stranger steps barefoot on a Lego brick and feels pain, unlocking the rule that it is now *his* turn to s"
   ]
  }
 }
