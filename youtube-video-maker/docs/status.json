@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "mode": "checkup",
-   "ok": true,
-   "time": "2026-11-29 05:36 UTC",
-   "msg": "Channel: 2 subs, 0 views\nWhat If Erasing Bad Memories Made a Mons: 4 views\nWhat If Your Shadow Lived 10 Seconds in : 3 views\nWhat If Your Phone Camera Erased Everyth: 8 views\nWhat If Your Mirror Showed Who Was Think: 0 views"
-  },
-  {
    "mode": "make",
    "ok": false,
    "time": "2026-11-29 15:34 UTC",
@@ -299,6 +293,12 @@
    "ok": true,
    "time": "2026-12-16 06:51 UTC",
    "msg": "What If Your Phone Camera Erased the Floor? (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-16 10:07 UTC",
+   "msg": "What Happens When a Camera Erases Memories? (held back)"
   }
  ],
  "videos": [
@@ -3318,17 +3318,179 @@
     ],
     "score": 8.0,
     "approved": false
+   },
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "What Happens When a Camera Erases Memories?",
+   "url": "",
+   "privacy": "held back",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T10:21:01.951167",
+   "id": null,
+   "voice": "en-US-GuyNeural",
+   "style": {
+    "category": "technology",
+    "hook": "shocking event",
+    "ending": "cliffhanger",
+    "mood": "creepy",
+    "format": "in this village"
+   },
+   "hook": "In this village, an erasing camera snaps memories.",
+   "scenes": 16,
+   "thumb": "VILLAGE VANISHES",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": false,
+   "desc1": "In a quiet village, a mysterious camera wipes memories with every flash, sparking terror. When Leo points it at a thief,",
+   "hero": "camera",
+   "held": true,
+   "gate": {
+    "approved": false,
+    "reasons": [
+     "2.4s of frozen, non-moving frames"
+    ],
+    "warnings": [],
+    "vision": [
+     {
+      "match": 8,
+      "subject_visible": true,
+      "problems": []
+     },
+     {
+      "match": 7,
+      "subject_visible": true,
+      "problems": [
+       "The camera subject is not shown in this frame",
+       "Unidentified asset cropped and cut off on the left edge"
+      ]
+     },
+     {
+      "match": 5,
+      "subject_visible": true,
+      "problems": [
+       "The character merely turns translucent rather than dissolving into silent floating white ghosts",
+       "Unidentified asset cropped and cut off on the left edge"
+      ]
+     },
+     {
+      "match": 3,
+      "subject_visible": true,
+      "problems": [
+       "No camera flash effect is depicted",
+       "The sky is not darkened as stated in the narration"
+      ]
+     },
+     {
+      "match": 5,
+      "subject_visible": true,
+      "problems": [
+       "No flashing effect is visible on the camera",
+       "Static frame reused without new animation"
+      ]
+     },
+     {
+      "match": 4,
+      "subject_visible": true,
+      "problems": [
+       "No visual prompt or graphics for the subscribe call to action",
+       "Static frame reused from previous scenes without action"
+      ]
+     }
+    ],
+    "metrics": {
+     "length_s": 51.0,
+     "freeze_s": 2.4,
+     "loudness": -16.3,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 6.6,
+      "decision": "revise",
+      "reason": "The draft fails to meet the strict quality bar because the subject score is 6 and alignment is 6, with multiple visual mismatches in key scenes.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 42,
+       "subject_visible": 0.69,
+       "cameras": 11,
+       "impacts": 6
+      }
+     },
+     {
+      "round": 2,
+      "score": 8.6,
+      "decision": "approve",
+      "reason": "Scores rose to 8.6 and all key metrics meet the minimum, with no blockers.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 42,
+       "subject_visible": 0.75,
+       "cameras": 11,
+       "impacts": 6
+      }
+     }
+    ],
+    "score": 8.6,
+    "approved": true
    }
   }
  ],
- "updated": "2026-12-16 06:51 UTC",
+ "updated": "2026-12-16 10:07 UTC",
  "quota": {
-  "date": "2026-12-15",
-  "used": 3706
+  "date": "2026-12-16",
+  "used": 102
  },
- "last_voice": "en-US-JennyNeural",
+ "last_voice": "en-US-GuyNeural",
  "learn": {
   "market": [
+   {
+    "t": "What If A Goldfish Never Stopped Growing",
+    "v": 4842658,
+    "q": "what if animation story"
+   },
+   {
+    "t": "Punjabi Is Easy Right? \ud83c\udfb6\ud83d\udc26 (Until The Dhol Drops!) #shorts #whatif",
+    "v": 3505309,
+    "q": "what if animation story"
+   },
+   {
+    "t": "The 25th Hunger Games: The Story of The First Quarter Quell",
+    "v": 3253714,
+    "q": "what if animation story"
+   },
+   {
+    "t": "What If Katniss Never Volunteered for Prim? #shorts #hungergames #fanfiction",
+    "v": 2807048,
+    "q": "what if animation story"
+   },
+   {
+    "t": "Tefeci yanl\u0131\u015f babayla u\u011fra\u015ft\u0131 #k\u0131ssa #animasyon #hikaye #d\u00fc\u011f\u00fcn #e\u011ferci",
+    "v": 1806034,
+    "q": "what if animation story"
+   },
+   {
+    "t": "What If You Went to School in India? \ud83c\uddee\ud83c\uddf3 6AM to 8PM",
+    "v": 1343499,
+    "q": "what if animation story"
+   },
+   {
+    "t": "If You Were God, Would You Let Him Say No?  #animation",
+    "v": 1309739,
+    "q": "what if animation story"
+   },
+   {
+    "t": "What If India Was Erased From the Map? \ud83c\udf0d\u274c #whatif #animation #facts #india",
+    "v": 1225309,
+    "q": "what if animation story"
+   },
    {
     "t": "Death World 2...\ud83e\udea6 #shorts #roblox #viral",
     "v": 16892679,
@@ -3408,56 +3570,16 @@
     "t": "Anger vs Obsession \ud83d\udd25 Who Beats Anger? #shorts #stickman #discipline #motivation ",
     "v": 166215,
     "q": "stickman animation story"
-   },
-   {
-    "t": "Death World 2...\ud83e\udea6 #shorts #roblox #viral",
-    "v": 16707991,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "In this town, everybody gets one hit on the No Pain Feeler Guy. #shorts",
-    "v": 2126380,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "In this town, every Friday, the ground sings. #shorts",
-    "v": 1727258,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "#foryou\u00a0#funny\u00a0#lifeisbutadream\u00a0#storytime\u00a0#youtubeshorts\u00a0#memes\u00a0#viralvideo\u00a0#fu",
-    "v": 958519,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "Er soll ein kleines Kind operieren \ud83d\ude30\ud83d\ude22 #deutschecomedy #emotionalstory #story #co",
-    "v": 775449,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "Fourteen \u2744\ufe0f #roblox #viral #shorts #entertainment #relatable",
-    "v": 547408,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "What Happens When a Deredere Dates a Dandere? \ud83d\udc97 (Yuri)",
-    "v": 532048,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "I can NEVER Adopt a Hamster AGAIN. #shorts",
-    "v": 385073,
-    "q": "animated storytime funny shorts"
    }
   ],
   "rules": [
-   "Start titles with 'What If', as titles starting with 'This' or 'Never' received zero views. (weak evidence)",
-   "Focus on themes centered on 'erasing', which drove all channel likes and top views. (weak evidence)",
+   "Start titles with 'What If', as titles starting with 'This' or 'Never' received zero views and zero likes. (weak evidence)",
+   "Focus themes on 'erasing', which drove all channel likes and top views. (weak evidence)",
    "Include phone camera concepts, which produced the top video with 9 views and 2 likes. (weak evidence)",
-   "Avoid formats like 'never touch', 'in this town', and 'day in the life', which received zero likes. (weak evidence)",
-   "Avoid shadow, step, hiccup, and mirror topics, as none of these videos received any likes. (weak evidence)"
+   "Avoid formats like 'never touch', 'in this town', and 'day in the life', which got zero likes. (weak evidence)",
+   "Avoid topics like shadows, steps, hiccups, and mirrors, as none received any likes. (weak evidence)"
   ],
-  "rules_ts": "2026-12-15T11:07:08.328149",
+  "rules_ts": "2026-12-16T10:08:14.431533",
   "analyses": [
    "- **Hook:** Flaunts viral view counts (millions of views) on trending \u201cIn this Town\u201d videos, sparking immediate creator FOMO.\n- **Pacing:** Fast-paced, averaging 1\u20132 seconds per cut to sustain momentum.\n- **Visual Style:** Low-poly, Roblox/Minecraft-style 3D blocky animation with vibrant festival lighting and dynamic captions.\n- **Story Structure:** Problem/opportunity intro \u2192 software reveal (no Blender/Roblox needed) \u2192 quick step-by-step workflow \u2192 call to action.\n- **Ending/Twist:** Reveals AI generates the entire story, voice, and animation automatically, urging quick action before feed sa",
    "**Hook (0\u20133s):** Instantly grabs attention with a high-concept world rule: *\"Whatever kills you is what you become.\"*\n\n**Pacing:** Extremely rapid, averaging 1\u20132 seconds per cut to maintain constant visual interest alongside the voiceover narrative.\n\n**Visual Style:** Roblox-style 3D blocky animation featuring custom character models, glowing magical effects, and cinematic camera angles.\n\n**Story Structure:** Introduces world rules -> Inciting incident (Cinder King arrives) -> Imprisonment -> Lore revelation -> Climax/Cliffhanger.\n\n**Twist/Ending:** The protagonist isn't just a captive; he's b",
