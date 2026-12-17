@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "mode": "make",
-   "ok": false,
-   "time": "2026-11-29 23:10 UTC",
-   "msg": "'str' object has no attribute 'get'"
-  },
-  {
    "mode": "checkup",
    "ok": true,
    "time": "2026-11-29 23:19 UTC",
@@ -299,6 +293,12 @@
    "ok": true,
    "time": "2026-12-17 03:06 UTC",
    "msg": "What If Your Phone Camera Erased Your Face? (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-17 18:45 UTC",
+   "msg": "What Happens If You Touch the Erasing Camera? (private)"
   }
  ],
  "videos": [
@@ -3652,17 +3652,189 @@
     ],
     "score": 9.0,
     "approved": false
+   },
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "What Happens If You Touch the Erasing Camera?",
+   "url": "https://youtube.com/shorts/pRi2UGqigJ0",
+   "privacy": "private",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T19:12:44.072862",
+   "id": "pRi2UGqigJ0",
+   "voice": "en-AU-WilliamNeural",
+   "style": {
+    "category": "technology",
+    "hook": "countdown or rule",
+    "ending": "cliffhanger",
+    "mood": "creepy",
+    "format": "never touch"
+   },
+   "hook": "Nobody touches the ancient erasing camera.",
+   "scenes": 16,
+   "thumb": "NEVER PRESS THIS",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": false,
+   "desc1": "Tapping this ancient erasing camera instantly vanishes reality piece by piece. When Leo accidentally triggers the glass ",
+   "hero": "erasing camera",
+   "held": false,
+   "gate": {
+    "approved": true,
+    "reasons": [],
+    "warnings": [],
+    "vision": [
+     {
+      "match": 9,
+      "subject_visible": true,
+      "problems": []
+     },
+     {
+      "match": 8,
+      "subject_visible": true,
+      "problems": [
+       "Character is holding a small camera instead of the giant erasing camera",
+       "no antique wooden desk visible"
+      ]
+     },
+     {
+      "match": 7,
+      "subject_visible": true,
+      "problems": [
+       "Giant camera is shown instead of flashing/erasing floorboards"
+      ]
+     },
+     {
+      "match": 6,
+      "subject_visible": true,
+      "problems": [
+       "Character changed appearance completely from blue to green",
+       "watch is not visible"
+      ]
+     },
+     {
+      "match": 6,
+      "subject_visible": true,
+      "problems": [
+       "Character is aiming the camera sideways rather than at her feet"
+      ]
+     },
+     {
+      "match": 8,
+      "subject_visible": true,
+      "problems": [
+       "Character changed back to blue",
+       "giant camera shown again"
+      ]
+     }
+    ],
+    "metrics": {
+     "length_s": 45.0,
+     "freeze_s": 0,
+     "loudness": -15.8,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 7.6,
+      "decision": "revise",
+      "reason": "Alignment scored 6, failing our strict requirement of at least 7 due to multiple text-visual mismatches across key scenes.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 42,
+       "subject_visible": 0.62,
+       "cameras": 7,
+       "impacts": 1
+      }
+     },
+     {
+      "round": 2,
+      "score": 8.5,
+      "decision": "revise",
+      "reason": "Score improved to 8.5, but visual mismatches in Scene 8 and emotion errors in Scene 13 must be corrected before final render.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 42,
+       "subject_visible": 0.94,
+       "cameras": 10,
+       "impacts": 5
+      }
+     },
+     {
+      "round": 3,
+      "score": 8.8,
+      "decision": "approve",
+      "reason": "The draft improved to an 8.8 with all core metrics exceeding the required threshold of 7 and no automatic blockers present.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 41,
+       "subject_visible": 1.0,
+       "cameras": 10,
+       "impacts": 5
+      }
+     }
+    ],
+    "score": 8.8,
+    "approved": true
    }
   }
  ],
- "updated": "2026-12-17 03:06 UTC",
+ "updated": "2026-12-17 18:45 UTC",
  "quota": {
-  "date": "2026-12-16",
-  "used": 3706
+  "date": "2026-12-17",
+  "used": 1802
  },
- "last_voice": "en-US-SteffanNeural",
+ "last_voice": "en-AU-WilliamNeural",
  "learn": {
   "market": [
+   {
+    "t": "From Fallen Sugarcane to a Fresh Juice Stall\ud83c\udf31 Indian Village Life ASMR| Ghibli S",
+    "v": 15076540,
+    "q": "in this village animation"
+   },
+   {
+    "t": "Kadake Ki Sardi Mein Khet Mein Chulhe Par Garma Garam Parathe\ud83c\udf3b | Cozy Village Li",
+    "v": 12131704,
+    "q": "in this village animation"
+   },
+   {
+    "t": "90s Indian Village Atta Chakki \ud83c\udf3e| Ghibli ASMR #shorts",
+    "v": 10949025,
+    "q": "in this village animation"
+   },
+   {
+    "t": "Couple Builds a Dream Mud House from Scratch \ud83c\udfe1 | Cozy Village Life & Fish Roasti",
+    "v": 8214301,
+    "q": "in this village animation"
+   },
+   {
+    "t": "They grew pearls in their village pond\u2026 and waited over a year \ud83e\uddaa #shorts #ghibli",
+    "v": 7113762,
+    "q": "in this village animation"
+   },
+   {
+    "t": "The Foggy Winter Mornings We Never Forgot \ud83c\udf2b\ufe0f A Village Built This in Secret #sho",
+    "v": 5930541,
+    "q": "in this village animation"
+   },
+   {
+    "t": "1 Jamun Seed Changed Their Village Life! \ud83e\uded0\u2764\ufe0f 1990s Village Life #ghibli #asmr #s",
+    "v": 5657641,
+    "q": "in this village animation"
+   },
+   {
+    "t": "Indian Village Vegetable Shop \ud83e\udd6c\ud83c\udf27\ufe0f | \u092a\u0924\u093f-\u092a\u0924\u094d\u0928\u0940 \u0915\u0940 \u092e\u091c\u0947\u0926\u093e\u0930 \u0938\u092c\u094d\u091c\u0940 \u0926\u0941\u0915\u093e\u0928 \ud83d\ude02 | Ghibli S",
+    "v": 4341614,
+    "q": "in this village animation"
+   },
    {
     "t": "IN THIS WORLD EVERYONE IS BORN WITH A BREATHING STYLE #roblox #robloxanimation",
     "v": 1230525,
@@ -3742,63 +3914,23 @@
     "t": "What If India Was Erased From the Map? \ud83c\udf0d\u274c #whatif #animation #facts #india",
     "v": 1273555,
     "q": "what if animation story"
-   },
-   {
-    "t": "What If A Goldfish Never Stopped Growing",
-    "v": 4842658,
-    "q": "what if animation story"
-   },
-   {
-    "t": "Punjabi Is Easy Right? \ud83c\udfb6\ud83d\udc26 (Until The Dhol Drops!) #shorts #whatif",
-    "v": 3505309,
-    "q": "what if animation story"
-   },
-   {
-    "t": "The 25th Hunger Games: The Story of The First Quarter Quell",
-    "v": 3253714,
-    "q": "what if animation story"
-   },
-   {
-    "t": "What If Katniss Never Volunteered for Prim? #shorts #hungergames #fanfiction",
-    "v": 2807048,
-    "q": "what if animation story"
-   },
-   {
-    "t": "Tefeci yanl\u0131\u015f babayla u\u011fra\u015ft\u0131 #k\u0131ssa #animasyon #hikaye #d\u00fc\u011f\u00fcn #e\u011ferci",
-    "v": 1806034,
-    "q": "what if animation story"
-   },
-   {
-    "t": "What If You Went to School in India? \ud83c\uddee\ud83c\uddf3 6AM to 8PM",
-    "v": 1343499,
-    "q": "what if animation story"
-   },
-   {
-    "t": "If You Were God, Would You Let Him Say No?  #animation",
-    "v": 1309739,
-    "q": "what if animation story"
-   },
-   {
-    "t": "What If India Was Erased From the Map? \ud83c\udf0d\u274c #whatif #animation #facts #india",
-    "v": 1225309,
-    "q": "what if animation story"
    }
   ],
   "rules": [
-   "Start titles with 'What If', as titles starting with 'This' or 'Never' received zero views and zero likes. (weak evidence)",
-   "Focus themes on 'erasing', which drove all channel likes and top views. (weak evidence)",
-   "Include phone camera concepts, which produced the top video with 9 views and 2 likes. (weak evidence)",
-   "Avoid formats like 'never touch', 'in this town', and 'day in the life', which got zero likes. (weak evidence)",
-   "Avoid topics like shadows, steps, hiccups, and mirrors, as none received any likes. (weak evidence)"
+   "Start titles with 'What If' since titles starting with 'This' or 'Never' received zero views and zero likes. (weak evidence)",
+   "Focus themes on 'erasing' because erasing concepts drove all channel likes and top views. (weak evidence)",
+   "Include phone camera concepts since they produced the top video with 9 views and 2 likes. (weak evidence)",
+   "Avoid formats like 'never touch', 'in this town', and 'day in the life' because they got zero likes. (weak evidence)",
+   "Avoid topics like shadows, steps, hiccups, and mirrors as none received any likes. (weak evidence)"
   ],
-  "rules_ts": "2026-12-16T10:08:14.431533",
+  "rules_ts": "2026-12-17T18:51:27.052956",
   "analyses": [
-   "Here is a breakdown of the video:\n\n* **Hook:** A 24-second countdown asks *\"WHO PULLS THE PLANE?\"*, showing three stickmen labeled **Ego**, **Lazy**, and **Discipline** pulling massive planes.\n* **Pacing & Visual Style:** Clean 2D split-screen animation running a continuous, fast-paced 25-second countdown with three synchronized vertical panels.\n* **Story Structure:** A competitive race against time contrasting three mindsets: Ego rushes recklessly, Lazy quits instantly, and Discipline moves steadily.\n* **Twist/Ending:** Discipline easily clears the runway (\"SAFE\"), Ego barely makes it (\"SAFE.",
-   "Here is a concise breakdown of the video:\n\n* **First-3-Seconds Hook:** Establishes an intriguing world rule: dying turns you into whatever killed you.\n* **Pacing:** Rapid narrative transitions with cuts occurring every 1.5 to 2 seconds.\n* **Visual Style:** 3D Roblox-style blocky animation featuring dynamic lighting, stylized characters, and prominent caption overlays.\n* **Story Structure:** Classic three-act flow: lore setup/world-building, capture by the Cinder King, and a prison revelation triggering the climax.\n* **Twist/Ending:** The old man reveals the lake monster is using the protagonis",
    "Here is a summary of the video:\n\n* **Hook:** Establishes a high-stakes premise: every resident gets one hit on an unfeeling, giant stranger\u2014or they die.\n* **Pacing:** Fast-paced and energetic, averaging 0.8 to 1.2 seconds per cut.\n* **Visual Style:** Blocky, *Roblox*-inspired character animation contrasted with a tall, stylized anime-like figure.\n* **Story Structure:** Escalating montage showing townspeople's failed attacks, culminating in the child narrator's turn.\n* **Twist/Ending:** The stranger steps barefoot on a Lego brick and feels pain, unlocking the rule that it is now *his* turn to s",
    "Here is the breakdown of the short video:\n\n* **Hook (0\u20133s):** Relatable, curiosity-inducing scenario: dumping a childhood goldfish into a lake.\n* **Pacing:** Fast-paced, averaging 1\u20133 seconds per cut to maintain high momentum.\n* **Visual Style:** Stylized 3D animation featuring dynamic text callouts, diagram overlays, and dramatic camera angles.\n* **Story Structure:** Escalating narrative tracing the fish\u2019s biological adaptations and rapid growth over 20 years.\n* **Twist/Ending:** The evolved giant goldfish becomes the Loch Ness Monster, which remembers its former owner and confronts him.\n* **",
    "Here is a breakdown of the video:\n\n* **First-3-Seconds Hook:** Asks a simple question (\"How do you say yesterday in Punjabi?\") with the overlay \"Punjabi hits different,\" instantly hooking curious viewers.  \n* **Pacing:** Fast and rhythmic, averaging **1\u20132 seconds per cut**, perfectly synced to the beat.  \n* **Visual Style:** Minimalist 2D stick-figure animation with bold text overlays and vibrant color pops.  \n* **Story Structure:** Vocabulary Q&A \u2192 escalating challenge \u2192 story setup \u2192 explosive musical climax.  \n* **Twist/Ending:** The simple vocabulary lesson turns into an energetic, full-bl",
-   "Here is a breakdown of the video:\n\n* **Hook:** Introduces a high-stakes fantasy lore where a 10th-birthday ritual reveals a demon hunter\u2019s unique breathing technique.\n* **Pacing:** Rapid cuts every 1\u20132 seconds synced with energetic text overlays and narrative beats.\n* **Visual Style:** Low-poly Roblox 3D animation blended with *Demon Slayer* lore, transitioning into stylized 2D anime edits.\n* **Story Structure:** Classic shonen underdog arc\u2014mockery/rejection, secret training, demon attack, hero\u2019s awakening.\n* **Twist:** Toby wields *both* Moon and Sun breathing, revealing he is the legendary f"
+   "Here is a breakdown of the video:\n\n* **Hook:** Introduces a high-stakes fantasy lore where a 10th-birthday ritual reveals a demon hunter\u2019s unique breathing technique.\n* **Pacing:** Rapid cuts every 1\u20132 seconds synced with energetic text overlays and narrative beats.\n* **Visual Style:** Low-poly Roblox 3D animation blended with *Demon Slayer* lore, transitioning into stylized 2D anime edits.\n* **Story Structure:** Classic shonen underdog arc\u2014mockery/rejection, secret training, demon attack, hero\u2019s awakening.\n* **Twist:** Toby wields *both* Moon and Sun breathing, revealing he is the legendary f",
+   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** A tractor jolts over a stone, accidentally spilling fresh sugarcane onto a rural road, instantly establishing intrigue.  \n* **Pacing:** Fast-paced with rapid cuts averaging 0.5 to 1.5 seconds, maintaining strong visual rhythm.  \n* **Visual Style:** Warm, Ghibli-inspired 2D animation featuring rich textures and vibrant rural Indian scenery.  \n* **Story Structure:** Classic linear arc: finding lost sugarcane \u2192 planting and nurturing \u2192 harvesting \u2192 pressing juice \u2192 building a successful stall.  \n* **Ending:** A heartwarming resolution where th",
+   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** An atmospheric nighttime scene pans into a glowing, cozy window revealing a couple, immediately establishing a comforting, aesthetic mood.\n* **Pacing:** Fast-paced, averaging 1\u20132 seconds per cut, creating a rhythmic flow through micro-actions.\n* **Visual Style:** Warm, Ghibli-inspired 2D animation depicting scenic rural India.\n* **Story Structure:** Linear narrative: Nighttime chat $\\rightarrow$ early morning chores $\\rightarrow$ bullock cart journey $\\rightarrow$ field setup $\\rightarrow$ cooking $\\rightarrow$ shared meal.\n* **Ending/Twist"
   ]
  }
 }
