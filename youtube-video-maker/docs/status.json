@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "mode": "checkup",
-   "ok": true,
-   "time": "2026-11-29 17:53 UTC",
-   "msg": "Channel: 2 subs, 28 views\nWhat If Erasing Bad Memories Made a Mons: 4 views\nWhat If Your Shadow Lived 10 Seconds in : 3 views\nWhat If Your Phone Camera Erased Everyth: 8 views\nWhat If Your Mirror Showed Who Was Think: 0 views"
-  },
-  {
    "mode": "make",
    "ok": false,
    "time": "2026-11-29 23:10 UTC",
@@ -299,6 +293,12 @@
    "ok": true,
    "time": "2026-12-16 21:59 UTC",
    "msg": "What If Your Camera Zoom Erased Reality? (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-17 03:06 UTC",
+   "msg": "What If Your Phone Camera Erased Your Face? (private)"
   }
  ],
  "videos": [
@@ -3511,17 +3511,198 @@
     ],
     "score": 8.6,
     "approved": true
+   },
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "What If Your Phone Camera Erased Your Face?",
+   "url": "https://youtube.com/shorts/mdKFUTqcDf8",
+   "privacy": "private",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T03:15:44.752570",
+   "id": "mdKFUTqcDf8",
+   "voice": "en-US-SteffanNeural",
+   "style": {
+    "category": "technology",
+    "hook": "shocking event",
+    "ending": "twist",
+    "mood": "creepy",
+    "format": "in this world"
+   },
+   "hook": "In this world, your phone camera erases facial features.",
+   "scenes": 16,
+   "thumb": "WHO AM I?",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": false,
+   "desc1": "What happens when your phone camera erases your face completely? Find out in this eerie animated story.",
+   "hero": "phone camera",
+   "held": false,
+   "gate": {
+    "approved": true,
+    "reasons": [],
+    "warnings": [],
+    "vision": [
+     {
+      "match": 7,
+      "subject_visible": true,
+      "problems": [
+       "The giant floating phone graphic in the middle is distracting and out of scale",
+       "Narration mentions phone camera erasing facial features, but the character has normal face here"
+      ]
+     },
+     {
+      "match": 6,
+      "subject_visible": true,
+      "problems": [
+       "No actual blinding white flash visible, just a sudden wide-eyed expression",
+       "Random 'SMILE' sign appears on the wall abruptly",
+       "Character is holding a tiny phone"
+      ]
+     },
+     {
+      "match": 4,
+      "subject_visible": true,
+      "problems": [
+       "Narration talks about running fingers across smooth skin, but character just stands with arms bent",
+       "Phone is missing from the scene entirely",
+       "Continuity error with the 'SMILE' sign persisting"
+      ]
+     },
+     {
+      "match": 5,
+      "subject_visible": true,
+      "problems": [
+       "Screen is lit with app icons rather than a brand new portrait",
+       "Weird giant vertical floating phone clone appears again behind the real phone",
+       "Character's face is completely unchanged"
+      ]
+     },
+     {
+      "match": 3,
+      "subject_visible": true,
+      "problems": [
+       "Narration says fingers turn into thin transparent air, but character's hands look completely normal",
+       "Character is just standing looking sad next to a phone"
+      ]
+     },
+     {
+      "match": 5,
+      "subject_visible": true,
+      "problems": [
+       "Character suddenly shrinks to microscopic size near the giant phone",
+       "Weird floating phone graphic repeats a third time",
+       "Visuals do not clearly convey a choice between deleting an app or taking a photo"
+      ]
+     }
+    ],
+    "metrics": {
+     "length_s": 56.0,
+     "freeze_s": 1.1,
+     "loudness": -16.2,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 9.0,
+      "decision": "revise",
+      "reason": "Despite high scores, there are critical instruction mismatches and missing subject visibility flags that must be corrected before rendering.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 52,
+       "subject_visible": 0.88,
+       "cameras": 11,
+       "impacts": 5
+      }
+     },
+     {
+      "round": 2,
+      "score": 8.2,
+      "decision": "revise",
+      "reason": "The score dropped from 9.0 to 8.2 due to persistent mismatches in subject visibility and picture alignment in multiple scenes.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 42,
+       "subject_visible": 1.0,
+       "cameras": 11,
+       "impacts": 5
+      }
+     },
+     {
+      "round": 3,
+      "score": 7.6,
+      "decision": "revise",
+      "reason": "The score dropped due to new contradictions between the narration and visuals in scenes 11 and 13.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 42,
+       "subject_visible": 1.0,
+       "cameras": 11,
+       "impacts": 5
+      }
+     }
+    ],
+    "score": 9.0,
+    "approved": false
    }
   }
  ],
- "updated": "2026-12-16 21:59 UTC",
+ "updated": "2026-12-17 03:06 UTC",
  "quota": {
   "date": "2026-12-16",
-  "used": 1904
+  "used": 3706
  },
- "last_voice": "en-US-MichelleNeural",
+ "last_voice": "en-US-SteffanNeural",
  "learn": {
   "market": [
+   {
+    "t": "IN THIS WORLD EVERYONE IS BORN WITH A BREATHING STYLE #roblox #robloxanimation",
+    "v": 1230525,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "#indieserstadt #roblox #story  #animation #patrick",
+    "v": 491442,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "The Breathing Style World - Roblox Animation",
+    "v": 395747,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "In This Town, the Rain Falls Up... and I Hold My Umbrella Wrong! \u2614 #roblox #shor",
+    "v": 378274,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "2011 JUPITER INCIDENT (ROBLOX) Animation",
+    "v": 353747,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "Choose Your Record Money, How Much You Got? \ud83e\udd14\ud83d\udcb0 #roblox #animation",
+    "v": 317958,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "\u0b18\u0b23\u0b4d\u0b1f\u0b3f \u0b2c\u0b3e\u0b1c\u0b3f\u0b32\u0b3e\u2026 \u0b17\u0b3e\u0b01 \u0b09\u0b20\u0b3f\u0b32\u0b3e |Roblox Story..#odia #robloxstory #robloxshorts #horrors",
+    "v": 259451,
+    "q": "roblox style story animation"
+   },
+   {
+    "t": "This Angel Wants To Marry Me  #roblox #animation #robloxstory",
+    "v": 164180,
+    "q": "roblox style story animation"
+   },
    {
     "t": "What If A Goldfish Never Stopped Growing",
     "v": 4873656,
@@ -3601,46 +3782,6 @@
     "t": "What If India Was Erased From the Map? \ud83c\udf0d\u274c #whatif #animation #facts #india",
     "v": 1225309,
     "q": "what if animation story"
-   },
-   {
-    "t": "Death World 2...\ud83e\udea6 #shorts #roblox #viral",
-    "v": 16892679,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "In this town, everybody gets one hit on the No Pain Feeler Guy. #shorts",
-    "v": 2355283,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "In this town, every Friday, the ground sings. #shorts",
-    "v": 1799039,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "Er soll ein kleines Kind operieren \ud83d\ude30\ud83d\ude22 #deutschecomedy #emotionalstory #story #co",
-    "v": 776098,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "Fourteen \u2744\ufe0f #roblox #viral #shorts #entertainment #relatable",
-    "v": 557183,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "What Happens When a Deredere Dates a Dandere? \ud83d\udc97 (Yuri)",
-    "v": 532919,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "Jonas ist der CEO?! \ud83c\udf4a\ud83d\ude02#comedy #humor #lustig #deutschcomedy #shorts #deutsch #an",
-    "v": 295579,
-    "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "LA PRIMERA CARICATURA DE PELUSAESTRELLA \ud83d\ude28\u2665\ufe0f #humor #storytime #historias #shorts",
-    "v": 253360,
-    "q": "animated storytime funny shorts"
    }
   ],
   "rules": [
@@ -3652,12 +3793,12 @@
   ],
   "rules_ts": "2026-12-16T10:08:14.431533",
   "analyses": [
-   "Here is a brief breakdown of the video:\n\n* **Hook (0\u20133s):** High-stakes premise introduced immediately\u2014a tall, painless entity visits doors, giving everyone one hit; if he doesn't feel pain, you die.\n* **Pacing:** Fast-paced, averaging 1\u20132 seconds per cut to maintain intense narrative momentum.\n* **Visual Style:** Blocky, Roblox-inspired 3D animation contrasted with a tall, stylized animated protagonist.\n* **Story Structure:** Escalating montage of failed attacks (boxer, piano drop, nurse, parents) leading to the child protagonist\u2019s turn.\n* **Twist/Ending:** The entity steps on a Lego and winc",
    "Here is a breakdown of the video:\n\n* **Hook:** A 24-second countdown asks *\"WHO PULLS THE PLANE?\"*, showing three stickmen labeled **Ego**, **Lazy**, and **Discipline** pulling massive planes.\n* **Pacing & Visual Style:** Clean 2D split-screen animation running a continuous, fast-paced 25-second countdown with three synchronized vertical panels.\n* **Story Structure:** A competitive race against time contrasting three mindsets: Ego rushes recklessly, Lazy quits instantly, and Discipline moves steadily.\n* **Twist/Ending:** Discipline easily clears the runway (\"SAFE\"), Ego barely makes it (\"SAFE.",
    "Here is a concise breakdown of the video:\n\n* **First-3-Seconds Hook:** Establishes an intriguing world rule: dying turns you into whatever killed you.\n* **Pacing:** Rapid narrative transitions with cuts occurring every 1.5 to 2 seconds.\n* **Visual Style:** 3D Roblox-style blocky animation featuring dynamic lighting, stylized characters, and prominent caption overlays.\n* **Story Structure:** Classic three-act flow: lore setup/world-building, capture by the Cinder King, and a prison revelation triggering the climax.\n* **Twist/Ending:** The old man reveals the lake monster is using the protagonis",
    "Here is a summary of the video:\n\n* **Hook:** Establishes a high-stakes premise: every resident gets one hit on an unfeeling, giant stranger\u2014or they die.\n* **Pacing:** Fast-paced and energetic, averaging 0.8 to 1.2 seconds per cut.\n* **Visual Style:** Blocky, *Roblox*-inspired character animation contrasted with a tall, stylized anime-like figure.\n* **Story Structure:** Escalating montage showing townspeople's failed attacks, culminating in the child narrator's turn.\n* **Twist/Ending:** The stranger steps barefoot on a Lego brick and feels pain, unlocking the rule that it is now *his* turn to s",
    "Here is the breakdown of the short video:\n\n* **Hook (0\u20133s):** Relatable, curiosity-inducing scenario: dumping a childhood goldfish into a lake.\n* **Pacing:** Fast-paced, averaging 1\u20133 seconds per cut to maintain high momentum.\n* **Visual Style:** Stylized 3D animation featuring dynamic text callouts, diagram overlays, and dramatic camera angles.\n* **Story Structure:** Escalating narrative tracing the fish\u2019s biological adaptations and rapid growth over 20 years.\n* **Twist/Ending:** The evolved giant goldfish becomes the Loch Ness Monster, which remembers its former owner and confronts him.\n* **",
-   "Here is a breakdown of the video:\n\n* **First-3-Seconds Hook:** Asks a simple question (\"How do you say yesterday in Punjabi?\") with the overlay \"Punjabi hits different,\" instantly hooking curious viewers.  \n* **Pacing:** Fast and rhythmic, averaging **1\u20132 seconds per cut**, perfectly synced to the beat.  \n* **Visual Style:** Minimalist 2D stick-figure animation with bold text overlays and vibrant color pops.  \n* **Story Structure:** Vocabulary Q&A \u2192 escalating challenge \u2192 story setup \u2192 explosive musical climax.  \n* **Twist/Ending:** The simple vocabulary lesson turns into an energetic, full-bl"
+   "Here is a breakdown of the video:\n\n* **First-3-Seconds Hook:** Asks a simple question (\"How do you say yesterday in Punjabi?\") with the overlay \"Punjabi hits different,\" instantly hooking curious viewers.  \n* **Pacing:** Fast and rhythmic, averaging **1\u20132 seconds per cut**, perfectly synced to the beat.  \n* **Visual Style:** Minimalist 2D stick-figure animation with bold text overlays and vibrant color pops.  \n* **Story Structure:** Vocabulary Q&A \u2192 escalating challenge \u2192 story setup \u2192 explosive musical climax.  \n* **Twist/Ending:** The simple vocabulary lesson turns into an energetic, full-bl",
+   "Here is a breakdown of the video:\n\n* **Hook:** Introduces a high-stakes fantasy lore where a 10th-birthday ritual reveals a demon hunter\u2019s unique breathing technique.\n* **Pacing:** Rapid cuts every 1\u20132 seconds synced with energetic text overlays and narrative beats.\n* **Visual Style:** Low-poly Roblox 3D animation blended with *Demon Slayer* lore, transitioning into stylized 2D anime edits.\n* **Story Structure:** Classic shonen underdog arc\u2014mockery/rejection, secret training, demon attack, hero\u2019s awakening.\n* **Twist:** Toby wields *both* Moon and Sun breathing, revealing he is the legendary f"
   ]
  }
 }
