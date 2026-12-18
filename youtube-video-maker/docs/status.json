@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "mode": "checkup",
-   "ok": true,
-   "time": "2026-11-29 23:19 UTC",
-   "msg": "Channel: 2 subs, 28 views\nWhat If Erasing Bad Memories Made a Mons: 5 views\nWhat If Your Shadow Lived 10 Seconds in : 3 views\nWhat If Your Phone Camera Erased Everyth: 9 views\nWhat If Your Mirror Showed Who Was Think: 2 views\n\n\ud83d\udcc8 YouTube quota today: about 104 of 10,000 used.\nYou can post about 5 more video(s) today. Resets in 8h 40m (3:00 AM ET)."
-  },
-  {
    "mode": "make",
    "ok": false,
    "time": "2026-11-29 23:21 UTC",
@@ -299,6 +293,12 @@
    "ok": true,
    "time": "2026-12-17 18:45 UTC",
    "msg": "What Happens If You Touch the Erasing Camera? (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-18 01:59 UTC",
+   "msg": "He Found a Camera That Deletes Shadows (held back)"
   }
  ],
  "videos": [
@@ -3784,17 +3784,194 @@
     ],
     "score": 8.8,
     "approved": true
+   },
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "He Found a Camera That Deletes Shadows",
+   "url": "",
+   "privacy": "held back",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T02:26:17.810374",
+   "id": null,
+   "voice": "en-US-EricNeural",
+   "style": {
+    "category": "technology",
+    "hook": "shocking event",
+    "ending": "twist",
+    "mood": "funny",
+    "format": "this guy found"
+   },
+   "hook": "Leo finds a yellow phone camera on the pavement.",
+   "scenes": 16,
+   "thumb": "IT CAME BACK",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": false,
+   "desc1": "A boy finds a mysterious phone camera that can instantly erase any shadow. After deleting his own shadow, he feels light",
+   "hero": "camera",
+   "held": true,
+   "gate": {
+    "approved": false,
+    "reasons": [
+     "2.5s of frozen, non-moving frames"
+    ],
+    "warnings": [],
+    "vision": [
+     {
+      "match": 4,
+      "subject_visible": true,
+      "problems": [
+       "The camera shown is black, not yellow.",
+       "No yellow phone on the pavement is visible."
+      ]
+     },
+     {
+      "match": 4,
+      "subject_visible": true,
+      "problems": [
+       "No park benches or shadows are shown in the picture."
+      ]
+     },
+     {
+      "match": 7,
+      "subject_visible": true,
+      "problems": [
+       "Street sign text on the left edge is cropped ('MAIN TREET')."
+      ]
+     },
+     {
+      "match": 4,
+      "subject_visible": true,
+      "problems": [
+       "No monster or screen-tapping action is depicted.",
+       "Street sign text on the left edge is cropped."
+      ]
+     },
+     {
+      "match": 6,
+      "subject_visible": true,
+      "problems": [
+       "Shows a worried blue boy, but no photo-snapping action or monster photographer is visible.",
+       "Street sign text on the left edge is cropped."
+      ]
+     },
+     {
+      "match": 2,
+      "subject_visible": true,
+      "problems": [
+       "The monster is completely missing; only Leo is shown.",
+       "Street sign text on the left edge is cropped."
+      ]
+     }
+    ],
+    "metrics": {
+     "length_s": 60.5,
+     "freeze_s": 2.5,
+     "loudness": -16.2,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 8.6,
+      "decision": "revise",
+      "reason": "The draft has strong scores and no blockers, but requires script and visual fixes for character consistency and shadow depiction before final approval.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 56,
+       "subject_visible": 1.0,
+       "cameras": 11,
+       "impacts": 4
+      }
+     },
+     {
+      "round": 2,
+      "score": 6.5,
+      "decision": "revise",
+      "reason": "The score dropped from 8.6 to 6.5 because subject visibility and text-visual alignment both fell below the required threshold of 7, highlighted by a completely blank Scene 16 visual.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 55,
+       "subject_visible": 0.94,
+       "cameras": 10,
+       "impacts": 4
+      }
+     },
+     {
+      "round": 3,
+      "score": 7.4,
+      "decision": "revise",
+      "reason": "While the score improved to 7.4, the alignment score remains at 5 due to significant narrative mismatches in the climax.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 54,
+       "subject_visible": 0.94,
+       "cameras": 10,
+       "impacts": 4
+      }
+     }
+    ],
+    "score": 8.6,
+    "approved": false
    }
   }
  ],
- "updated": "2026-12-17 18:45 UTC",
+ "updated": "2026-12-18 01:59 UTC",
  "quota": {
   "date": "2026-12-17",
-  "used": 1802
+  "used": 1904
  },
- "last_voice": "en-AU-WilliamNeural",
+ "last_voice": "en-US-EricNeural",
  "learn": {
   "market": [
+   {
+    "t": "Death World 2...\ud83e\udea6 #shorts #roblox #viral",
+    "v": 17272117,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "In This World, Our Town Only Wakes Up For One Day Every 100 Years",
+    "v": 4255362,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "In this town, everybody gets one hit on the No Pain Feeler Guy. #shorts",
+    "v": 2979055,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "Loud teens at the cinema \ud83c\udf7f\u26a1 #shorts #avengersdoomsday",
+    "v": 2222644,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "In this town, every Friday, the ground sings. #shorts",
+    "v": 2052342,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "ME ENCONTR\u00c9 UNA CARTERA Y TERMIN\u00d3 MAL \ud83d\ude2d #storytime #comedia #historias #shorts",
+    "v": 886575,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "Taco toilet LMAO #shorts",
+    "v": 826397,
+    "q": "animated storytime funny shorts"
+   },
+   {
+    "t": "Er soll ein kleines Kind operieren \ud83d\ude30\ud83d\ude22 #deutschecomedy #emotionalstory #story #co",
+    "v": 786068,
+    "q": "animated storytime funny shorts"
+   },
    {
     "t": "From Fallen Sugarcane to a Fresh Juice Stall\ud83c\udf31 Indian Village Life ASMR| Ghibli S",
     "v": 15076540,
@@ -3874,46 +4051,6 @@
     "t": "This Angel Wants To Marry Me  #roblox #animation #robloxstory",
     "v": 164180,
     "q": "roblox style story animation"
-   },
-   {
-    "t": "What If A Goldfish Never Stopped Growing",
-    "v": 4873656,
-    "q": "what if animation story"
-   },
-   {
-    "t": "Punjabi Is Easy Right? \ud83c\udfb6\ud83d\udc26 (Until The Dhol Drops!) #shorts #whatif",
-    "v": 3533280,
-    "q": "what if animation story"
-   },
-   {
-    "t": "The 25th Hunger Games: The Story of The First Quarter Quell",
-    "v": 3272601,
-    "q": "what if animation story"
-   },
-   {
-    "t": "What If Katniss Never Volunteered for Prim? #shorts #hungergames #fanfiction",
-    "v": 2821354,
-    "q": "what if animation story"
-   },
-   {
-    "t": "Tefeci yanl\u0131\u015f babayla u\u011fra\u015ft\u0131 #k\u0131ssa #animasyon #hikaye #d\u00fc\u011f\u00fcn #e\u011ferci",
-    "v": 1848462,
-    "q": "what if animation story"
-   },
-   {
-    "t": "If You Were God, Would You Let Him Say No?  #animation",
-    "v": 1327993,
-    "q": "what if animation story"
-   },
-   {
-    "t": "What If You Tried to Hide $10 Million?",
-    "v": 1303052,
-    "q": "what if animation story"
-   },
-   {
-    "t": "What If India Was Erased From the Map? \ud83c\udf0d\u274c #whatif #animation #facts #india",
-    "v": 1273555,
-    "q": "what if animation story"
    }
   ],
   "rules": [
@@ -3925,12 +4062,12 @@
   ],
   "rules_ts": "2026-12-17T18:51:27.052956",
   "analyses": [
-   "Here is a summary of the video:\n\n* **Hook:** Establishes a high-stakes premise: every resident gets one hit on an unfeeling, giant stranger\u2014or they die.\n* **Pacing:** Fast-paced and energetic, averaging 0.8 to 1.2 seconds per cut.\n* **Visual Style:** Blocky, *Roblox*-inspired character animation contrasted with a tall, stylized anime-like figure.\n* **Story Structure:** Escalating montage showing townspeople's failed attacks, culminating in the child narrator's turn.\n* **Twist/Ending:** The stranger steps barefoot on a Lego brick and feels pain, unlocking the rule that it is now *his* turn to s",
    "Here is the breakdown of the short video:\n\n* **Hook (0\u20133s):** Relatable, curiosity-inducing scenario: dumping a childhood goldfish into a lake.\n* **Pacing:** Fast-paced, averaging 1\u20133 seconds per cut to maintain high momentum.\n* **Visual Style:** Stylized 3D animation featuring dynamic text callouts, diagram overlays, and dramatic camera angles.\n* **Story Structure:** Escalating narrative tracing the fish\u2019s biological adaptations and rapid growth over 20 years.\n* **Twist/Ending:** The evolved giant goldfish becomes the Loch Ness Monster, which remembers its former owner and confronts him.\n* **",
    "Here is a breakdown of the video:\n\n* **First-3-Seconds Hook:** Asks a simple question (\"How do you say yesterday in Punjabi?\") with the overlay \"Punjabi hits different,\" instantly hooking curious viewers.  \n* **Pacing:** Fast and rhythmic, averaging **1\u20132 seconds per cut**, perfectly synced to the beat.  \n* **Visual Style:** Minimalist 2D stick-figure animation with bold text overlays and vibrant color pops.  \n* **Story Structure:** Vocabulary Q&A \u2192 escalating challenge \u2192 story setup \u2192 explosive musical climax.  \n* **Twist/Ending:** The simple vocabulary lesson turns into an energetic, full-bl",
    "Here is a breakdown of the video:\n\n* **Hook:** Introduces a high-stakes fantasy lore where a 10th-birthday ritual reveals a demon hunter\u2019s unique breathing technique.\n* **Pacing:** Rapid cuts every 1\u20132 seconds synced with energetic text overlays and narrative beats.\n* **Visual Style:** Low-poly Roblox 3D animation blended with *Demon Slayer* lore, transitioning into stylized 2D anime edits.\n* **Story Structure:** Classic shonen underdog arc\u2014mockery/rejection, secret training, demon attack, hero\u2019s awakening.\n* **Twist:** Toby wields *both* Moon and Sun breathing, revealing he is the legendary f",
    "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** A tractor jolts over a stone, accidentally spilling fresh sugarcane onto a rural road, instantly establishing intrigue.  \n* **Pacing:** Fast-paced with rapid cuts averaging 0.5 to 1.5 seconds, maintaining strong visual rhythm.  \n* **Visual Style:** Warm, Ghibli-inspired 2D animation featuring rich textures and vibrant rural Indian scenery.  \n* **Story Structure:** Classic linear arc: finding lost sugarcane \u2192 planting and nurturing \u2192 harvesting \u2192 pressing juice \u2192 building a successful stall.  \n* **Ending:** A heartwarming resolution where th",
-   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** An atmospheric nighttime scene pans into a glowing, cozy window revealing a couple, immediately establishing a comforting, aesthetic mood.\n* **Pacing:** Fast-paced, averaging 1\u20132 seconds per cut, creating a rhythmic flow through micro-actions.\n* **Visual Style:** Warm, Ghibli-inspired 2D animation depicting scenic rural India.\n* **Story Structure:** Linear narrative: Nighttime chat $\\rightarrow$ early morning chores $\\rightarrow$ bullock cart journey $\\rightarrow$ field setup $\\rightarrow$ cooking $\\rightarrow$ shared meal.\n* **Ending/Twist"
+   "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** An atmospheric nighttime scene pans into a glowing, cozy window revealing a couple, immediately establishing a comforting, aesthetic mood.\n* **Pacing:** Fast-paced, averaging 1\u20132 seconds per cut, creating a rhythmic flow through micro-actions.\n* **Visual Style:** Warm, Ghibli-inspired 2D animation depicting scenic rural India.\n* **Story Structure:** Linear narrative: Nighttime chat $\\rightarrow$ early morning chores $\\rightarrow$ bullock cart journey $\\rightarrow$ field setup $\\rightarrow$ cooking $\\rightarrow$ shared meal.\n* **Ending/Twist",
+   "- **Hook (0\u20133s):** An intriguing high-concept premise: *\u201cIn this world, whenever you die, whatever killed you is what you become.\u201d*\n- **Pacing:** Brisk and snappy, averaging 1.5\u20132.5 seconds per cut synced to continuous narration.\n- **Visual Style:** Blocky Roblox-style 3D animation/machinima with bold animated subtitles.\n- **Story Structure:** Linear lore-rich fable: rule establishment, arrival and capture by the fiery Cinder King, dungeon lore exposition, and impending confrontation.\n- **Ending/Twist:** The protagonist was captured as bait to lure out the lake leviathan; the creature roars be"
   ]
  }
 }
