@@ -3,12 +3,6 @@
   {
    "mode": "make",
    "ok": true,
-   "time": "2026-11-29 23:36 UTC",
-   "msg": "What If Every Step You Took Made You Smaller? (private)"
-  },
-  {
-   "mode": "make",
-   "ok": true,
    "time": "2026-11-30 00:10 UTC",
    "msg": "What If Holding Your Breath Paused Time? (private)"
   },
@@ -299,6 +293,12 @@
    "ok": true,
    "time": "2026-12-18 18:31 UTC",
    "msg": "What If a Camera Erased Reality? (private)"
+  },
+  {
+   "mode": "make",
+   "ok": true,
+   "time": "2026-12-19 01:56 UTC",
+   "msg": "What If Your Phone Camera Erased the Ground? (held back)"
   }
  ],
  "videos": [
@@ -3978,17 +3978,166 @@
     ],
     "score": 8.0,
     "approved": true
+   },
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "What If Your Phone Camera Erased the Ground?",
+   "url": "",
+   "privacy": "held back",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T02:08:16.663157",
+   "id": null,
+   "voice": "en-US-RogerNeural",
+   "style": {
+    "category": "technology",
+    "hook": "countdown or rule",
+    "ending": "cliffhanger",
+    "mood": "chaotic",
+    "format": "in this village"
+   },
+   "hook": "In this village, a phone camera erases paths.",
+   "scenes": 16,
+   "thumb": "NO WAY OUT",
+   "bg_fallbacks": 0,
+   "img_errors": "",
+   "experiment": false,
+   "desc1": "In a mysterious village, taking photos with a phone camera erases the ground. When an outsider snaps a picture of the ro",
+   "hero": "phone camera",
+   "held": true,
+   "gate": {
+    "approved": false,
+    "reasons": [
+     "2.0s of frozen, non-moving frames"
+    ],
+    "warnings": [],
+    "vision": [
+     {
+      "match": 6,
+      "subject_visible": true,
+      "problems": [
+       "The camera visual resembles a standalone camera rather than a phone camera.",
+       "No path erasing animation is shown."
+      ]
+     },
+     {
+      "match": 2,
+      "subject_visible": false,
+      "problems": [
+       "No river, rushing water, or boots are visible in the scene.",
+       "The subject (camera) is not present in the frame."
+      ]
+     },
+     {
+      "match": 2,
+      "subject_visible": true,
+      "problems": [
+       "No asphalt vanishing or hollow pit is depicted.",
+       "Text on the sign to the left is cropped and unreadable."
+      ]
+     },
+     {
+      "match": 6,
+      "subject_visible": true,
+      "problems": [
+       "The object is a camera instead of a glowing phone."
+      ]
+     },
+     {
+      "match": 2,
+      "subject_visible": false,
+      "problems": [
+       "Shows a wide flat desert floor rather than a narrow ledge.",
+       "The subject (camera) is missing from the frame."
+      ]
+     },
+     {
+      "match": 5,
+      "subject_visible": true,
+      "problems": [
+       "The environment does not show a drop to jump down from or a trapped area."
+      ]
+     }
+    ],
+    "metrics": {
+     "length_s": 47.9,
+     "freeze_s": 2.0,
+     "loudness": -17.0,
+     "caption_touches": 0
+    }
+   },
+   "crew": {
+    "rounds": [
+     {
+      "round": 1,
+      "score": 8.0,
+      "decision": "approve",
+      "reason": "The draft meets all quality thresholds with no automatic blockers and core scores of 7 or higher across all categories.",
+      "blockers": [],
+      "metrics": {
+       "scenes": 16,
+       "runtime_s": 43,
+       "subject_visible": 0.75,
+       "cameras": 10,
+       "impacts": 5
+      }
+     }
+    ],
+    "score": 8.0,
+    "approved": true
    }
   }
  ],
- "updated": "2026-12-18 18:31 UTC",
+ "updated": "2026-12-19 01:56 UTC",
  "quota": {
   "date": "2026-12-18",
-  "used": 1802
+  "used": 1904
  },
- "last_voice": "en-US-GuyNeural",
+ "last_voice": "en-US-RogerNeural",
  "learn": {
   "market": [
+   {
+    "t": "From Fallen Sugarcane to a Fresh Juice Stall\ud83c\udf31 Indian Village Life ASMR| Ghibli S",
+    "v": 15185207,
+    "q": "in this village animation"
+   },
+   {
+    "t": "Couple Builds a Dream Mud House from Scratch \ud83c\udfe1 | Cozy Village Life & Fish Roasti",
+    "v": 8781880,
+    "q": "in this village animation"
+   },
+   {
+    "t": "They grew pearls in their village pond\u2026 and waited over a year \ud83e\uddaa #shorts #ghibli",
+    "v": 7262312,
+    "q": "in this village animation"
+   },
+   {
+    "t": "The Foggy Winter Mornings We Never Forgot \ud83c\udf2b\ufe0f A Village Built This in Secret #sho",
+    "v": 6069604,
+    "q": "in this village animation"
+   },
+   {
+    "t": "1 Jamun Seed Changed Their Village Life! \ud83e\uded0\u2764\ufe0f 1990s Village Life #ghibli #asmr #s",
+    "v": 5791573,
+    "q": "in this village animation"
+   },
+   {
+    "t": "The Secret City Under the Village \ud83d\ude28",
+    "v": 4679743,
+    "q": "in this village animation"
+   },
+   {
+    "t": "Indian Village Vegetable Shop \ud83e\udd6c\ud83c\udf27\ufe0f | \u092a\u0924\u093f-\u092a\u0924\u094d\u0928\u0940 \u0915\u0940 \u092e\u091c\u0947\u0926\u093e\u0930 \u0938\u092c\u094d\u091c\u0940 \u0926\u0941\u0915\u093e\u0928 \ud83d\ude02 | Ghibli S",
+    "v": 4388675,
+    "q": "in this village animation"
+   },
+   {
+    "t": "Magical Bioscope in Our Village | 1990s Indian Village Childhood Memories | 90sN",
+    "v": 3727920,
+    "q": "in this village animation"
+   },
    {
     "t": "How To Make In This Town Videos (Roblox Animation)",
     "v": 107221,
@@ -4068,46 +4217,6 @@
     "t": "Er soll ein kleines Kind operieren \ud83d\ude30\ud83d\ude22 #deutschecomedy #emotionalstory #story #co",
     "v": 786068,
     "q": "animated storytime funny shorts"
-   },
-   {
-    "t": "From Fallen Sugarcane to a Fresh Juice Stall\ud83c\udf31 Indian Village Life ASMR| Ghibli S",
-    "v": 15076540,
-    "q": "in this village animation"
-   },
-   {
-    "t": "Kadake Ki Sardi Mein Khet Mein Chulhe Par Garma Garam Parathe\ud83c\udf3b | Cozy Village Li",
-    "v": 12131704,
-    "q": "in this village animation"
-   },
-   {
-    "t": "90s Indian Village Atta Chakki \ud83c\udf3e| Ghibli ASMR #shorts",
-    "v": 10949025,
-    "q": "in this village animation"
-   },
-   {
-    "t": "Couple Builds a Dream Mud House from Scratch \ud83c\udfe1 | Cozy Village Life & Fish Roasti",
-    "v": 8214301,
-    "q": "in this village animation"
-   },
-   {
-    "t": "They grew pearls in their village pond\u2026 and waited over a year \ud83e\uddaa #shorts #ghibli",
-    "v": 7113762,
-    "q": "in this village animation"
-   },
-   {
-    "t": "The Foggy Winter Mornings We Never Forgot \ud83c\udf2b\ufe0f A Village Built This in Secret #sho",
-    "v": 5930541,
-    "q": "in this village animation"
-   },
-   {
-    "t": "1 Jamun Seed Changed Their Village Life! \ud83e\uded0\u2764\ufe0f 1990s Village Life #ghibli #asmr #s",
-    "v": 5657641,
-    "q": "in this village animation"
-   },
-   {
-    "t": "Indian Village Vegetable Shop \ud83e\udd6c\ud83c\udf27\ufe0f | \u092a\u0924\u093f-\u092a\u0924\u094d\u0928\u0940 \u0915\u0940 \u092e\u091c\u0947\u0926\u093e\u0930 \u0938\u092c\u094d\u091c\u0940 \u0926\u0941\u0915\u093e\u0928 \ud83d\ude02 | Ghibli S",
-    "v": 4341614,
-    "q": "in this village animation"
    }
   ],
   "rules": [
@@ -4119,12 +4228,12 @@
   ],
   "rules_ts": "2026-12-18T18:36:09.253473",
   "analyses": [
-   "Here is a breakdown of the video:\n\n* **First-3-Seconds Hook:** Asks a simple question (\"How do you say yesterday in Punjabi?\") with the overlay \"Punjabi hits different,\" instantly hooking curious viewers.  \n* **Pacing:** Fast and rhythmic, averaging **1\u20132 seconds per cut**, perfectly synced to the beat.  \n* **Visual Style:** Minimalist 2D stick-figure animation with bold text overlays and vibrant color pops.  \n* **Story Structure:** Vocabulary Q&A \u2192 escalating challenge \u2192 story setup \u2192 explosive musical climax.  \n* **Twist/Ending:** The simple vocabulary lesson turns into an energetic, full-bl",
-   "Here is a breakdown of the video:\n\n* **Hook:** Introduces a high-stakes fantasy lore where a 10th-birthday ritual reveals a demon hunter\u2019s unique breathing technique.\n* **Pacing:** Rapid cuts every 1\u20132 seconds synced with energetic text overlays and narrative beats.\n* **Visual Style:** Low-poly Roblox 3D animation blended with *Demon Slayer* lore, transitioning into stylized 2D anime edits.\n* **Story Structure:** Classic shonen underdog arc\u2014mockery/rejection, secret training, demon attack, hero\u2019s awakening.\n* **Twist:** Toby wields *both* Moon and Sun breathing, revealing he is the legendary f",
    "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** A tractor jolts over a stone, accidentally spilling fresh sugarcane onto a rural road, instantly establishing intrigue.  \n* **Pacing:** Fast-paced with rapid cuts averaging 0.5 to 1.5 seconds, maintaining strong visual rhythm.  \n* **Visual Style:** Warm, Ghibli-inspired 2D animation featuring rich textures and vibrant rural Indian scenery.  \n* **Story Structure:** Classic linear arc: finding lost sugarcane \u2192 planting and nurturing \u2192 harvesting \u2192 pressing juice \u2192 building a successful stall.  \n* **Ending:** A heartwarming resolution where th",
    "Here is a breakdown of the video:\n\n* **Hook (0\u20133s):** An atmospheric nighttime scene pans into a glowing, cozy window revealing a couple, immediately establishing a comforting, aesthetic mood.\n* **Pacing:** Fast-paced, averaging 1\u20132 seconds per cut, creating a rhythmic flow through micro-actions.\n* **Visual Style:** Warm, Ghibli-inspired 2D animation depicting scenic rural India.\n* **Story Structure:** Linear narrative: Nighttime chat $\\rightarrow$ early morning chores $\\rightarrow$ bullock cart journey $\\rightarrow$ field setup $\\rightarrow$ cooking $\\rightarrow$ shared meal.\n* **Ending/Twist",
    "- **Hook (0\u20133s):** An intriguing high-concept premise: *\u201cIn this world, whenever you die, whatever killed you is what you become.\u201d*\n- **Pacing:** Brisk and snappy, averaging 1.5\u20132.5 seconds per cut synced to continuous narration.\n- **Visual Style:** Blocky Roblox-style 3D animation/machinima with bold animated subtitles.\n- **Story Structure:** Linear lore-rich fable: rule establishment, arrival and capture by the fiery Cinder King, dungeon lore exposition, and impending confrontation.\n- **Ending/Twist:** The protagonist was captured as bait to lure out the lake leviathan; the creature roars be",
-   "* **Hook (0\u20133s):** Displays skyrocketing view counts on trending \"In this town\" videos, promising anyone can make them without Blender or Roblox.\n* **Pacing:** Rapid-fire, cutting every 1\u20132 seconds to sustain momentum.\n* **Visual Style:** Vibrant, blocky Roblox-inspired 3D animation with expressive characters and kinetic text overlays.\n* **Story Structure:** Viral opportunity $\\rightarrow$ barrier removed $\\rightarrow$ step-by-step tutorial (Claude plugin) $\\rightarrow$ call to action.\n* **Ending:** Reveals this video was generated using the exact tool, urging viewers to capitalize before the "
+   "* **Hook (0\u20133s):** Displays skyrocketing view counts on trending \"In this town\" videos, promising anyone can make them without Blender or Roblox.\n* **Pacing:** Rapid-fire, cutting every 1\u20132 seconds to sustain momentum.\n* **Visual Style:** Vibrant, blocky Roblox-inspired 3D animation with expressive characters and kinetic text overlays.\n* **Story Structure:** Viral opportunity $\\rightarrow$ barrier removed $\\rightarrow$ step-by-step tutorial (Claude plugin) $\\rightarrow$ call to action.\n* **Ending:** Reveals this video was generated using the exact tool, urging viewers to capitalize before the ",
+   "* **Hook:** A tractor strikes a rock, jolting fresh sugarcane stalks off the trailer onto a dirt road.\n* **Pacing:** Brisk and rhythmic, averaging 1\u20132 seconds per cut to maintain steady visual momentum.\n* **Visual Style:** Warm, Studio Ghibli-inspired 2D animation showcasing vibrant rural Indian countryside and detailed artisan craftsmanship.\n* **Story Structure:** Linear lifecycle arc: scavenging fallen canes, planting, nurturing growth, harvesting, juicing, and selling.\n* **Ending:** The elderly couple successfully runs a bustling roadside juice stall, happily saving their earned cash togeth",
+   "* **Hook (0\u20133s):** A stifling room and broken fan show a couple suffering from heat, instantly establishing relatable conflict.\n* **Pacing:** Rapid montage averaging 1\u20132 seconds per cut.\n* **Visual Style:** Lush, warm Studio Ghibli-inspired 2D animation infused with traditional South Asian cultural details.\n* **Story Structure:** Problem (sweltering home) \u2192 Dream blueprint \u2192 Step-by-step earthen dome construction \u2192 Satisfying payoff.\n* **Ending:** A moonlit feast by their new home, grilling fresh fish and prawns harvested from their surrounding moat.\n* **Viewer Appeal:** The addictive satisfac"
   ]
  }
 }
